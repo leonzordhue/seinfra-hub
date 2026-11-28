@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-11-27 19:44",
+  "atualizado": "2026-11-28 18:06",
   "noticias": 330,
   "ocorrencias": 230,
-  "arquivadas_wayback": 274
+  "arquivadas_wayback": 289
  },
  "ocorrencias": [
   {
@@ -5617,7 +5617,9 @@
    "km": null,
    "municipio": "Itapiranga",
    "id": 98,
-   "ocorrencia": "OC-2024-0060"
+   "ocorrencia": "OC-2024-0060",
+   "arquivo": "https://web.archive.org/web/20261128181011/https://www.acritica.com/geral/grave-acidente-deixa-mortos-e-feridos-na-am-010/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://agenciacenarium.com.br/governo-do-am-confirma-quatro-mortos-e-18-feridos-em-acidente-na-am-010/",
@@ -5659,7 +5661,9 @@
    "km": null,
    "municipio": null,
    "id": 100,
-   "ocorrencia": "OC-2024-0061"
+   "ocorrencia": "OC-2024-0061",
+   "arquivo": "http://web.archive.org/web/20250519044952/https://diariodacapital.com/materias/grave-acidente-deixa-quatro-mortos-e-pelo-menos-16-feridos-na-am-010/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://portalunico.com/grave-acidente-entre-onibus-e-caminhao-deixa-mortos-na-am-010/",
@@ -5722,7 +5726,9 @@
    "km": null,
    "municipio": "Itapiranga",
    "id": 103,
-   "ocorrencia": "OC-2024-0060"
+   "ocorrencia": "OC-2024-0060",
+   "arquivo": "http://web.archive.org/web/20260826113356/https://g1.globo.com/am/amazonas/noticia/2024/12/20/am-010-e-liberada-sete-horas-apos-ser-interditada-por-conta-de-acidente-entre-onibus-e-carreta.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://www.riosdenoticias.com.br/grave-acidente-entre-onibus-e-carreta-deixa-mortos-na-am-010/",
@@ -5743,7 +5749,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 104,
-   "ocorrencia": "OC-2024-0062"
+   "ocorrencia": "OC-2024-0062",
+   "arquivo": "http://web.archive.org/web/20241221220752/https://www.riosdenoticias.com.br/grave-acidente-entre-onibus-e-carreta-deixa-mortos-na-am-010/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://www.acritica.com/manaus/sobe-para-quatro-o-numero-de-mortes-confirmadas-em-acidente-na-am-010/",
@@ -5806,7 +5814,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 107,
-   "ocorrencia": "OC-2024-0062"
+   "ocorrencia": "OC-2024-0062",
+   "arquivo": "http://web.archive.org/web/20251203023632/https://g1.globo.com/am/amazonas/noticia/2024/12/20/carreta-estava-a-mais-de-100-kmh-quando-colidiu-contra-onibus-em-rodovia-no-am-aponta-pericia.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://diariodotransporte.com.br/2024/12/20/video-colisao-entre-onibus-da-transamazonica-e-caminhao-deixa-mortos-na-rodovia-am-010-nesta-sexta-feira-20/",
@@ -5827,7 +5837,9 @@
    "km": "127",
    "municipio": "Manaus",
    "id": 108,
-   "ocorrencia": "OC-2024-0063"
+   "ocorrencia": "OC-2024-0063",
+   "arquivo": "http://web.archive.org/web/20241222010603/https://diariodotransporte.com.br/2024/12/20/video-colisao-entre-onibus-da-transamazonica-e-caminhao-deixa-mortos-na-rodovia-am-010-nesta-sexta-feira-20/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://estradas.com.br/grave-acidente-na-am-010-entre-onibus-irregular-e-carreta-deixa-ao-menos-7-mortos/",
@@ -5848,7 +5860,9 @@
    "km": "135",
    "municipio": "Itacoatiara",
    "id": 109,
-   "ocorrencia": "OC-2024-0061"
+   "ocorrencia": "OC-2024-0061",
+   "arquivo": "http://web.archive.org/web/20250126055238/https://estradas.com.br/grave-acidente-na-am-010-entre-onibus-irregular-e-carreta-deixa-ao-menos-7-mortos/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://emtempo.com.br/357981/amazonas/video-mostra-resgate-de-vitimas-de-acidente-na-am-010/",
@@ -5977,7 +5991,9 @@
    "km": "62",
    "municipio": "Manaus",
    "id": 115,
-   "ocorrencia": "OC-2024-0064"
+   "ocorrencia": "OC-2024-0064",
+   "arquivo": "http://web.archive.org/web/20250713212138/https://www.riosdenoticias.com.br/motorista-de-caminhao-fica-preso-nas-ferragens-do-veiculo-apos-colisao-com-onibus-na-am-010/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/12/01/aposentado-morre-em-grave-acidente-de-transito-na-rodovia-am-070.ghtml",
@@ -6022,7 +6038,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 117,
-   "ocorrencia": "OC-2024-0066"
+   "ocorrencia": "OC-2024-0066",
+   "arquivo": "http://web.archive.org/web/20251203023710/https://g1.globo.com/am/amazonas/noticia/2024/11/28/motorista-de-picape-morre-apos-colisao-frontal-com-caminhao-na-am-010.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://www.riosdenoticias.com.br/video-motorista-morre-na-am-010-apos-colisao-contra-caminhao-de-gelo/",
@@ -6043,7 +6061,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 118,
-   "ocorrencia": "OC-2024-0066"
+   "ocorrencia": "OC-2024-0066",
+   "arquivo": "http://web.archive.org/web/20250412075329/https://www.riosdenoticias.com.br/video-motorista-morre-na-am-010-apos-colisao-contra-caminhao-de-gelo/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://www.portaldoholanda.com.br/amazonas/motorista-morre-em-acidente-entre-hilux-e-caminhao-de-gelo-na-am-010",
@@ -6064,7 +6084,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 119,
-   "ocorrencia": "OC-2024-0067"
+   "ocorrencia": "OC-2024-0067",
+   "arquivo": "http://web.archive.org/web/20250408205445/https://www.portaldoholanda.com.br/amazonas/motorista-morre-em-acidente-entre-hilux-e-caminhao-de-gelo-na-am-010",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/10/31/acidente-envolvendo-caminhao-caminhonete-e-moto-deixa-ao-menos-3-feridos-na-am-010.ghtml",
@@ -6085,7 +6107,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 120,
-   "ocorrencia": "OC-2024-0068"
+   "ocorrencia": "OC-2024-0068",
+   "arquivo": "http://web.archive.org/web/20250331011048/https://g1.globo.com/am/amazonas/noticia/2024/10/31/acidente-envolvendo-caminhao-caminhonete-e-moto-deixa-ao-menos-3-feridos-na-am-010.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/10/10/caminhao-tomba-em-barranco-e-motorista-morre-na-rodovia-am-010.ghtml",
@@ -6106,7 +6130,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 121,
-   "ocorrencia": "OC-2024-0069"
+   "ocorrencia": "OC-2024-0069",
+   "arquivo": "http://web.archive.org/web/20251203024037/https://g1.globo.com/am/amazonas/noticia/2024/10/10/caminhao-tomba-em-barranco-e-motorista-morre-na-rodovia-am-010.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/09/21/motociclista-colide-contra-traseira-de-caminhao-e-morre-na-rodovia-am-070-video.ghtml",
@@ -6295,7 +6321,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 129,
-   "ocorrencia": "OC-2024-0076"
+   "ocorrencia": "OC-2024-0076",
+   "arquivo": "http://web.archive.org/web/20250412170604/https://g1.globo.com/am/amazonas/noticia/2024/04/16/caminhao-bau-e-carreta-batem-na-am-010-video.ghtml",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://amazonasatual.com.br/acidente-entre-caminhoes-causa-vazamento-de-gas-na-am-010/",
@@ -6410,7 +6438,9 @@
    "km": null,
    "municipio": "Manacapuru",
    "id": 134,
-   "ocorrencia": "OC-2024-0080"
+   "ocorrencia": "OC-2024-0080",
+   "arquivo": "https://web.archive.org/web/20261128181931/https://portaldozacarias.com.br/site/noticia/2024/imagem-forte--borracheiro-morre-apos-violento-acidente-com-motocicleta-na-rodovia-am-070-em-manacapuru--regiao-metropolitana-de-manaus/",
+   "arquivado_em": "2026-11-28"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/02/19/ambulancia-capota-com-paciente-a-bordo-na-rodovia-am-010-no-interior-do-amazonas.ghtml",
