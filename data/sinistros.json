@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-02 07:44",
+  "atualizado": "2026-12-03 12:27",
   "noticias": 338,
   "ocorrencias": 234,
-  "arquivadas_wayback": 298
+  "arquivadas_wayback": 317
  },
  "ocorrencias": [
   {
@@ -3528,7 +3528,9 @@
    "km": null,
    "municipio": "Silves",
    "id": 6,
-   "ocorrencia": "OC-2026-0003"
+   "ocorrencia": "OC-2026-0003",
+   "arquivo": "http://web.archive.org/web/20261202074556/https://www.portalmarcossantos.com.br/2026/11/30/colisao-de-carro-rompe-cabos-de-internet-e-afeta-conexao-em-municipio-do-amazonas/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://yaconews.com/acre/cortejo-homenagem-john-kennedy-salles-manoel-urbano/",
@@ -5886,7 +5888,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 107,
-   "ocorrencia": "OC-2024-0064"
+   "ocorrencia": "OC-2024-0064",
+   "arquivo": "http://web.archive.org/web/20261128181058/https://agenciacenarium.com.br/governo-do-am-confirma-quatro-mortos-e-18-feridos-em-acidente-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://diariodacapital.com/materias/grave-acidente-deixa-quatro-mortos-e-pelo-menos-16-feridos-na-am-010/",
@@ -5930,7 +5934,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 109,
-   "ocorrencia": "OC-2024-0064"
+   "ocorrencia": "OC-2024-0064",
+   "arquivo": "https://web.archive.org/web/20261203123048/https://portalunico.com/grave-acidente-entre-onibus-e-caminhao-deixa-mortos-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/video-testemunha-descreve-acidente-na-am-010-a-carreta-rodou-na-curva/",
@@ -6131,7 +6137,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "id": 118,
-   "ocorrencia": "OC-2024-0067"
+   "ocorrencia": "OC-2024-0067",
+   "arquivo": "http://web.archive.org/web/20261128181514/https://emtempo.com.br/357981/amazonas/video-mostra-resgate-de-vitimas-de-acidente-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://www.portaldoholanda.com.br/amazonas/transamazonica-divulga-nota-de-pesar-apos-acidente-de-onibus-com-mortes-na-am-010",
@@ -6196,7 +6204,9 @@
    "km": "62",
    "municipio": "Manaus",
    "id": 121,
-   "ocorrencia": "OC-2024-0068"
+   "ocorrencia": "OC-2024-0068",
+   "arquivo": "https://web.archive.org/web/20261203123239/https://www.riosdenoticias.com.br/acidente-entre-carreta-e-onibus-na-rodovia-am-010-escancara-a-realidade-da-pior-estrada-do-pais/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/videos-bombeiros-confirmam-tres-mortes-fatais-em-acidente-na-am-010/",
@@ -6922,7 +6932,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 152,
-   "ocorrencia": "OC-2023-0092"
+   "ocorrencia": "OC-2023-0092",
+   "arquivo": "https://web.archive.org/web/20261203123420/https://portaldozacarias.com.br/site/noticia/2024/video-mostra-crianca-caindo-em-bueiro-apos-motocicleta-em-que-estava-com-os-pais-ser-atropelada-por-picape-hilux-no-bairro-da-alvorada--zona-oeste-de-manaus--veja-as-imagens/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://portaldozacarias.com.br/site/noticia/2023/imagens-fortes--carro-em-alta-velocidade-capota-e-casal-fica-gravemente-ferido-no-quilometro-22-da-rodovia-am-010/",
@@ -7056,7 +7068,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 158,
-   "ocorrencia": "OC-2023-0096"
+   "ocorrencia": "OC-2023-0096",
+   "arquivo": "http://web.archive.org/web/20241012062516/https://amazonasatual.com.br/carreta-tomba-gas-vaza-e-rodovia-e-interditada-no-amazonas/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2023/02/09/homem-fica-ferido-em-acidente-entre-caminhao-e-carreta-na-am-070.ghtml",
@@ -7149,7 +7163,9 @@
    "km": null,
    "municipio": null,
    "id": 162,
-   "ocorrencia": "OC-2023-0099"
+   "ocorrencia": "OC-2023-0099",
+   "arquivo": "http://web.archive.org/web/20241220102525/https://quatrorodas.abril.com.br/especial/regiao-nordeste-tem-as-piores-estradas-e-concentra-acidentes-de-transito/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2022/12/09/acidente-na-am-070-deixa-feridos-no-am.ghtml",
@@ -7218,7 +7234,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 165,
-   "ocorrencia": "OC-2023-0102"
+   "ocorrencia": "OC-2023-0102",
+   "arquivo": "https://web.archive.org/web/20261203123648/https://portaldozacarias.com.br/site/noticia/2023/imagens-fortes--duas-motocicletas-sao-atropeladas-por-caminhonete-s10-e-quatro-pessoas-ficam-gravemente-feridas-na-rodovia-am-010--veja-video/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://portaldozacarias.com.br/site/noticia/2024/imagens-fortes--duas-motocicletas-sao-atropeladas-por-caminhonete-s10-e-quatro-pessoas-ficam-gravemente-feridas-na-rodovia-am-010--veja-video/",
@@ -7381,7 +7399,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 172,
-   "ocorrencia": "OC-2022-0105"
+   "ocorrencia": "OC-2022-0105",
+   "arquivo": "http://web.archive.org/web/20250911053123/https://emtempo.com.br/117138/sem-categoria/jovem-de-17-anos-morre-em-grave-colisao-de-veiculos-no-am/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2022/11/15/policiais-ficam-feridos-apos-viatura-da-pm-capotar-na-am-010-em-manaus.ghtml",
@@ -7568,7 +7588,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 180,
-   "ocorrencia": "OC-2022-0111"
+   "ocorrencia": "OC-2022-0111",
+   "arquivo": "https://web.archive.org/web/20261203123837/https://agenciacenarium.com.br/eleicoes-2022-veja-os-principais-pontos-abordados-pelos-candidatos-ao-governo-do-am-no-debate-da-rede-amazonica/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2021/04/23/motociclista-morre-apos-ser-atropelado-por-picape-na-rodovia-am-010-em-manaus.ghtml",
@@ -7706,7 +7728,9 @@
    "km": "28",
    "municipio": "Manaus",
    "id": 186,
-   "ocorrencia": "OC-2022-0117"
+   "ocorrencia": "OC-2022-0117",
+   "arquivo": "https://web.archive.org/web/20261203123946/https://www.acritica.com/manaus/grave-acidente-na-rodovia-am-010-deixa-duas-pessoas-feridas/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2022/07/22/colisao-entre-carros-deixa-tres-pessoas-feridas-na-am-10.ghtml",
@@ -7920,7 +7944,9 @@
    "km": null,
    "municipio": null,
    "id": 195,
-   "ocorrencia": "OC-2022-0123"
+   "ocorrencia": "OC-2022-0123",
+   "arquivo": "http://web.archive.org/web/20220303144231/https://g1.globo.com/am/amazonas/noticia/2022/02/07/jovem-morre-carbonizada-em-acidente-de-carro-na-am-010.ghtml",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://amazonas1.com.br/video-jovem-morre-carbonizada-apos-carro-capotar-e-pegar-fogo-na-am-010/",
@@ -7941,7 +7967,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 196,
-   "ocorrencia": "OC-2022-0123"
+   "ocorrencia": "OC-2022-0123",
+   "arquivo": "http://web.archive.org/web/20220208050656/https://amazonas1.com.br/video-jovem-morre-carbonizada-apos-carro-capotar-e-pegar-fogo-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/jovem-morre-carbonizada-apos-carro-capotar-e-pegar-fogo-na-am-010-veja-video/",
@@ -8156,7 +8184,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 205,
-   "ocorrencia": "OC-2021-0129"
+   "ocorrencia": "OC-2021-0129",
+   "arquivo": "http://web.archive.org/web/20250409033911/https://amazonasatual.com.br/onibus-capota-na-am-010-durante-forte-chuva-em-manaus/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/onibus-com-destino-a-manaus-capota-na-am-010-veja-videos/",
@@ -8270,7 +8300,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 210,
-   "ocorrencia": "OC-2021-0132"
+   "ocorrencia": "OC-2021-0132",
+   "arquivo": "http://web.archive.org/web/20211208031706/https://amazonas1.com.br/carreta-de-combustivel-tomba-na-am-010-e-motorista-morre/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://www.acritica.com/channels/hoje/news/motorista-de-65-anos-morre-em-acidente-de-transito-na-am-010",
@@ -8412,7 +8444,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 216,
-   "ocorrencia": "OC-2021-0135"
+   "ocorrencia": "OC-2021-0135",
+   "arquivo": "http://web.archive.org/web/20230907132828/https://revistacenarium.com.br/crescente-numero-de-acidentes-de-transito-com-vitimas-fatais-preocupa-motoristas-em-manaus/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/acidente-grave-entre-caminhao-e-carreta-deixa-duas-pessoas-feridas-na-am-010/",
@@ -9630,7 +9664,9 @@
    "km": "41",
    "municipio": "Manaus",
    "id": 267,
-   "ocorrencia": "OC-2020-0176"
+   "ocorrencia": "OC-2020-0176",
+   "arquivo": "https://web.archive.org/web/20261203124146/https://www.portalmarcossantos.com.br/2020/05/31/empresario-fabio-mania-morre-em-acidente-com-moto-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://diariomanauara.com.br/cidades/dono-da-moto-mania-morre-apos-grave-acidente-na-am-010/",
@@ -9651,7 +9687,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 268,
-   "ocorrencia": "OC-2020-0176"
+   "ocorrencia": "OC-2020-0176",
+   "arquivo": "https://web.archive.org/web/20261203124224/https://diariomanauara.com.br/cidades/dono-da-moto-mania-morre-apos-grave-acidente-na-am-010/",
+   "arquivado_em": "2026-12-03"
   },
   {
    "url": "https://d24am.com/amazonas/enfermeiro-morre-apos-colidir-motocicleta-com-placa-de-ferro-na-rodovia-manoel-urbano/",

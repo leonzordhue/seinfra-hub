@@ -1,18 +1,18 @@
 {
  "_meta": {
-  "gerado": "2026-12-02 07:56",
+  "gerado": "2026-12-03 12:42",
   "periodo": [
    "2019-01-01",
-   "2026-12-02"
+   "2026-12-03"
   ],
   "anos_observados": 7.92,
   "fonte_base": {
    "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
    "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-   "atualizado": "2026-12-02 07:44",
+   "atualizado": "2026-12-03 12:27",
    "noticias": 338,
    "ocorrencias": 234,
-   "arquivadas_wayback": 298
+   "arquivadas_wayback": 317
   },
   "metodos": {
    "ups": "DENATRAN (1987), Manual de identificação, análise e tratamento de pontos negros: morte 13, atropelamento com ferido 6, ferido 4, só danos 1",
@@ -47,7 +47,7 @@
   "feridos": 397,
   "ups": 2053,
   "noticias": 338,
-  "arquivadas_wayback": 298,
+  "arquivadas_wayback": 317,
   "rodovias_com_registro": 6,
   "ultimos_12m": 26,
   "12m_anteriores": 43,
@@ -268,12 +268,12 @@
     4.94,
     7.06
    ],
-   "fatais_100km_ano": 3.437,
+   "fatais_100km_ano": 3.436,
    "fatais_ic95": [
-    2.694,
-    4.322
+    2.693,
+    4.32
    ],
-   "ups_100km_ano": 51.98,
+   "ups_100km_ano": 51.96,
    "ultimos_12m": 11,
    "media_anual_36m_antes": 16.67,
    "tendencia": 0.66,
@@ -352,7 +352,7 @@
    },
    "posicao": 3,
    "faixa": "Baixa",
-   "leitura": "126 ocorrências desde 2019 (73 com morte); 3,437 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
+   "leitura": "126 ocorrências desde 2019 (73 com morte); 3,436 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
   },
   "AM-070": {
    "ocorrencias": 81,
@@ -361,17 +361,17 @@
    "feridos": 70,
    "ups": 789,
    "extensao_km": 83.47,
-   "taxa_100km_ano": 12.26,
+   "taxa_100km_ano": 12.25,
    "taxa_ic95": [
     9.73,
     15.23
    ],
-   "fatais_100km_ano": 8.171,
+   "fatais_100km_ano": 8.168,
    "fatais_ic95": [
-    6.138,
-    10.661
+    6.135,
+    10.657
    ],
-   "ups_100km_ano": 119.38,
+   "ups_100km_ano": 119.34,
    "ultimos_12m": 9,
    "media_anual_36m_antes": 8.0,
    "tendencia": 1.12,
@@ -444,7 +444,7 @@
    },
    "posicao": 1,
    "faixa": "Alta",
-   "leitura": "81 ocorrências desde 2019 (54 com morte); 8,171 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
+   "leitura": "81 ocorrências desde 2019 (54 com morte); 8,168 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
   },
   "AM-240": {
    "ocorrencias": 2,
@@ -546,7 +546,7 @@
    "fatais_100km_ano": 0.513,
    "fatais_ic95": [
     0.138,
-    1.314
+    1.313
    ],
    "ups_100km_ano": 7.18,
    "ultimos_12m": 3,
@@ -606,7 +606,7 @@
    "fatais_100km_ano": 0.343,
    "fatais_ic95": [
     0.092,
-    0.879
+    0.878
    ],
    "ups_100km_ano": 5.23,
    "ultimos_12m": 3,
