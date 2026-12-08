@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-07 23:45",
+  "atualizado": "2026-12-08 21:54",
   "noticias": 352,
   "ocorrencias": 238,
-  "arquivadas_wayback": 332
+  "arquivadas_wayback": 343
  },
  "ocorrencias": [
   {
@@ -3572,7 +3572,9 @@
    "km": null,
    "municipio": "Iranduba",
    "id": 5,
-   "ocorrencia": "OC-2026-0002"
+   "ocorrencia": "OC-2026-0002",
+   "arquivo": "http://web.archive.org/web/20261207234729/https://policia24h.com.br/morte-ocorre-apos-colisao-na-rodovia-carlos-braga-em-iranduba/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://segundoasegundo.com.br/2026/12/motociclista-morre-apos-colisao-7/",
@@ -3594,7 +3596,9 @@
    "km": null,
    "municipio": "Iranduba",
    "id": 6,
-   "ocorrencia": "OC-2026-0002"
+   "ocorrencia": "OC-2026-0002",
+   "arquivo": "http://web.archive.org/web/20261207021337/https://segundoasegundo.com.br/2026/12/motociclista-morre-apos-colisao-7/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://novo2026.portaldoholanda.com.br/amazonas/motociclista-morre-apos-bater-na-traseira-de-carro-em-rodovia-no-amazonas",
@@ -3616,7 +3620,9 @@
    "km": null,
    "municipio": "Iranduba",
    "id": 7,
-   "ocorrencia": "OC-2026-0002"
+   "ocorrencia": "OC-2026-0002",
+   "arquivo": "http://web.archive.org/web/20261207234820/https://novo2026.portaldoholanda.com.br/amazonas/motociclista-morre-apos-bater-na-traseira-de-carro-em-rodovia-no-amazonas",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://www.portaldoholanda.com.br/policial/jovem-morre-apos-se-envolver-em-colisao-na-avenida-autaz-mirim-em-manaus",
@@ -3638,7 +3644,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 8,
-   "ocorrencia": "OC-2026-0001"
+   "ocorrencia": "OC-2026-0001",
+   "arquivo": "https://web.archive.org/web/20261208215515/https://www.portaldoholanda.com.br/policial/jovem-morre-apos-se-envolver-em-colisao-na-avenida-autaz-mirim-em-manaus",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://ac24horas.com/2026/12/05/apos-acidente-aereo-que-matou-quatro-pessoas-mp-fiscaliza-aerodromo-de-manoel-urbano/",
@@ -3876,7 +3884,9 @@
    "km": null,
    "municipio": null,
    "id": 18,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "http://web.archive.org/web/20261207235003/https://yaconews.com/acre/motociclista-morre-acidente-rotatoria-da-manga/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://nahoradanoticia.com.br/cidades/jovem-morre-no-hospital-apos-sofrer-grave-acidente-de-motocicleta-em-manoel-urbano/",
@@ -4162,7 +4172,9 @@
    "km": null,
    "municipio": null,
    "id": 30,
-   "ocorrencia": "OC-2026-0011"
+   "ocorrencia": "OC-2026-0011",
+   "arquivo": "http://web.archive.org/web/20261207235020/https://radaramazonico.com.br/motociclista-morre-em-colisao-violenta-na-am-070/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://www.riosdenoticias.com.br/homem-morre-apos-ter-corpo-partido-ao-meio-em-grave-acidente-na-am-070-em-manacapuru/",
@@ -5661,7 +5673,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 94,
-   "ocorrencia": "OC-2025-0057"
+   "ocorrencia": "OC-2025-0057",
+   "arquivo": "http://web.archive.org/web/20261207235220/https://d24am.com/amazonas/tres-adultos-e-uma-crianca-ficam-feridos-em-acidente-na-rodovia-am-010/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://portaldozacarias.com.br/site/noticia/grave-acidente-deixa-quatro-pessoas-feridas-na-rodovia-am-010--que-liga-manaus-ao-municipio-de-itacoatiara--veja-video/",
@@ -6353,7 +6367,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 124,
-   "ocorrencia": "OC-2024-0068"
+   "ocorrencia": "OC-2024-0068",
+   "arquivo": "http://web.archive.org/web/20261207235235/https://d24am.com/amazonas/video-testemunha-descreve-acidente-na-am-010-a-carreta-rodou-na-curva/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/12/20/am-010-e-liberada-sete-horas-apos-ser-interditada-por-conta-de-acidente-entre-onibus-e-carreta.ghtml",
@@ -6556,7 +6572,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 133,
-   "ocorrencia": "OC-2024-0071"
+   "ocorrencia": "OC-2024-0071",
+   "arquivo": "https://web.archive.org/web/20261208215804/https://www.portaldoholanda.com.br/amazonas/transamazonica-divulga-nota-de-pesar-apos-acidente-de-onibus-com-mortes-na-am-010",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://ochefaodanoticia.com.br/policia/am-010-tres-m0rtes-confirmadas-e-varios-feridos-em-colisao-entre-carreta-e-onibus/",
@@ -7353,7 +7371,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 167,
-   "ocorrencia": "OC-2023-0096"
+   "ocorrencia": "OC-2023-0096",
+   "arquivo": "http://web.archive.org/web/20261207235559/https://portaldozacarias.com.br/site/noticia/2023/imagens-fortes--carro-em-alta-velocidade-capota-e-casal-fica-gravemente-ferido-no-quilometro-22-da-rodovia-am-010/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://www.manaus.am.gov.br/noticia/sensibilizacao/prefeitura-de-manaus-realizou-blitz-manaus-sem-fumaca-2023-para-combater-queimadas-urbanas/",
@@ -8109,7 +8129,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 199,
-   "ocorrencia": "OC-2022-0120"
+   "ocorrencia": "OC-2022-0120",
+   "arquivo": "http://web.archive.org/web/20261207235845/https://amazonas1.com.br/acidente-na-estrada-am-010-deixa-tres-pessoas-feridas/",
+   "arquivado_em": "2026-12-08"
   },
   {
    "url": "https://www.acritica.com/manaus/grave-acidente-na-rodovia-am-010-deixa-duas-pessoas-feridas/",
