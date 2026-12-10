@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-08 21:54",
+  "atualizado": "2026-12-10 00:46",
   "noticias": 352,
   "ocorrencias": 238,
-  "arquivadas_wayback": 343
+  "arquivadas_wayback": 344
  },
  "ocorrencias": [
   {
@@ -4836,7 +4836,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 58,
-   "ocorrencia": "OC-2025-0032"
+   "ocorrencia": "OC-2025-0032",
+   "arquivo": "http://web.archive.org/web/20261208215613/https://d24am.com/amazonas/jovem-de-19-anos-morre-apos-grave-acidente-na-am-010/",
+   "arquivado_em": "2026-12-10"
   },
   {
    "url": "https://www.riosdenoticias.com.br/jovem-de-18-anos-morre-apos-colisao-entre-moto-e-carro-na-am-010/",
