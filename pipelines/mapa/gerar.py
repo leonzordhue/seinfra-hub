@@ -192,8 +192,11 @@ def gerar_tiles(malha_fina, nomes_ibge, saida):
     camadas = {
         "municipios": limpa(malha_fina, lambda p: {"cod": p.get("codarea"), "nome": nomes_ibge.get(p.get("codarea"))}),
         "rodovias": limpa(atlas("RODOVIAS_ESTADUAIS_AMAZONAS.geojson"), rod_keys),
-        "federais": limpa(atlas("RODOVIAS_FEDERAIS.geojson"), lambda p: {"br": p.get("Codigo_BR")}),
-        "ramais": limpa(atlas("RAMAIS_SEINFRA.geojson"), lambda p: {}),
+        # [Proton] 11/12/2026: campos mínimos para a ficha do ramal e da federal no mapa (antes iam vazios e o clique caía no município)
+        "federais": limpa(atlas("RODOVIAS_FEDERAIS.geojson"), lambda p: {"br": p.get("Codigo_BR"), "snv": p.get("Codigo_SNV"),
+                                                                          "sup": p.get("Superficie"), "ext": p.get("Extensao")}),
+        "ramais": limpa(atlas("RAMAIS_SEINFRA.geojson"), lambda p: {"cod": p.get("CÓDIGO"), "nome": p.get("Descriçã") or p.get("Descriç_1"),
+                                                                   "mun": p.get("Município"), "rod": p.get("Rodovia/Es")}),
         "hidrovias": limpa(atlas("HIDROVIAS.geojson"), lambda p: {}),
     }
     with tempfile.TemporaryDirectory() as tmp:

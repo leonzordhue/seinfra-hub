@@ -2775,6 +2775,10 @@ function mkMap(id, opts) {
       center: (opts && opts.center) || [-4.0, -63.0],
       zoom: (opts && opts.zoom) || 5,
       preferCanvas: true,
+      // [Proton] 11/12/2026 (Paulo: "não consigo clicar no ramal/rodovia, o município sobrepõe"). No canvas, a linha só
+      // pegava o clique a meia espessura (0,8 px num ramal de 1,6 px) e o clique caía no polígono do município, que cobre
+      // todo o território. Tolerância de 6 px (10 no toque) para as linhas; o polígono continua clicável longe delas.
+      renderer: L.canvas({ tolerance: L.Browser.mobile ? 10 : 6 }),
     });
     // CARTO passou a exigir chave (tile "API KEY REQUIRED", nov/2026): satélite claro estilo Google Earth
     baseSatClara(18).addTo(map);
@@ -2829,6 +2833,8 @@ function setActiveSidebar(id) {
 
 async function loadModule(id) {
   if (!HUB.modules[id]) return;
+  // [Proton] 11/12/2026: na versão pública a Condição Viária está desativada por enquanto (pedido do Paulo)
+  if (id === "icm" && document.documentElement.classList.contains("publico")) id = "atlas";
   // Planejamento abre a plataforma externa de planejamento de obra rodoviária
   if (id === "planejamento") {
     window.open("https://leonzordhue.github.io/Planejamento-rodoviario", "_blank", "noopener");

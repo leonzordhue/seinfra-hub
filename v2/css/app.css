@@ -499,3 +499,57 @@ h1[tabindex="-1"]:focus { outline: none; }
 .nav-grupo button[aria-expanded="false"]::after { transform: rotate(-45deg); margin-bottom: 0; }
 .nav-grupo button:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .nav-grupo button::after { transition: none; } }
+
+/* ═════════════ v4 · casca no modelo do painel-dmob · [Proton] 11/12/2026 ═════════════
+   Menu azul SEINFRA com ícone em caixa, item ativo em dourado, contador dourado, menu recolhível em trilho.
+   Vale para a pública (raiz) e a interna (v2): as duas carregam este arquivo. Concepção: projetos/dmob/seinfra-hub/CONCEPCAO-v4-casca-e-mapa.md */
+:root { --lat-bg: #002D72; --lat-tinta: rgba(255,255,255,.82); --lat-fraca: rgba(255,255,255,.62); --lat-linha: rgba(255,255,255,.12); --lat-w: 264px; }
+:root[data-theme="dark"] { --lat-bg: #0A1A3A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --lat-bg: #0A1A3A; } }
+@media (min-width: 901px) { .casca { grid-template-columns: var(--lat-w) minmax(0, 1fr); } }
+.lateral { background: var(--lat-bg); border-right: 0; color: var(--lat-tinta); scrollbar-color: rgba(255,255,255,.22) transparent; }
+.marca, :root[data-theme="dark"] .marca { background: transparent; border-bottom: 1px solid var(--lat-linha); padding: 18px 18px 16px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .marca { background: transparent; } }
+.marca-sinal svg { width: 40px; height: 40px; }
+.marca span span { color: var(--lat-fraca); }
+.nav { padding: 8px 12px 0; }
+.nav-grupo { color: var(--lat-fraca); font-size: 12px; letter-spacing: .07em; padding: 16px 4px 6px 8px; }
+.nav-grupo button:hover { color: #fff; }
+.nav-grupo button:focus-visible, .lateral a:focus-visible, .lateral button:focus-visible { outline: 2px solid #F5A623; outline-offset: 2px; }
+.nav a { gap: 12px; padding: 5px 10px 5px 7px; margin: 2px 0; border-radius: 10px; border-left: 3px solid transparent; color: var(--lat-tinta); font-size: 14px; font-weight: 500; transition: background-color .14s, color .14s; }
+.nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+.nav a[aria-current="page"] { background: rgba(245,166,35,.16); border-left-color: #F5A623; color: #fff; font-weight: 600; }
+.nav-ico { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.07); transition: background-color .14s; }
+.nav a:hover .nav-ico { background: rgba(255,255,255,.15); }
+.nav a[aria-current="page"] .nav-ico { background: rgba(245,166,35,.22); border-color: rgba(245,166,35,.35); color: #F5A623; }
+.nav-rot { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nav-badge { margin-left: auto; flex: none; min-width: 24px; padding: 1px 7px; border-radius: 999px; background: #F5A623; color: #001E50; font: 700 12px/18px var(--f-corpo); text-align: center; font-variant-numeric: tabular-nums; }
+.nav svg.ext { color: var(--lat-fraca); }
+.lateral .rodape { color: var(--lat-fraca); border-top-color: var(--lat-linha); display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
+.recolher { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--lat-linha); background: transparent; color: var(--lat-tinta); cursor: pointer; }
+.recolher:hover { background: rgba(255,255,255,.1); color: #fff; }
+.recolher svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+.selo-interno { flex: none; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--alerta); background: var(--alerta-bg); border: 1px solid currentColor; border-radius: 4px; padding: 2px 8px; }
+/* menu recolhido (só no computador): trilho de ícones; o nome continua para o leitor de tela */
+@media (min-width: 901px) {
+  html.nav-curta { --lat-w: 76px; }
+  html.nav-curta .marca { justify-content: center; padding: 18px 0 16px; }
+  html.nav-curta .marca > span:last-child, html.nav-curta .nav-rot, html.nav-curta .nav svg.ext { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  html.nav-curta .nav { padding: 8px 10px 0; }
+  html.nav-curta .nav a { justify-content: center; padding: 5px 0; border-left-width: 0; position: relative; }
+  html.nav-curta .nav a[aria-current="page"] { box-shadow: inset 3px 0 0 #F5A623; }
+  html.nav-curta .nav-badge { position: absolute; top: -2px; right: 2px; min-width: 18px; padding: 0 4px; font-size: 12px; line-height: 16px; }
+  html.nav-curta .nav-grupo { height: 1px; padding: 0; margin: 12px 8px; background: var(--lat-linha); overflow: hidden; }
+  html.nav-curta .nav-grupo + a, html.nav-curta .nav a[hidden] { display: flex; }
+  html.nav-curta .lateral .rodape { justify-content: center; padding: 12px 0 4px; }
+  html.nav-curta .lateral .rodape > span { display: none; }
+  html.nav-curta .recolher svg { transform: rotate(180deg); }
+}
+@media (max-width: 900px) { .recolher { display: none; } .selo-interno { display: none; } }
+/* telas desativadas na pública (dados.js, PUB_OFF): item sem link, com selo "Em breve" */
+.nav-off { display: flex; align-items: center; gap: 12px; padding: 5px 10px 5px 7px; margin: 2px 0; border-left: 3px solid transparent; border-radius: 10px; color: var(--lat-fraca); font-size: 14px; cursor: not-allowed; }
+.nav-off .nav-ico { opacity: .6; }
+.nav-off svg { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nav-breve { margin-left: auto; flex: none; font-size: 12px; font-weight: 600; color: var(--lat-fraca); border: 1px solid var(--lat-linha); border-radius: 999px; padding: 0 7px; line-height: 18px; white-space: nowrap; }
+@media (min-width: 901px) { html.nav-curta .nav-off { justify-content: center; padding: 5px 0; border-left-width: 0; } html.nav-curta .nav-breve { display: none; } }
+.nav-off .nav-rot { white-space: normal; line-height: 1.25; }

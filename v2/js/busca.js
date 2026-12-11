@@ -20,7 +20,7 @@ async function montar() {
   const [{ lista }, an, icm, lic, term, rodj] = await Promise.all([contratos(), talvez("sinistros_analise"), talvez("icm"), talvez("licitacoes"), talvez("terminais"),
     fetch("../pipelines/sinistros/rodovias.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
   const out = [];
-  document.querySelectorAll(".nav a[href]").forEach(a => out.push({ tipo: "Módulo", t: a.textContent.trim(), d: a.closest(".nav") ? grupoDe(a) : "", href: a.getAttribute("href"), ext: a.target === "_blank" }));
+  document.querySelectorAll(".nav a[href]").forEach(a => out.push({ tipo: "Módulo", t: (a.querySelector(".nav-rot") || a).textContent.trim(), d: a.closest(".nav") ? grupoDe(a) : "", href: a.getAttribute("href"), ext: a.target === "_blank" }));
   const muns = new Map();
   lista.forEach(c => {
     out.push({ tipo: "Contrato", t: c.id, d: `${c.sit || ""} · ${brlCurto(c.v_atual)} · ${(c.obj || "").slice(0, 110)}`, extra: `${c.emp} ${c.mun} ${c.obj}`, href: `#/briefings?contrato=${encodeURIComponent(c.id)}`, peso: c.grupo === "ativo" ? 1 : 0 });

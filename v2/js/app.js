@@ -1,7 +1,7 @@
 // DMOB Hub v2 · roteador e build log AKE. [Nexus] 23/11/2026
 import { destruirGraficos, fecharGaveta, $ } from "./ui.js";
 import { teste, data } from "./fmt.js";
-import { carregar, talvez, PUBLICO, RAIZ } from "./dados.js";
+import { carregar, talvez, PUBLICO, PUB_OFF, RAIZ } from "./dados.js";
 import { abrirBusca, fecharBusca } from "./busca.js";
 
 // AKE UFT-1.0: build log append-only
@@ -14,13 +14,19 @@ window._VERSION_LOG = [
     descricao: "Design 'prancha técnica': faixa institucional, menu claro por tema, barra com trilha e busca global (Ctrl K), régua de KPIs, seções numeradas, escudo AM-xxx automático, malha do Amazonas em SVG próprio, painel do dia." },
   { v: "3.1.0", data: "2026-11-27", agente: "[Claude]",
     descricao: "Versão pública na raiz (index.html com data-publico=1): Visão geral, Mapa (só condição), malha e modais, Acessibilidade, Rios e queimadas, Atlas. Sem contratos, licitações, sinistros, briefings, consulta e campo. v1 movida para classico.html. Caminhos de dados resolvidos por import.meta.url. Rios e queimadas com texto para leigo." },
+  { v: "4.0.0", data: "2026-12-11", agente: "[Proton]",
+    descricao: "Casca no modelo do painel-dmob (menu azul, ícone em caixa, ativo dourado, contadores, menu recolhível em trilho, selo 'Uso interno'). Mapa 'sala de situação': mapa na altura da tela, busca de rodovia/município, legenda que isola a classe do IRI, resumo da malha, ficha lateral sem véu, faixa linear da condição por km, link da vista, onde estou e tela cheia. Concepção em projetos/dmob/seinfra-hub/CONCEPCAO-v4-casca-e-mapa.md." },
 ];
 window._VICIOS_CONHECIDOS = [
   { id: "VK-01", desc: "v1 tem API_KEY do Google exposta; a v2 só lê ../data/*.json gerado pelas rotinas (sem chave)." },
   { id: "VK-02", desc: "Sinistros vêm de notícias: rodovias perto de Manaus têm mais cobertura; a tendência cai quando a carga histórica ainda não terminou." },
+  { id: "VK-03", desc: "Clique em linha fina sobre polígono: MapLibre (pixel exato) e Leaflet canvas (meia espessura) quase nunca acertam a via e o clique cai no município. Sempre testar vias primeiro com tolerância (caixa de ±6 px no MapLibre; L.canvas({ tolerance: 6 }) no Leaflet). [Proton] 11/12/2026" },
+  { id: "VK-04", desc: "Regra de grade da casca fora de @media sobrescreve a coluna única do celular (v4 quebrou o 390 px no 1º teste). Toda regra de .casca/.lateral nova vai dentro de @media (min-width: 901px). [Proton] 11/12/2026" },
+  { id: "VK-05", desc: "mapa.pmtiles começa no zoom 4: enquadrar o AM no celular dava zoom 3,68 e o mapa abria vazio. minZoom do mapa = 4. Também: rótulo de classe IRI calculado pelo iri_medio (DNIT IPR-720), nunca pelo nivel_geral do icm.json, que usa outra regra. [Proton] 11/12/2026" },
 ];
 window._TENTATIVAS_FALHAS = [
   { data: "2026-11-23", o_que: "CDX do Wayback como fonte única do histórico", porque: "instável (offline de manhã, 503 em lote); fica como complemento do Google News, com retentativa e cache" },
+  { data: "2026-12-11", o_que: "testar o mapa local com python -m http.server", porque: "não atende Range; o PMTiles falha ('no content-length header') e o mapa fica sem geometria. Usar servidor com Range (scratchpad do Proton: servidor_range.py) ou o GitHub Pages" },
   { data: "2026-11-23", o_que: "índice de prioridade com normalização min-max", porque: "com 2 a 3 rodovias forçava 0 ou 1 (AM-010 ganhava tendência 1,0 com queda real); trocado por proporção da pior e escalas fixas" },
 ];
 
@@ -94,12 +100,21 @@ function abrirEmbutido(mod) {
   caixa.hidden = false; $("#conteudo").hidden = true;
 }
 
+// Telas desativadas na pública (dados.js, PUB_OFF): o item do menu vira texto "Em breve", sem link. [Proton] 11/12/2026
+document.querySelectorAll(".nav a[data-rota]").forEach(a => {
+  if (!PUB_OFF.has(a.dataset.rota)) return;
+  const s = document.createElement("span");
+  s.className = "nav-off"; s.setAttribute("aria-disabled", "true"); s.dataset.rotaOff = a.dataset.rota;
+  s.innerHTML = a.innerHTML + '<span class="nav-breve">Em breve</span>';
+  a.replaceWith(s);
+});
+
 let navId = 0;
 async function navegar() {
   const meu = ++navId;  // rota trocada durante um render lento: a antiga não mexe mais na página
   const [rota, qs] = (location.hash.replace(/^#\/?/, "") || "inicio").split("?");
-  const emb = rota.startsWith("m/") && EMBUTIDOS[rota.slice(2)] ? rota.slice(2) : null;
-  const id = emb ? rota : ROTAS[rota] ? rota : "inicio";
+  const emb = rota.startsWith("m/") && EMBUTIDOS[rota.slice(2)] && !PUB_OFF.has(rota) ? rota.slice(2) : null;
+  const id = emb ? rota : ROTAS[rota] && !PUB_OFF.has(rota) ? rota : "inicio";
   const el = $("#conteudo");
   fecharGaveta(); destruirGraficos();
   document.querySelectorAll(".nav a[data-rota]").forEach(a => a.dataset.rota === id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
@@ -165,4 +180,34 @@ navegar();
       aplica(aberto);
     };
   });
+}
+
+// v4 (modelo painel-dmob): menu recolhível em trilho, contadores dourados e selo da versão interna. [Proton] 11/12/2026
+{
+  const CHAVE = "dmob-nav-curta", raiz = document.documentElement;
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "recolher" });
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
+  const aplica = curta => {
+    raiz.classList.toggle("nav-curta", curta);
+    b.setAttribute("aria-pressed", String(curta));
+    b.setAttribute("aria-label", curta ? "Expandir o menu" : "Recolher o menu");
+    b.title = b.getAttribute("aria-label");
+    // no trilho só há ícone: a dica mostra o nome (o leitor de tela já lê o .nav-rot escondido)
+    document.querySelectorAll(".nav a").forEach(a => { if (curta) a.title = a.querySelector(".nav-rot")?.textContent || ""; else a.removeAttribute("title"); });
+    window.dispatchEvent(new Event("resize"));  // mapas e gráficos recalculam a largura
+  };
+  let curta = false;
+  try { curta = localStorage.getItem(CHAVE) === "1"; } catch { /* sem localStorage */ }
+  aplica(curta);
+  b.onclick = () => { curta = !curta; aplica(curta); try { localStorage.setItem(CHAVE, curta ? "1" : "0"); } catch { /* só nesta visita */ } };
+  $(".lateral .rodape")?.append(b);
+
+  const contador = (rota, n) => {
+    const a = document.querySelector(`.nav a[data-rota="${rota}"]`);
+    if (!a || !(n > 0)) return;
+    a.insertAdjacentHTML("beforeend", `<span class="nav-badge">${n}</span>`);
+  };
+  talvez("rodovias_info").then(d => contador("m/rodovias", Object.keys(d?.rodovias || {}).length));
+  talvez("terminais").then(d => contador("terminais", d?.entregues?.length));
+  if (!PUBLICO) $(".barra-app #tema")?.insertAdjacentHTML("beforebegin", '<span class="selo-interno" title="Esta versão tem contratos, valores e sinistros. A versão pública fica na raiz do site.">Uso interno</span>');
 }

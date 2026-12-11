@@ -5,6 +5,9 @@ export const RAIZ = new URL("../../", import.meta.url).href;
 export const V2 = `${RAIZ}v2/`;
 // Versão pública (raiz do site): sem contratos, licitações, sinistros, briefings e ferramentas internas.
 export const PUBLICO = document.documentElement.dataset.publico === "1";
+// Telas desativadas por enquanto na versão pública (Paulo, 11/12/2026): ficam no menu como "Em breve" e a rota volta à Visão geral.
+// Para reativar uma tela, tire o nome dela desta lista.
+export const PUB_OFF = new Set(PUBLICO ? ["acesso", "ambiente", "m/icm"] : []);
 
 export function carregar(nome) {
   if (!cache.has(nome)) {

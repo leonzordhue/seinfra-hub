@@ -1,6 +1,6 @@
 // Visão geral da versão pública (raiz do site): malha, modais, rios e queimadas, sem contratos nem sinistros. [Claude] 27/11/2026
 // Números: data/rodovias_info.json (traçado SEINFRA × malha IBGE), acesso.json (OSRM/IBGE), terminais.json, icm.json (RoadLab), hidro.json (ANA), queimadas.json (INPE).
-import { talvez, V2 } from "../dados.js";
+import { talvez, V2, PUB_OFF } from "../dados.js";
 import { esc, num, data } from "../fmt.js";
 import { kpi } from "../ui.js";
 
@@ -42,7 +42,7 @@ export async function render(el) {
     <div class="painel">
       <div class="resumo"><span class="eyebrow">Transporte no Amazonas</span>
         <p>${frase}</p>
-        <div class="acoes"><a class="btn pri" href="#/mapa">Abrir o mapa</a><a class="btn" href="#/m/rodovias">Rodovias estaduais</a><a class="btn" href="#/acesso">Acessibilidade</a></div>
+        <div class="acoes"><a class="btn pri" href="#/mapa">Abrir o mapa</a><a class="btn" href="#/m/rodovias">Rodovias estaduais</a>${PUB_OFF.has("acesso") ? "" : `<a class="btn" href="#/acesso">Acessibilidade</a>`}</div>
       </div>
       <div class="mapa-mini"><header><h2>Malha rodoviária estadual</h2><a class="mais" href="#/mapa">Mapa completo →</a></header>
         <div id="malha">${svg || `<p class="vazio">Mapa indisponível no momento.</p>`}</div>
@@ -58,7 +58,7 @@ export async function render(el) {
       ${R ? kpi("Municípios com aeródromo", num(R.com_aerodromo), `${num(R.com_voo_regular)} com voo regular`) : ""}
     </div>
 
-    ${H || Q ? `<section class="secao cartao"><header><div><h2>Rios e queimadas</h2><p>Situação mais recente, com dados da ANA e do INPE.</p></div><a class="mais" href="#/ambiente">Ver detalhes →</a></header>
+    ${(H || Q) && !PUB_OFF.has("ambiente") ? `<section class="secao cartao"><header><div><h2>Rios e queimadas</h2><p>Situação mais recente, com dados da ANA e do INPE.</p></div><a class="mais" href="#/ambiente">Ver detalhes →</a></header>
       <div class="corpo"><div class="grade g-kpi">
         ${est.length ? kpi("Estações em estiagem", `${num(emEst.length)} de ${num(est.length)}`, emEst.length ? emEst.map(e => e.nome).join(", ") : "nenhuma abaixo da cota de estiagem", emEst.length > 0) : ""}
         ${qa ? kpi(`Focos perto de rodovias em ${qa}`, num(Q.em_buffer[qa]), `a até ${num(Q._meta.buffer_km)} km · até ${data(Q._meta.gerado_em)}`) : ""}
@@ -68,7 +68,7 @@ export async function render(el) {
     <section class="secao"><h2>O que você encontra aqui</h2>
       <div class="indice" style="margin-top:8px">${grupos.filter(g => g.links.length).map(g => `<section><h3>${esc(g.t)}</h3>${g.links.map(a => {
         const h = a.getAttribute("href"), ic = a.querySelector("use")?.getAttribute("href") || "#i-inicio";
-        return `<a href="${esc(h)}"><svg aria-hidden="true"><use href="${ic}"/></svg><span><b>${esc(a.textContent.trim())}</b><small>${esc(DESCR[h] || "")}</small></span></a>`;
+        return `<a href="${esc(h)}"><svg aria-hidden="true"><use href="${ic}"/></svg><span><b>${esc((a.querySelector(".nav-rot") || a).textContent.trim())}</b><small>${esc(DESCR[h] || "")}</small></span></a>`;
       }).join("")}</section>`).join("")}</div>
     </section>`;
 

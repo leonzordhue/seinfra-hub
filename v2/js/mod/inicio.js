@@ -210,7 +210,7 @@ export async function render(el) {
     <section class="secao"><h2>Módulos do DMOB Hub</h2>
       <div class="indice" style="margin-top:8px">${grupos.filter(g => g.links.length).map(g => `<section><h3>${esc(g.t)}</h3>${g.links.map(a => {
         const h = a.getAttribute("href"), ic = a.querySelector("use")?.getAttribute("href") || "#i-inicio";
-        return `<a href="${esc(h)}"${a.target ? ' target="_blank" rel="noopener"' : ""}><svg aria-hidden="true"><use href="${ic}"/></svg><span><b>${esc(a.textContent.trim())}</b><small>${esc(DESCR[h] || (a.target ? "Abre em nova aba" : ""))}</small></span></a>`;
+        return `<a href="${esc(h)}"${a.target ? ' target="_blank" rel="noopener"' : ""}><svg aria-hidden="true"><use href="${ic}"/></svg><span><b>${esc((a.querySelector(".nav-rot") || a).textContent.trim())}</b><small>${esc(DESCR[h] || (a.target ? "Abre em nova aba" : ""))}</small></span></a>`;
       }).join("")}</section>`).join("")}</div>
     </section>`;
 
