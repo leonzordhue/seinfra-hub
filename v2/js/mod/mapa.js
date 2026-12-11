@@ -147,6 +147,7 @@ const CSS = `
 .mp-corpo { padding: 2px 8px 10px; border-top: 1px solid var(--borda); }
 .mp-rot { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); margin: 10px 4px 4px; }
 .mp-opcoes { display: grid; gap: 1px; }
+.mp-opcoes[hidden], .mp-rot[hidden] { display: none; }
 .mp-opcoes button { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; border: 0; background: none; padding: 7px 8px; border-radius: 4px; font-size: 13.5px; color: var(--tinta-2); cursor: pointer; }
 .mp-opcoes button::before { content: ""; box-sizing: border-box; width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid var(--borda-2); flex: none; }
 .mp-opcoes button:hover { background: var(--sup-2); color: var(--tinta); }
