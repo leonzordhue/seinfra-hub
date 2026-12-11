@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-10 00:46",
+  "atualizado": "2026-12-11 03:12",
   "noticias": 352,
   "ocorrencias": 238,
-  "arquivadas_wayback": 344
+  "arquivadas_wayback": 348
  },
  "ocorrencias": [
   {
@@ -4977,7 +4977,9 @@
    "km": "86",
    "municipio": "Rio Preto da Eva",
    "id": 64,
-   "ocorrencia": "OC-2025-0037"
+   "ocorrencia": "OC-2025-0037",
+   "arquivo": "http://web.archive.org/web/20261210004656/https://d24am.com/amazonas/video-motorista-passa-mal-e-sofre-acidente-com-feridos-na-am-010/",
+   "arquivado_em": "2026-12-11"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/viatura-capota-na-rodovia-am-010-e-policiais-ficam-feridos.ghtml",
@@ -7396,7 +7398,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 168,
-   "ocorrencia": "OC-2023-0097"
+   "ocorrencia": "OC-2023-0097",
+   "arquivo": "http://web.archive.org/web/20261210004950/https://www.manaus.am.gov.br/noticia/sensibilizacao/prefeitura-de-manaus-realizou-blitz-manaus-sem-fumaca-2023-para-combater-queimadas-urbanas/",
+   "arquivado_em": "2026-12-11"
   },
   {
    "url": "https://www.portaldoholanda.com.br/manaus/acao-manaus-sem-fumaca-incentiva-o-combate-a-queimadas-em-areas-urbanas",
@@ -7679,7 +7683,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 180,
-   "ocorrencia": "OC-2023-0106"
+   "ocorrencia": "OC-2023-0106",
+   "arquivo": "http://web.archive.org/web/20261208215935/https://portaldozacarias.com.br/site/noticia/2024/imagens-fortes--duas-motocicletas-sao-atropeladas-por-caminhonete-s10-e-quatro-pessoas-ficam-gravemente-feridas-na-rodovia-am-010--veja-video/",
+   "arquivado_em": "2026-12-11"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2022/12/17/tres-pessoas-ficam-feridas-apos-colisao-entre-carros-na-rodovia-am-070.ghtml",
@@ -8681,7 +8687,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 222,
-   "ocorrencia": "OC-2021-0135"
+   "ocorrencia": "OC-2021-0135",
+   "arquivo": "https://web.archive.org/web/20261211031528/https://www.manaus.am.gov.br/noticia/saude/prefeitura-promove-acao-educativa-de-combate-a-malaria-do-porto-de-manaus/",
+   "arquivado_em": "2026-12-11"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2021/10/21/motorista-de-caminhao-pipa-morre-apos-veiculo-tombar-na-am-010.ghtml",
