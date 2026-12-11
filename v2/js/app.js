@@ -100,14 +100,9 @@ function abrirEmbutido(mod) {
   caixa.hidden = false; $("#conteudo").hidden = true;
 }
 
-// Telas desativadas na pública (dados.js, PUB_OFF): o item do menu vira texto "Em breve", sem link. [Proton] 11/12/2026
-document.querySelectorAll(".nav a[data-rota]").forEach(a => {
-  if (!PUB_OFF.has(a.dataset.rota)) return;
-  const s = document.createElement("span");
-  s.className = "nav-off"; s.setAttribute("aria-disabled", "true"); s.dataset.rotaOff = a.dataset.rota;
-  s.innerHTML = a.innerHTML + '<span class="nav-breve">Em breve</span>';
-  a.replaceWith(s);
-});
+// Telas desativadas na pública (dados.js, PUB_OFF): o item sai do menu; grupo que fica vazio sai junto. [Proton] 11/12/2026
+document.querySelectorAll(".nav a[data-rota]").forEach(a => { if (PUB_OFF.has(a.dataset.rota)) a.remove(); });
+document.querySelectorAll(".nav .nav-grupo").forEach(g => { const n = g.nextElementSibling; if (!n || n.classList.contains("nav-grupo")) g.remove(); });
 
 let navId = 0;
 async function navegar() {
