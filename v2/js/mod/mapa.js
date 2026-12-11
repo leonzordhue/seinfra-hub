@@ -24,7 +24,8 @@ const APELIDO = { "AM-151": "Carlos Braga", "AM-450": "Anel Sul" };  // CLAUDE.m
 const IRI = [["Excelente", "até 1,9"], ["Bom", "1,9 a 2,7"], ["Regular", "2,7 a 3,5"], ["Ruim", "3,5 a 4,6"], ["Péssimo", "acima de 4,6"], ["Sem medição", ""]];
 const IRI_LIM = ["1,9", "2,7", "3,5", "4,6"];
 const COR_IRI = () => escuro() ? ["#3FB37A", "#8BCF6A", "#F5B544", "#F08C3A", "#F07A70", "#5B6777"] : ["#157347", "#4CAF50", "#F5A623", "#E8730C", "#C0392B", "#9AA5B5"];
-const CAMADAS = PUBLICO ? [["iri", "Condição (IRI)"]]
+// pública: só o cadastro das rodovias; a condição do pavimento (IRI) fica fora por enquanto (pedido do Paulo, 11/12/2026)
+const CAMADAS = PUBLICO ? [["rodovias", "Rodovias estaduais"]]
   : [["iri", "Condição (IRI)"], ["sinistros", "Sinistros por km"], ["obras", "Obras ativas"], ["invest", "Investimento por município"]];
 const EXTRAS = [["ramais", "Ramais", "RAMAIS_SEINFRA.geojson"], ["hidrovias", "Hidrovias", "HIDROVIAS.geojson"], ["federais", "Rodovias federais", "RODOVIAS_FEDERAIS.geojson"]];
 
@@ -209,8 +210,8 @@ export async function render(el, params) {
   const [_, mun, tr, an, ct, temTiles, hist, icm, info] = await Promise.all([
     carregarLibs(), talvez("mapa_municipios"), talvez("mapa_trechos"), PUBLICO ? null : talvez("sinistros_analise"), PUBLICO ? { lista: [] } : contratos(),
     fetch(`${RAIZ}data/mapa.pmtiles`, { method: "HEAD" }).then(r => r.ok).catch(() => false), PUBLICO ? null : historico().catch(() => null),
-    PUBLICO ? talvez("icm") : null, talvez("rodovias_info")]);  // cadastro nas duas versões: nomes na busca
-  if (PUBLICO) estado.camada = "iri";
+    null, talvez("rodovias_info")]);  // cadastro nas duas versões: nomes na busca
+  if (PUBLICO) { estado.camada = "rodovias"; estado.rodVis ??= true; }
   if (params?.get("camada") && CAMADAS.some(c => c[0] === params.get("camada"))) estado.camada = params.get("camada");
 
   const M = mun?.municipios || {};
@@ -222,7 +223,7 @@ export async function render(el, params) {
 
   el.innerHTML = `
     <div class="cab mp-cab"><div><h1>Mapa do Amazonas</h1>
-      <p>${PUBLICO ? "Rodovias estaduais do Amazonas e a condição do pavimento medida em campo. Clique numa rodovia, num trecho ou num município para ver os dados." : "Condição das rodovias estaduais, sinistros, obras ativas e investimento da SEINFRA por município. Clique num trecho, rodovia ou município para ver a ficha."}</p></div>
+      <p>${PUBLICO ? "Rodovias estaduais do Amazonas no cadastro da SEINFRA. Clique numa rodovia ou num município para ver os dados." : "Condição das rodovias estaduais, sinistros, obras ativas e investimento da SEINFRA por município. Clique num trecho, rodovia ou município para ver a ficha."}</p></div>
       <div class="fontes">${fonte("municípios", mun?._meta?.gerado_em?.slice(0, 10) || "—")}${fonte("trechos", tr?._meta?.gerado_em?.slice(0, 10) || "—")}${fonte("geometria", temTiles ? "PMTiles" : "GeoJSON")}</div></div>
     ${mun && tr ? "" : `<div class="aviso" style="margin-bottom:16px">${PUBLICO ? "<b>Parte dos dados do mapa está indisponível no momento.</b> Por enquanto aparecem só os traçados." : `<b>Dados do mapa ainda não gerados.</b> Rode o robô "Mapa (semanal)" (pipelines/mapa/gerar.py); por enquanto aparecem só as geometrias.`}</div>`}
     <div class="mp-kpis" id="kpis" aria-live="polite"></div>
@@ -241,7 +242,7 @@ export async function render(el, params) {
           <div class="mp-rot" id="rotTema"${CAMADAS.length < 2 ? " hidden" : ""}>Tema do mapa</div>
           <div class="mp-opcoes" id="fCamada" role="group" aria-labelledby="rotTema"${CAMADAS.length < 2 ? " hidden" : ""}>${CAMADAS.map(([v, r]) => `<button type="button" data-v="${v}" aria-pressed="${estado.camada === v}">${r}</button>`).join("")}</div>
           <div class="seg" id="fHab" role="group" aria-label="Medida do investimento"${estado.camada === "invest" ? "" : ' style="display:none"'}><button type="button" data-v="" aria-pressed="${!estado.porHab}">Valor total</button><button type="button" data-v="1" aria-pressed="${estado.porHab}">Por habitante</button></div>
-          <div class="mp-rot">Sobrepor</div>
+          ${PUBLICO ? `<div class="mp-rot">Camadas do mapa</div><label class="mp-extra"><input type="checkbox" id="fRod" ${estado.rodVis ? "checked" : ""}> Rodovias estaduais</label>` : `<div class="mp-rot">Sobrepor</div>`}
           ${EXTRAS.map(([v, r]) => `<label class="mp-extra"><input type="checkbox" data-x="${v}" ${estado.extras[v] ? "checked" : ""}> ${r}</label>`).join("")}
           ${matchMedia("(hover: hover)").matches ? `<div class="mp-rot">Visualização</div>
           <label class="mp-extra" title="Inclina o mapa; o município sob o mouse sobe em relevo"><input type="checkbox" id="f3d" ${estado.tresD ? "checked" : ""}> Visão em 3D (relevo)</label>` : ""}
@@ -251,7 +252,7 @@ export async function render(el, params) {
     </div>
     <details class="secao cartao"><summary style="padding:14px 18px;cursor:pointer;font-weight:600;color:var(--tinta)">Métodos e fontes</summary>
       <div class="corpo"><dl class="ficha">
-        <dt>Condição</dt><dd>IRI médio de cada trecho de 1 km do levantamento RoadLab Pro (data/icm.json), classificado pelo DNIT, Manual de Restauração de Pavimentos Asfálticos (IPR-720, 2006): excelente até 1,9; bom até 2,7; regular até 3,5; ruim até 4,6; péssimo acima de 4,6 m/km. Condição preliminar, não é o ICM oficial do DNIT. ${PUBLICO ? "" : esc(tr?._meta?.metodologia || "")}</dd>
+        ${PUBLICO ? `<dt>Rodovias estaduais</dt><dd>Traçado, extensão e municípios atravessados conforme o cadastro de rodovias estaduais da SEINFRA-AM.</dd>` : `<dt>Condição</dt><dd>IRI médio de cada trecho de 1 km do levantamento RoadLab Pro (data/icm.json), classificado pelo DNIT, Manual de Restauração de Pavimentos Asfálticos (IPR-720, 2006): excelente até 1,9; bom até 2,7; regular até 3,5; ruim até 4,6; péssimo acima de 4,6 m/km. Condição preliminar, não é o ICM oficial do DNIT. ${esc(tr?._meta?.metodologia || "")}</dd>`}
         ${PUBLICO ? `<dt>Municípios</dt><dd>Limites municipais e população estimada pelo IBGE (${esc(mun?._meta?.ano_populacao || "")}). A extensão de cada rodovia por município é medida sobre o traçado da SEINFRA.</dd>` : `<dt>Sinistros</dt><dd>Rodovia pintada pelas ocorrências por 100 km por ano (análise do módulo Sinistros); trechos destacados quando a notícia informa o km. A base são notícias, não boletins de ocorrência.</dd>
         <dt>Obras ativas</dt><dd>Contratos em andamento, vigentes, a iniciar ou em recebimento no e-Obras. Rodovia citada só como localização não conta como obra da rodovia.</dd>
         <dt>Municípios</dt><dd>${esc(mun?._meta?.metodologia || "")} Fonte: ${esc(mun?._meta?.fonte || "")}.</dd>`}
@@ -376,7 +377,11 @@ export async function render(el, params) {
     $("#fHab", el).style.display = c === "invest" ? "" : "none";
     $("#painelAtual", el).textContent = CAMADAS.find(x => x[0] === c)[1];
     let fill = "#000", fillOp = 0, rodCor = corLinha, rodW = 2, trVis = "none", trPaint = {}, html = "";
-    if (c === "iri") {
+    if (c === "rodovias") {
+      rodW = ["interpolate", ["linear"], ["zoom"], 5, 2.5, 10, 4];
+      html = `<b>Rodovias estaduais<small>cadastro SEINFRA · ${num(Object.keys(info?.rodovias || {}).length)} rodovias</small></b>
+        ${estado.rodVis ? sw(corLinha, "Rodovia estadual", true) : `<p>Camada desligada.</p>`}<p>Clique numa rodovia para ver extensão e municípios.</p>`;
+    } else if (c === "iri") {
       const k = COR_IRI();
       trVis = "visible";
       trPaint = { "line-color": ["match", ["get", "classe"], ...IRI.slice(0, 5).flatMap(([n], i) => [n, k[i]]), k[5]], "line-width": ["interpolate", ["linear"], ["zoom"], 5, 3, 10, 6] };
@@ -418,6 +423,7 @@ export async function render(el, params) {
     // realce translúcido em qualquer camada (o tom opaco do relevo escondia o que há embaixo)
     m.setPaintProperty("mun-3d", "fill-extrusion-color", fillOp > 0 ? fill : "#1A4A96");
     m.setPaintProperty("rod-linha", "line-color", rodCor); m.setPaintProperty("rod-linha", "line-width", rodW);
+    if (PUBLICO) ["rod-linha", "rod-sel"].forEach(id => m.setLayoutProperty(id, "visibility", estado.rodVis ? "visible" : "none"));
     m.setLayoutProperty("tr-linha", "visibility", trVis);
     for (const [p, v] of Object.entries(trPaint)) m.setPaintProperty("tr-linha", p, v);
     if (c !== "sinistros") m.setPaintProperty("tr-linha", "line-opacity", 1);
@@ -472,7 +478,7 @@ export async function render(el, params) {
   function vista(q) {
     atual = q;
     const p = new URLSearchParams();
-    if (estado.camada !== "iri") p.set("camada", estado.camada);
+    if (estado.camada !== CAMADAS[0][0]) p.set("camada", estado.camada);
     for (const [k, v] of Object.entries(q)) if (v != null && v !== "") p.set(k, v);
     const h = "#/mapa" + (String(p) ? "?" + p : "");
     if (location.hash !== h) history.replaceState(null, "", h);
@@ -551,6 +557,14 @@ export async function render(el, params) {
   const card = (r, v, s, cor) => `<div class="mp-kpi" style="--k:${cor}"><div class="r">${r}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
   function resumo(c) {
     const k = COR_IRI();
+    if (c === "rodovias") {
+      const rs = Object.entries(info?.rodovias || {}).map(([cod, x]) => [cod, (x.municipios || []).reduce((t, m) => t + m.km, 0), x.municipios || []]);
+      const ext = rs.reduce((t, r) => t + r[1], 0), muns = new Set(rs.flatMap(r => r[2].map(m => m.nome))), maior = [...rs].sort((a, b) => b[1] - a[1])[0];
+      return card("Rodovias estaduais", num(rs.length), "no cadastro da SEINFRA", "var(--azul)")
+        + card("Extensão cadastrada", `${num(ext, 0)}<small>km</small>`, "soma do traçado por município", "#F5A623")
+        + card("Municípios atravessados", `${num(muns.size)}<small>de 62</small>`, "por ao menos uma rodovia estadual", "#4CAF50")
+        + card("Maior rodovia", maior ? esc(maior[0]) : "—", maior ? `${num(maior[1], 0)} km no cadastro` : "", "var(--tinta-3)");
+    }
     if (c === "iri") {
       let kmI = 0, soma = 0;
       (tr?.features || []).forEach(({ properties: p }) => { if (p.iri != null) { const e = (p.ext_m || 1000) / 1000; kmI += e; soma += p.iri * e; } });
@@ -620,15 +634,14 @@ export async function render(el, params) {
   Object.entries(info?.rodovias || {}).forEach(([cod, x]) => (x.municipios || []).forEach(({ nome, km }) =>
     (rodPorMun.get(semAcento(nome)) || rodPorMun.set(semAcento(nome), []).get(semAcento(nome))).push({ cod, km })));
   function fichaRodoviaPub(r, sobre, extra) {
-    const x = info?.rodovias?.[r], c = rodIcm.get(r);
+    const x = info?.rodovias?.[r];
     const ext = (x?.municipios || []).reduce((t, m) => t + m.km, 0);
     ficha(`<div class="mp-ficha"><span class="mp-sobre">${esc(sobre)}</span><h2>${nomeRod(r)}</h2>${x?.nome_alt ? `<p class="mp-intro">${esc(x.nome_alt)}</p>` : ""}${extra}
       <div class="grade g-kpi">
         ${kpi("Extensão no cadastro", ext ? `${num(ext, 1)} km` : "—", "traçado da SEINFRA")}
-        ${kpi("IRI médio", c?.iri_medio != null ? num(c.iri_medio, 2) : "—", c?.iri_medio != null ? `m/km · ${classeDe(c.iri_medio)}` : "sem levantamento")}
-        ${kpi("Pavimento", esc(c?.pavimento || "—"), c ? `${num(c.extensao_levantada_km, 0)} km levantados` : "")}
+        ${kpi("Municípios", num(x?.municipios?.length || 0), "atravessados")}
+        ${kpi("Região", esc((x?.regiao || []).join(", ") || "—"), "")}
       </div>
-      ${faixaLinear(r)}
       ${x?.municipios?.length ? `<h3>Municípios atravessados <span>${num(x.municipios.length)}</span></h3>
         <ul class="mp-lista">${x.municipios.map(m => `<li><div class="l1"><b>${esc(m.nome)}</b><span class="v">${num(m.km, 1)} km</span></div></li>`).join("")}</ul>` : ""}</div>`);
   }
@@ -740,6 +753,7 @@ export async function render(el, params) {
     $$("#fHab button", el).forEach(x => x.setAttribute("aria-pressed", x === b));
     pintar();
   });
+  $("#fRod", el)?.addEventListener("change", e => { estado.rodVis = e.target.checked; if (!estado.rodVis) fecharFicha(); pintar(); });
   $$("[data-x]", el).forEach(i => i.onchange = () => { estado.extras[i.dataset.x] = i.checked; ligarExtra(i.dataset.x, i.checked); pintar(); });
   EXTRAS.forEach(([v]) => estado.extras[v] && ligarExtra(v, true));
   const c3d = $("#f3d", el);
@@ -754,7 +768,7 @@ export async function render(el, params) {
   m.fitBounds([[-73.8, -9.9], [-56.1, 2.3]], { padding: largo ? { top: 20, bottom: 20, left: 250, right: 20 } : { top: 60, bottom: 190, left: 10, right: 10 }, duration: 0 });
   // link da vista: #/mapa?rod=AM-010[&km=12] ou ?mun=1302603 abre a ficha e enquadra
   const pr = params?.get("rod"), pm = params?.get("mun"), pk = params?.get("km");
-  if (pr) m.once("idle", () => (pk != null && pk !== "" ? abrirKm(pr, +pk, true) : abrirRodovia(pr, true)));
+  if (pr) m.once("idle", () => (!PUBLICO && pk != null && pk !== "" ? abrirKm(pr, +pk, true) : abrirRodovia(pr, true)));
   else if (pm && M[pm]) abrirMun(pm, true);
 }
 

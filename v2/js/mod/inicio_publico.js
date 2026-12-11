@@ -5,7 +5,7 @@ import { esc, num, data } from "../fmt.js";
 import { kpi } from "../ui.js";
 
 const DESCR = {
-  "#/mapa": "Rodovias estaduais e condição do pavimento",
+  "#/mapa": "Rodovias estaduais, ramais e municípios",
   "#/m/rodovias": "Cadastro das rodovias estaduais", "#/m/ramais": "Ramais e estradas vicinais por município",
   "#/m/viario": "Ruas e vias urbanas por município", "#/m/aerodromos": "Aeródromos do estado",
   "#/terminais": "Terminais flutuantes entregues", "#/m/icm": "Irregularidade (IRI) e buracos medidos em campo",
@@ -18,7 +18,7 @@ export async function render(el) {
     talvez("hidro"), talvez("queimadas"), fetch(`${V2}img/malha-am.svg`).then(r => r.ok ? r.text() : "").catch(() => "")]);
   const rods = Object.values(info?.rodovias || {});
   const ext = rods.reduce((t, r) => t + (r.municipios || []).reduce((s, m) => s + m.km, 0), 0);
-  const R = ac?.resumo;
+  const R = PUB_OFF.has("acesso") ? null : ac?.resumo;  // números da Acessibilidade saem junto com a tela
   const kmLev = (icm?.rodovias || []).reduce((t, r) => t + (r.extensao_levantada_km || 0), 0);
   const est = H?.estacoes || [], emEst = est.filter(e => e.ultima.situacao === "estiagem");
   const qa = Q?.anos?.at(-1), q30 = (Q?.recentes || []).filter(p => p[4]).length;
@@ -54,7 +54,7 @@ export async function render(el) {
       ${rods.length ? kpi("Rodovias estaduais", num(rods.length), `cerca de ${num(ext, 0)} km de traçado`) : ""}
       ${R ? kpi("Sedes ligadas a Manaus por estrada", `${num(R.com_ligacao)} de ${num(R.municipios)}`, `${num(R.com_ligacao_via_balsa)} com travessia de balsa`, true) : ""}
       ${term ? kpi("Terminais fluviais entregues", num(term.entregues.length), `${num(new Set(term.entregues.map(t => t.municipio)).size)} municípios`) : ""}
-      ${icm ? kpi("Pavimento avaliado em campo", `${num(kmLev, 0)} km`, `${num(icm.rodovias.length)} rodovias`) : ""}
+      ${icm && !PUB_OFF.has("m/icm") ? kpi("Pavimento avaliado em campo", `${num(kmLev, 0)} km`, `${num(icm.rodovias.length)} rodovias`) : ""}
       ${R ? kpi("Municípios com aeródromo", num(R.com_aerodromo), `${num(R.com_voo_regular)} com voo regular`) : ""}
     </div>
 
