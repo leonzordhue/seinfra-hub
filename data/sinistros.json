@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-11 03:12",
+  "atualizado": "2026-12-12 03:10",
   "noticias": 352,
   "ocorrencias": 238,
-  "arquivadas_wayback": 348
+  "arquivadas_wayback": 352
  },
  "ocorrencias": [
   {
@@ -4699,7 +4699,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 52,
-   "ocorrencia": "OC-2025-0029"
+   "ocorrencia": "OC-2025-0029",
+   "arquivo": "http://web.archive.org/web/20261211031224/https://d24am.com/amazonas/video-carro-capota-em-curva-da-am-010-e-chama-atencao-de-motoristas/",
+   "arquivado_em": "2026-12-12"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2025/02/17/colisao-entre-dois-carros-deixa-cinco-feridos-na-am-010.ghtml",
@@ -5423,7 +5425,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 83,
-   "ocorrencia": "OC-2025-0050"
+   "ocorrencia": "OC-2025-0050",
+   "arquivo": "http://web.archive.org/web/20261211031242/https://d24am.com/amazonas/am-010-dois-motoristas-morrem-apos-colisao-identidades-sao-reveladas/",
+   "arquivado_em": "2026-12-12"
   },
   {
    "url": "https://amazonasatual.com.br/acidente-entre-cacamba-e-onibus-mata-2-pessoas-na-am-010-neste-domingo/",
@@ -6463,7 +6467,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 128,
-   "ocorrencia": "OC-2024-0068"
+   "ocorrencia": "OC-2024-0068",
+   "arquivo": "http://web.archive.org/web/20261211031257/https://d24am.com/amazonas/video-vitimas-sao-resgatadas-apos-acidente-na-am-010-4-morreram/",
+   "arquivado_em": "2026-12-12"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2024/12/20/carreta-estava-a-mais-de-100-kmh-quando-colidiu-contra-onibus-em-rodovia-no-am-aponta-pericia.ghtml",
@@ -7022,7 +7028,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 152,
-   "ocorrencia": "OC-2024-0084"
+   "ocorrencia": "OC-2024-0084",
+   "arquivo": "http://web.archive.org/web/20261211031411/https://amazonasatual.com.br/acidente-entre-caminhoes-causa-vazamento-de-gas-na-am-010/",
+   "arquivado_em": "2026-12-12"
   },
   {
    "url": "https://d24am.com/amazonas/video-acidente-grave-entre-caminhoes-deixa-via-interditada-na-am-010/",

@@ -1,18 +1,18 @@
 {
  "_meta": {
-  "gerado": "2026-12-11 03:16",
+  "gerado": "2026-12-12 03:10",
   "periodo": [
    "2019-01-01",
-   "2026-12-11"
+   "2026-12-12"
   ],
-  "anos_observados": 7.94,
+  "anos_observados": 7.95,
   "fonte_base": {
    "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
    "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-   "atualizado": "2026-12-11 03:12",
+   "atualizado": "2026-12-12 03:10",
    "noticias": 352,
    "ocorrencias": 238,
-   "arquivadas_wayback": 348
+   "arquivadas_wayback": 352
   },
   "metodos": {
    "ups": "DENATRAN (1987), Manual de identificação, análise e tratamento de pontos negros: morte 13, atropelamento com ferido 6, ferido 4, só danos 1",
@@ -47,7 +47,7 @@
   "feridos": 410,
   "ups": 2105,
   "noticias": 352,
-  "arquivadas_wayback": 348,
+  "arquivadas_wayback": 352,
   "rodovias_com_registro": 7,
   "ultimos_12m": 29,
   "12m_anteriores": 44,
@@ -269,12 +269,12 @@
     4.97,
     7.09
    ],
-   "fatais_100km_ano": 3.473,
+   "fatais_100km_ano": 3.472,
    "fatais_ic95": [
-    2.727,
-    4.361
+    2.726,
+    4.359
    ],
-   "ups_100km_ano": 52.43,
+   "ups_100km_ano": 52.41,
    "ultimos_12m": 11,
    "media_anual_36m_antes": 17.0,
    "tendencia": 0.65,
@@ -353,7 +353,7 @@
    },
    "posicao": 3,
    "faixa": "Baixa",
-   "leitura": "127 ocorrências desde 2019 (74 com morte); 3,473 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
+   "leitura": "127 ocorrências desde 2019 (74 com morte); 3,472 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
   },
   "AM-070": {
    "ocorrencias": 83,
@@ -365,17 +365,17 @@
    "taxa_100km_ano": 12.52,
    "taxa_ic95": [
     9.97,
-    15.52
+    15.51
    ],
-   "fatais_100km_ano": 8.447,
+   "fatais_100km_ano": 8.444,
    "fatais_ic95": [
-    6.38,
-    10.969
+    6.378,
+    10.965
    ],
-   "ups_100km_ano": 122.93,
+   "ups_100km_ano": 122.89,
    "ultimos_12m": 11,
-   "media_anual_36m_antes": 8.0,
-   "tendencia": 1.38,
+   "media_anual_36m_antes": 7.67,
+   "tendencia": 1.43,
    "trechos_criticos": [
     {
      "km_ini": 5,
@@ -435,17 +435,17 @@
     }
    ],
    "ultima": "2026-12-04",
-   "prioridade": 65.7,
+   "prioridade": 66.5,
    "fatores": {
     "ups": 1.0,
     "fatal": 1.0,
-    "tendencia": 0.38,
+    "tendencia": 0.43,
     "iri": 0.0,
     "sem_obra": 0.0
    },
    "posicao": 1,
    "faixa": "Alta",
-   "leitura": "83 ocorrências desde 2019 (56 com morte); 8,447 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); alta recente: 11 nos últimos 12 meses (×1,38 sobre a média); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
+   "leitura": "83 ocorrências desde 2019 (56 com morte); 8,444 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); alta recente: 11 nos últimos 12 meses (×1,43 sobre a média); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
   },
   "AM-151": {
    "ocorrencias": 1,
@@ -462,7 +462,7 @@
    "fatais_100km_ano": 1.002,
    "fatais_ic95": [
     0.013,
-    5.577
+    5.575
    ],
    "ups_100km_ano": 13.03,
    "ultimos_12m": 1,
@@ -496,7 +496,7 @@
    "fatais_100km_ano": 0.317,
    "fatais_ic95": [
     0.036,
-    1.144
+    1.143
    ],
    "ups_100km_ano": 4.12,
    "ultimos_12m": 0,
@@ -539,9 +539,9 @@
    "fatais_100km_ano": 0.076,
    "fatais_ic95": [
     0.001,
-    0.421
+    0.42
    ],
-   "ups_100km_ano": 1.29,
+   "ups_100km_ano": 1.28,
    "ultimos_12m": 0,
    "media_anual_36m_antes": 0.0,
    "tendencia": null,
@@ -581,7 +581,7 @@
    "fatais_100km_ano": 0.511,
    "fatais_ic95": [
     0.138,
-    1.31
+    1.309
    ],
    "ups_100km_ano": 7.16,
    "ultimos_12m": 3,
