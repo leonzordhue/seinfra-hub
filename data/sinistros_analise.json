@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "gerado": "2026-12-16 04:46",
+  "gerado": "2026-12-16 19:54",
   "periodo": [
    "2019-01-01",
    "2026-12-16"
@@ -9,7 +9,7 @@
   "fonte_base": {
    "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
    "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-   "atualizado": "2026-12-16 04:46",
+   "atualizado": "2026-12-16 19:54",
    "noticias": 352,
    "ocorrencias": 238
   },
