@@ -1,18 +1,18 @@
 {
  "_meta": {
-  "gerado": "2026-12-17 16:30",
+  "gerado": "2026-12-18 16:15",
   "periodo": [
    "2019-01-01",
-   "2026-12-17"
+   "2026-12-18"
   ],
   "anos_observados": 7.96,
   "fonte_base": {
    "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
    "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-   "atualizado": "2026-12-17 16:26",
-   "noticias": 370,
+   "atualizado": "2026-12-18 16:12",
+   "noticias": 384,
    "ocorrencias": 241,
-   "arquivadas_wayback": 353
+   "arquivadas_wayback": 354
   },
   "metodos": {
    "ups": "DENATRAN (1987), Manual de identificação, análise e tratamento de pontos negros: morte 13, atropelamento com ferido 6, ferido 4, só danos 1",
@@ -46,11 +46,11 @@
   "mortos": 267,
   "feridos": 422,
   "ups": 2135,
-  "noticias": 370,
-  "arquivadas_wayback": 353,
+  "noticias": 384,
+  "arquivadas_wayback": 354,
   "rodovias_com_registro": 7,
-  "ultimos_12m": 32,
-  "12m_anteriores": 43,
+  "ultimos_12m": 31,
+  "12m_anteriores": 44,
   "fatais_ultimos_12m": 25,
   "fatais_12m_anteriores": 26
  },
@@ -237,18 +237,18 @@
   "g1.globo.com": 89,
   "acritica.com": 71,
   "d24am.com": 48,
-  "G1": 20,
+  "G1": 23,
   "Portal - Rios de Notícias": 17,
-  "Portal do Holanda": 15,
-  "A Crítica": 11,
+  "Portal do Holanda": 16,
+  "A Crítica": 12,
   "Portal do Zacarias": 11,
   "emtempo.com.br": 10,
-  "D24AM": 8,
+  "D24AM": 9,
   "amazonas atual": 5,
+  "YacoNews": 4,
   "Portal do Marcos Santos": 4,
   "Amazonas1": 4,
-  "Segundo a Segundo": 3,
-  "YacoNews": 3
+  "Segundo a Segundo": 3
  },
  "ranking": [
   "AM-070",
@@ -269,15 +269,15 @@
     5.04,
     7.18
    ],
-   "fatais_100km_ano": 3.513,
+   "fatais_100km_ano": 3.512,
    "fatais_ic95": [
-    2.763,
-    4.404
+    2.762,
+    4.402
    ],
-   "ups_100km_ano": 53.12,
-   "ultimos_12m": 13,
-   "media_anual_36m_antes": 17.0,
-   "tendencia": 0.76,
+   "ups_100km_ano": 53.1,
+   "ultimos_12m": 12,
+   "media_anual_36m_antes": 17.33,
+   "tendencia": 0.69,
    "trechos_criticos": [
     {
      "km_ini": 135,
@@ -353,7 +353,7 @@
    },
    "posicao": 3,
    "faixa": "Baixa",
-   "leitura": "129 ocorrências desde 2019 (75 com morte); 3,513 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
+   "leitura": "129 ocorrências desde 2019 (75 com morte); 3,512 ocorrências fatais por 100 km/ano; trecho mais grave: km 135–140 (6 ocorrências); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00058/2020-SEINFRA, CT-00057/2022-SEINFRA."
   },
   "AM-070": {
    "ocorrencias": 84,
@@ -364,15 +364,15 @@
    "extensao_km": 83.47,
    "taxa_100km_ano": 12.64,
    "taxa_ic95": [
-    10.09,
+    10.08,
     15.65
    ],
-   "fatais_100km_ano": 8.58,
+   "fatais_100km_ano": 8.577,
    "fatais_ic95": [
-    6.498,
-    11.117
+    6.496,
+    11.113
    ],
-   "ups_100km_ano": 124.64,
+   "ups_100km_ano": 124.59,
    "ultimos_12m": 12,
    "media_anual_36m_antes": 7.67,
    "tendencia": 1.57,
@@ -445,7 +445,7 @@
    },
    "posicao": 1,
    "faixa": "Alta",
-   "leitura": "84 ocorrências desde 2019 (57 com morte); 8,58 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); alta recente: 12 nos últimos 12 meses (×1,57 sobre a média); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
+   "leitura": "84 ocorrências desde 2019 (57 com morte); 8,577 ocorrências fatais por 100 km/ano; trecho mais grave: km 5–10 (6 ocorrências); alta recente: 12 nos últimos 12 meses (×1,57 sobre a média); tipo mais comum: colisão. Estudar: 3ª faixa ou duplicação nos trechos de maior volume, separação de sentidos, fiscalização eletrônica; obra ativa: CT-00006/2020-SEINFRA."
   },
   "AM-151": {
    "ocorrencias": 1,
@@ -457,12 +457,12 @@
    "taxa_100km_ano": 1.0,
    "taxa_ic95": [
     0.01,
-    5.57
+    5.56
    ],
    "fatais_100km_ano": 1.0,
    "fatais_ic95": [
     0.013,
-    5.566
+    5.564
    ],
    "ups_100km_ano": 13.0,
    "ultimos_12m": 1,
@@ -495,8 +495,8 @@
    ],
    "fatais_100km_ano": 0.316,
    "fatais_ic95": [
-    0.036,
-    1.142
+    0.035,
+    1.141
    ],
    "ups_100km_ano": 4.11,
    "ultimos_12m": 0,
@@ -581,9 +581,9 @@
    "fatais_100km_ano": 0.51,
    "fatais_ic95": [
     0.137,
-    1.307
+    1.306
    ],
-   "ups_100km_ano": 7.15,
+   "ups_100km_ano": 7.14,
    "ultimos_12m": 3,
    "media_anual_36m_antes": 0.0,
    "tendencia": null,
@@ -643,7 +643,7 @@
     0.092,
     0.874
    ],
-   "ups_100km_ano": 5.21,
+   "ups_100km_ano": 5.2,
    "ultimos_12m": 3,
    "media_anual_36m_antes": 0.67,
    "tendencia": 4.5,
