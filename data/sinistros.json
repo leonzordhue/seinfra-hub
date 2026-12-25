@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-24 17:11",
+  "atualizado": "2026-12-25 19:52",
   "noticias": 402,
   "ocorrencias": 247,
-  "arquivadas_wayback": 391
+  "arquivadas_wayback": 398
  },
  "ocorrencias": [
   {
@@ -3763,7 +3763,9 @@
    "km": null,
    "municipio": "Itacoatiara",
    "id": 6,
-   "ocorrencia": "OC-2026-0003"
+   "ocorrencia": "OC-2026-0003",
+   "arquivo": "http://web.archive.org/web/20261224171419/https://portaldozacarias.com.br/site/noticia/homem-e-acusado-de-jogar-carro-propositalmente-em-ribanceira-durante-discussao-com-a-esposa-na-rodovia-am-010--em-itacoatiara--regiao-metropolitana-de-manaus/",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://www.cm7brasil.com/amazonas/interior/lavacao-de-roupa-suja-de-casal-acaba-de-forma-assustadora-apos-carro-despencar-em-ribanceira-na-am-010/",
@@ -3807,7 +3809,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 8,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "https://web.archive.org/web/20261225195509/https://www.portaldoholanda.com.br/amazonas/motorista-de-amarelinho-atropela-e-mata-passageiro-de-moto-na-entrada-do-viver-melhor",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://yaconews.com/destaque/acidente-mototaxista-manoel-urbano-dezembro-2026/",
@@ -3853,7 +3857,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 10,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "http://web.archive.org/web/20261223231004/https://www.portaldoholanda.com.br/amazonas/jovem-morre-apos-colidir-motocicleta-contra-traseira-de-micro-onibus-em-manaus",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://www.portaldoholanda.com.br/amazonas/empresario-de-manaus-morre-apos-ser-atropelado-em-praia-de-boa-vista",
@@ -3875,7 +3881,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 11,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "https://web.archive.org/web/20261225195546/https://www.portaldoholanda.com.br/amazonas/empresario-de-manaus-morre-apos-ser-atropelado-em-praia-de-boa-vista",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://www.portaldoholanda.com.br/index.php/amazonas/jovem-morre-apos-colidir-motocicleta-contra-traseira-de-micro-onibus-em-manaus",
@@ -3897,7 +3905,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 12,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "https://web.archive.org/web/20261225195626/https://www.portaldoholanda.com.br/index.php/amazonas/jovem-morre-apos-colidir-motocicleta-contra-traseira-de-micro-onibus-em-manaus",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://contilnetnoticias.com.br/policia/colisao-entre-motocicletas-deixa-mototaxista-ferido-no-interior-do-acre/",
@@ -3919,7 +3929,9 @@
    "km": null,
    "municipio": null,
    "id": 13,
-   "ocorrencia": "OC-2026-0004"
+   "ocorrencia": "OC-2026-0004",
+   "arquivo": "http://web.archive.org/web/20261222193539/https://contilnetnoticias.com.br/policia/colisao-entre-motocicletas-deixa-mototaxista-ferido-no-interior-do-acre/",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://novo2026.portaldoholanda.com.br/amazonas/segunda-vitima-de-acidente-de-moto-contra-poste-morre-em-manaus",
@@ -3941,7 +3953,9 @@
    "km": null,
    "municipio": "Manaus",
    "id": 14,
-   "ocorrencia": "OC-2026-0005"
+   "ocorrencia": "OC-2026-0005",
+   "arquivo": "http://web.archive.org/web/20261222053903/https://novo2026.portaldoholanda.com.br/amazonas/segunda-vitima-de-acidente-de-moto-contra-poste-morre-em-manaus",
+   "arquivado_em": "2026-12-25"
   },
   {
    "url": "https://www.portaldoholanda.com.br/amazonas/homem-morre-apos-bater-moto-de-frente-com-carro-em-iranduba",
