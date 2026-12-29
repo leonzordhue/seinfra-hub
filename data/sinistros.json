@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-28 20:45",
-  "noticias": 419,
+  "atualizado": "2026-12-29 17:52",
+  "noticias": 424,
   "ocorrencias": 252,
-  "arquivadas_wayback": 415
+  "arquivadas_wayback": 416
  },
  "ocorrencias": [
   {
@@ -22,7 +22,12 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ],
    "id": "OC-2026-0001"
   },
@@ -36,14 +41,14 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
+    18,
+    19,
+    21,
+    22,
+    11,
+    12,
     13,
-    14,
-    16,
-    17,
-    6,
-    7,
-    8,
-    9
+    14
    ],
    "id": "OC-2026-0002"
   },
@@ -57,7 +62,7 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
-    10
+    15
    ],
    "id": "OC-2026-0003"
   },
@@ -71,8 +76,8 @@
    "km": "17",
    "municipio": "Manaus",
    "noticias": [
-    11,
-    12
+    16,
+    17
    ],
    "id": "OC-2026-0004"
   },
@@ -86,7 +91,7 @@
    "km": null,
    "municipio": "Novo Airão",
    "noticias": [
-    15
+    20
    ],
    "id": "OC-2026-0005"
   },
@@ -100,8 +105,8 @@
    "km": null,
    "municipio": "Autazes",
    "noticias": [
-    19,
-    18
+    24,
+    23
    ],
    "id": "OC-2026-0006"
   },
@@ -115,7 +120,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    20
+    25
    ],
    "id": "OC-2026-0007"
   },
@@ -129,10 +134,10 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    21,
-    22,
-    23,
-    24
+    26,
+    27,
+    28,
+    29
    ],
    "id": "OC-2026-0008"
   },
@@ -146,8 +151,8 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    26,
-    30
+    31,
+    35
    ],
    "id": "OC-2026-0009"
   },
@@ -161,11 +166,11 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    31,
-    27,
-    28,
-    29,
-    25
+    36,
+    32,
+    33,
+    34,
+    30
    ],
    "id": "OC-2026-0010"
   },
@@ -179,7 +184,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    32
+    37
    ],
    "id": "OC-2026-0011"
   },
@@ -193,12 +198,12 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    53,
-    62,
-    64,
-    36,
-    37,
-    38
+    58,
+    67,
+    69,
+    41,
+    42,
+    43
    ],
    "id": "OC-2026-0012"
   },
@@ -212,12 +217,7 @@
    "km": "25",
    "municipio": "Manaus",
    "noticias": [
-    66,
-    39,
-    40,
-    41,
-    42,
-    43,
+    71,
     44,
     45,
     46,
@@ -227,19 +227,24 @@
     50,
     51,
     52,
+    53,
     54,
     55,
     56,
     57,
-    58,
     59,
     60,
     61,
+    62,
     63,
+    64,
     65,
-    33,
-    34,
-    35
+    66,
+    68,
+    70,
+    38,
+    39,
+    40
    ],
    "id": "OC-2026-0013"
   },
@@ -253,7 +258,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    67
+    72
    ],
    "id": "OC-2026-0014"
   },
@@ -267,7 +272,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    75
+    80
    ],
    "id": "OC-2026-0015"
   },
@@ -281,12 +286,12 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    69,
-    70,
-    71,
-    72,
-    73,
-    74
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
    ],
    "id": "OC-2026-0016"
   },
@@ -300,10 +305,10 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    78,
-    76,
-    77,
-    68
+    83,
+    81,
+    82,
+    73
    ],
    "id": "OC-2026-0017"
   },
@@ -317,9 +322,9 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    81,
-    79,
-    80
+    86,
+    84,
+    85
    ],
    "id": "OC-2026-0018"
   },
@@ -333,11 +338,11 @@
    "km": null,
    "municipio": "Juruá",
    "noticias": [
-    82,
-    84,
-    85,
-    86,
-    88
+    87,
+    89,
+    90,
+    91,
+    93
    ],
    "id": "OC-2026-0019"
   },
@@ -351,7 +356,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    83
+    88
    ],
    "id": "OC-2026-0020"
   },
@@ -365,7 +370,7 @@
    "km": null,
    "municipio": "Silves",
    "noticias": [
-    87
+    92
    ],
    "id": "OC-2026-0021"
   },
@@ -379,7 +384,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    89
+    94
    ],
    "id": "OC-2026-0022"
   },
@@ -393,8 +398,8 @@
    "km": null,
    "municipio": "Novo Airão",
    "noticias": [
-    90,
-    91
+    95,
+    96
    ],
    "id": "OC-2026-0023"
   },
@@ -408,7 +413,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    95
+    100
    ],
    "id": "OC-2026-0024"
   },
@@ -422,13 +427,13 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
-    97,
+    102,
+    103,
+    104,
+    105,
+    106,
     98,
-    99,
-    100,
-    101,
-    93,
-    94
+    99
    ],
    "id": "OC-2026-0025"
   },
@@ -442,9 +447,9 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    102,
-    96,
-    92
+    107,
+    101,
+    97
    ],
    "id": "OC-2026-0026"
   },
@@ -458,7 +463,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    103
+    108
    ],
    "id": "OC-2026-0027"
   },
@@ -472,7 +477,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    104
+    109
    ],
    "id": "OC-2026-0028"
   },
@@ -486,7 +491,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    105
+    110
    ],
    "id": "OC-2026-0029"
   },
@@ -500,7 +505,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    106
+    111
    ],
    "id": "OC-2026-0030"
   },
@@ -514,7 +519,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    107
+    112
    ],
    "id": "OC-2026-0031"
   },
@@ -528,7 +533,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    108
+    113
    ],
    "id": "OC-2026-0032"
   },
@@ -542,7 +547,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    109
+    114
    ],
    "id": "OC-2026-0033"
   },
@@ -556,7 +561,7 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    110
+    115
    ],
    "id": "OC-2026-0034"
   },
@@ -570,7 +575,7 @@
    "km": "4",
    "municipio": "Manacapuru",
    "noticias": [
-    111
+    116
    ],
    "id": "OC-2026-0035"
   },
@@ -584,7 +589,7 @@
    "km": null,
    "municipio": "Silves",
    "noticias": [
-    112
+    117
    ],
    "id": "OC-2026-0036"
   },
@@ -598,7 +603,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    113
+    118
    ],
    "id": "OC-2026-0037"
   },
@@ -612,7 +617,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    114
+    119
    ],
    "id": "OC-2026-0038"
   },
@@ -626,7 +631,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    115
+    120
    ],
    "id": "OC-2026-0039"
   },
@@ -640,7 +645,7 @@
    "km": null,
    "municipio": "Silves",
    "noticias": [
-    116
+    121
    ],
    "id": "OC-2026-0040"
   },
@@ -654,7 +659,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    117
+    122
    ],
    "id": "OC-2026-0041"
   },
@@ -668,7 +673,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    118
+    123
    ],
    "id": "OC-2025-0042"
   },
@@ -682,7 +687,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    119
+    124
    ],
    "id": "OC-2025-0043"
   },
@@ -696,7 +701,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    120
+    125
    ],
    "id": "OC-2025-0044"
   },
@@ -710,9 +715,9 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    121,
-    122,
-    123
+    126,
+    127,
+    128
    ],
    "id": "OC-2025-0045"
   },
@@ -726,9 +731,9 @@
    "km": "6",
    "municipio": "Itacoatiara",
    "noticias": [
-    124,
-    125,
-    126
+    129,
+    130,
+    131
    ],
    "id": "OC-2025-0046"
   },
@@ -742,7 +747,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    127
+    132
    ],
    "id": "OC-2025-0047"
   },
@@ -756,7 +761,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    128
+    133
    ],
    "id": "OC-2025-0048"
   },
@@ -770,7 +775,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    129
+    134
    ],
    "id": "OC-2025-0049"
   },
@@ -784,7 +789,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    130
+    135
    ],
    "id": "OC-2025-0050"
   },
@@ -798,7 +803,7 @@
    "km": "86",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    131
+    136
    ],
    "id": "OC-2025-0051"
   },
@@ -812,7 +817,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    132
+    137
    ],
    "id": "OC-2025-0052"
   },
@@ -826,7 +831,7 @@
    "km": "8",
    "municipio": "Manaus",
    "noticias": [
-    133
+    138
    ],
    "id": "OC-2025-0053"
   },
@@ -840,7 +845,7 @@
    "km": "9",
    "municipio": "Presidente Figueiredo",
    "noticias": [
-    134
+    139
    ],
    "id": "OC-2025-0054"
   },
@@ -854,7 +859,7 @@
    "km": "9",
    "municipio": "Presidente Figueiredo",
    "noticias": [
-    135
+    140
    ],
    "id": "OC-2025-0055"
   },
@@ -868,7 +873,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    136
+    141
    ],
    "id": "OC-2025-0056"
   },
@@ -882,7 +887,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    137
+    142
    ],
    "id": "OC-2025-0057"
   },
@@ -896,7 +901,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    138
+    143
    ],
    "id": "OC-2025-0058"
   },
@@ -910,8 +915,8 @@
    "km": "33",
    "municipio": "Manacapuru",
    "noticias": [
-    140,
-    139
+    145,
+    144
    ],
    "id": "OC-2025-0059"
   },
@@ -925,7 +930,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    141
+    146
    ],
    "id": "OC-2025-0060"
   },
@@ -939,8 +944,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    143,
-    142
+    148,
+    147
    ],
    "id": "OC-2025-0061"
   },
@@ -954,7 +959,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    144
+    149
    ],
    "id": "OC-2025-0062"
   },
@@ -968,8 +973,8 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    146,
-    147
+    151,
+    152
    ],
    "id": "OC-2025-0063"
   },
@@ -983,13 +988,13 @@
    "km": "30",
    "municipio": "Manaus",
    "noticias": [
-    148,
-    149,
-    150,
-    151,
-    152,
     153,
-    145
+    154,
+    155,
+    156,
+    157,
+    158,
+    150
    ],
    "id": "OC-2025-0064"
   },
@@ -1003,7 +1008,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    154
+    159
    ],
    "id": "OC-2025-0065"
   },
@@ -1017,7 +1022,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    155
+    160
    ],
    "id": "OC-2025-0066"
   },
@@ -1031,7 +1036,7 @@
    "km": "5",
    "municipio": "Itacoatiara",
    "noticias": [
-    156
+    161
    ],
    "id": "OC-2025-0067"
   },
@@ -1045,7 +1050,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    157
+    162
    ],
    "id": "OC-2025-0068"
   },
@@ -1059,7 +1064,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    158
+    163
    ],
    "id": "OC-2025-0069"
   },
@@ -1073,7 +1078,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    159
+    164
    ],
    "id": "OC-2025-0070"
   },
@@ -1087,10 +1092,10 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    160,
-    161,
-    162,
-    163
+    165,
+    166,
+    167,
+    168
    ],
    "id": "OC-2025-0071"
   },
@@ -1104,7 +1109,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    164
+    169
    ],
    "id": "OC-2025-0072"
   },
@@ -1118,7 +1123,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    165
+    170
    ],
    "id": "OC-2025-0073"
   },
@@ -1132,7 +1137,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    166
+    171
    ],
    "id": "OC-2025-0074"
   },
@@ -1146,7 +1151,7 @@
    "km": "93",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    167
+    172
    ],
    "id": "OC-2025-0075"
   },
@@ -1160,7 +1165,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    168
+    173
    ],
    "id": "OC-2025-0076"
   },
@@ -1174,7 +1179,7 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    169
+    174
    ],
    "id": "OC-2025-0077"
   },
@@ -1188,7 +1193,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    170
+    175
    ],
    "id": "OC-2025-0078"
   },
@@ -1202,7 +1207,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    171
+    176
    ],
    "id": "OC-2024-0079"
   },
@@ -1216,7 +1221,7 @@
    "km": "138",
    "municipio": "Itacoatiara",
    "noticias": [
-    172
+    177
    ],
    "id": "OC-2024-0080"
   },
@@ -1230,7 +1235,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    173
+    178
    ],
    "id": "OC-2024-0081"
   },
@@ -1244,15 +1249,15 @@
    "km": "135",
    "municipio": "Manaus",
    "noticias": [
-    184,
-    185,
-    186,
-    187,
-    188,
+    189,
     190,
     191,
     192,
-    195
+    193,
+    195,
+    196,
+    197,
+    200
    ],
    "id": "OC-2024-0082"
   },
@@ -1266,8 +1271,8 @@
    "km": "135",
    "municipio": "Itacoatiara",
    "noticias": [
-    189,
-    198
+    194,
+    203
    ],
    "id": "OC-2024-0083"
   },
@@ -1281,9 +1286,9 @@
    "km": "138",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    193,
-    194,
-    196
+    198,
+    199,
+    201
    ],
    "id": "OC-2024-0084"
   },
@@ -1297,16 +1302,16 @@
    "km": "127",
    "municipio": "Manaus",
    "noticias": [
-    197,
-    199,
-    200,
-    201,
-    203,
-    175,
-    176,
-    177,
-    178,
-    174
+    202,
+    204,
+    205,
+    206,
+    208,
+    180,
+    181,
+    182,
+    183,
+    179
    ],
    "id": "OC-2024-0085"
   },
@@ -1320,13 +1325,13 @@
    "km": "62",
    "municipio": "Manaus",
    "noticias": [
-    204,
-    179,
-    180,
-    181,
-    182,
-    183,
-    202
+    209,
+    184,
+    185,
+    186,
+    187,
+    188,
+    207
    ],
    "id": "OC-2024-0086"
   },
@@ -1340,7 +1345,7 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
-    205
+    210
    ],
    "id": "OC-2024-0087"
   },
@@ -1354,8 +1359,8 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    206,
-    207
+    211,
+    212
    ],
    "id": "OC-2024-0088"
   },
@@ -1369,7 +1374,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    208
+    213
    ],
    "id": "OC-2024-0089"
   },
@@ -1383,7 +1388,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    209
+    214
    ],
    "id": "OC-2024-0090"
   },
@@ -1397,7 +1402,7 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    210
+    215
    ],
    "id": "OC-2024-0091"
   },
@@ -1411,7 +1416,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    211
+    216
    ],
    "id": "OC-2024-0092"
   },
@@ -1425,7 +1430,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    212
+    217
    ],
    "id": "OC-2024-0093"
   },
@@ -1439,7 +1444,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    213
+    218
    ],
    "id": "OC-2024-0094"
   },
@@ -1453,7 +1458,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    214
+    219
    ],
    "id": "OC-2024-0095"
   },
@@ -1467,7 +1472,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    215
+    220
    ],
    "id": "OC-2024-0096"
   },
@@ -1481,8 +1486,8 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    216,
-    217
+    221,
+    222
    ],
    "id": "OC-2024-0097"
   },
@@ -1496,9 +1501,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    218,
-    219,
-    220
+    223,
+    224,
+    225
    ],
    "id": "OC-2024-0098"
   },
@@ -1512,7 +1517,7 @@
    "km": "12",
    "municipio": "Manaus",
    "noticias": [
-    221
+    226
    ],
    "id": "OC-2024-0099"
   },
@@ -1526,7 +1531,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    222
+    227
    ],
    "id": "OC-2024-0100"
   },
@@ -1540,7 +1545,7 @@
    "km": "37",
    "municipio": "Itacoatiara",
    "noticias": [
-    224
+    229
    ],
    "id": "OC-2024-0101"
   },
@@ -1554,7 +1559,7 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
-    223
+    228
    ],
    "id": "OC-2024-0102"
   },
@@ -1568,7 +1573,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    225
+    230
    ],
    "id": "OC-2024-0103"
   },
@@ -1582,7 +1587,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    227
+    232
    ],
    "id": "OC-2024-0104"
   },
@@ -1596,8 +1601,8 @@
    "km": "21",
    "municipio": "Iranduba",
    "noticias": [
-    228,
-    226
+    233,
+    231
    ],
    "id": "OC-2024-0105"
   },
@@ -1611,7 +1616,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    229
+    234
    ],
    "id": "OC-2023-0106"
   },
@@ -1625,7 +1630,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    230
+    235
    ],
    "id": "OC-2023-0107"
   },
@@ -1639,7 +1644,7 @@
    "km": "37",
    "municipio": "Manaus",
    "noticias": [
-    231
+    236
    ],
    "id": "OC-2023-0108"
   },
@@ -1653,7 +1658,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    232
+    237
    ],
    "id": "OC-2023-0109"
   },
@@ -1667,8 +1672,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    234,
-    233
+    239,
+    238
    ],
    "id": "OC-2023-0110"
   },
@@ -1682,8 +1687,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    235,
-    236
+    240,
+    241
    ],
    "id": "OC-2023-0111"
   },
@@ -1697,7 +1702,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    237
+    242
    ],
    "id": "OC-2023-0112"
   },
@@ -1711,7 +1716,7 @@
    "km": "34",
    "municipio": "Itacoatiara",
    "noticias": [
-    238
+    243
    ],
    "id": "OC-2023-0113"
   },
@@ -1725,7 +1730,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    239
+    244
    ],
    "id": "OC-2023-0114"
   },
@@ -1739,7 +1744,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    242
+    247
    ],
    "id": "OC-2023-0115"
   },
@@ -1753,8 +1758,8 @@
    "km": "9",
    "municipio": "Manaus",
    "noticias": [
-    240,
-    241
+    245,
+    246
    ],
    "id": "OC-2023-0116"
   },
@@ -1768,7 +1773,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    243
+    248
    ],
    "id": "OC-2023-0117"
   },
@@ -1782,7 +1787,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    244
+    249
    ],
    "id": "OC-2023-0118"
   },
@@ -1796,7 +1801,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    245
+    250
    ],
    "id": "OC-2023-0119"
   },
@@ -1810,8 +1815,8 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    246,
-    247
+    251,
+    252
    ],
    "id": "OC-2023-0120"
   },
@@ -1825,7 +1830,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    248
+    253
    ],
    "id": "OC-2022-0121"
   },
@@ -1839,7 +1844,7 @@
    "km": "05",
    "municipio": "Manaus",
    "noticias": [
-    249
+    254
    ],
    "id": "OC-2022-0122"
   },
@@ -1853,10 +1858,10 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    253,
-    250,
-    251,
-    252
+    258,
+    255,
+    256,
+    257
    ],
    "id": "OC-2022-0123"
   },
@@ -1870,8 +1875,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    254,
-    255
+    259,
+    260
    ],
    "id": "OC-2022-0124"
   },
@@ -1885,8 +1890,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    257,
-    256
+    262,
+    261
    ],
    "id": "OC-2022-0125"
   },
@@ -1900,7 +1905,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    258
+    263
    ],
    "id": "OC-2022-0126"
   },
@@ -1914,7 +1919,7 @@
    "km": "53",
    "municipio": "Manaus",
    "noticias": [
-    259
+    264
    ],
    "id": "OC-2022-0127"
   },
@@ -1928,7 +1933,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    260
+    265
    ],
    "id": "OC-2022-0128"
   },
@@ -1942,7 +1947,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    261
+    266
    ],
    "id": "OC-2022-0129"
   },
@@ -1956,7 +1961,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    262
+    267
    ],
    "id": "OC-2022-0130"
   },
@@ -1970,7 +1975,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    263
+    268
    ],
    "id": "OC-2022-0131"
   },
@@ -1984,7 +1989,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    264
+    269
    ],
    "id": "OC-2022-0132"
   },
@@ -1998,7 +2003,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    265
+    270
    ],
    "id": "OC-2022-0133"
   },
@@ -2012,7 +2017,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    266
+    271
    ],
    "id": "OC-2022-0134"
   },
@@ -2026,10 +2031,10 @@
    "km": "28",
    "municipio": "Manaus",
    "noticias": [
-    267,
-    268,
-    269,
-    270
+    272,
+    273,
+    274,
+    275
    ],
    "id": "OC-2022-0135"
   },
@@ -2043,7 +2048,7 @@
    "km": "22",
    "municipio": "Manaus",
    "noticias": [
-    271
+    276
    ],
    "id": "OC-2022-0136"
   },
@@ -2057,7 +2062,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    272
+    277
    ],
    "id": "OC-2022-0137"
   },
@@ -2071,7 +2076,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    273
+    278
    ],
    "id": "OC-2022-0138"
   },
@@ -2085,7 +2090,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    274
+    279
    ],
    "id": "OC-2022-0139"
   },
@@ -2099,7 +2104,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    275
+    280
    ],
    "id": "OC-2022-0140"
   },
@@ -2113,10 +2118,10 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    276,
-    277,
-    278,
-    279
+    281,
+    282,
+    283,
+    284
    ],
    "id": "OC-2022-0141"
   },
@@ -2130,8 +2135,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    281,
-    282
+    286,
+    287
    ],
    "id": "OC-2021-0142"
   },
@@ -2145,7 +2150,7 @@
    "km": null,
    "municipio": "Novo Airão",
    "noticias": [
-    280
+    285
    ],
    "id": "OC-2021-0143"
   },
@@ -2159,7 +2164,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    283
+    288
    ],
    "id": "OC-2021-0144"
   },
@@ -2173,7 +2178,7 @@
    "km": "26",
    "municipio": "Manaus",
    "noticias": [
-    284
+    289
    ],
    "id": "OC-2021-0145"
   },
@@ -2187,7 +2192,7 @@
    "km": "35",
    "municipio": "Manaus",
    "noticias": [
-    285
+    290
    ],
    "id": "OC-2021-0146"
   },
@@ -2201,8 +2206,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    286,
-    288
+    291,
+    293
    ],
    "id": "OC-2021-0147"
   },
@@ -2216,7 +2221,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    287
+    292
    ],
    "id": "OC-2021-0148"
   },
@@ -2230,7 +2235,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    289
+    294
    ],
    "id": "OC-2021-0149"
   },
@@ -2244,10 +2249,10 @@
    "km": "84",
    "municipio": "Manaus",
    "noticias": [
-    291,
-    292,
-    293,
-    290
+    296,
+    297,
+    298,
+    295
    ],
    "id": "OC-2021-0150"
   },
@@ -2261,7 +2266,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    294
+    299
    ],
    "id": "OC-2021-0151"
   },
@@ -2275,8 +2280,8 @@
    "km": "3",
    "municipio": "Manaus",
    "noticias": [
-    295,
-    296
+    300,
+    301
    ],
    "id": "OC-2021-0152"
   },
@@ -2290,7 +2295,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    297
+    302
    ],
    "id": "OC-2021-0153"
   },
@@ -2304,7 +2309,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    298
+    303
    ],
    "id": "OC-2021-0154"
   },
@@ -2318,7 +2323,7 @@
    "km": "102",
    "municipio": "Manaus",
    "noticias": [
-    299
+    304
    ],
    "id": "OC-2021-0155"
   },
@@ -2332,7 +2337,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    300
+    305
    ],
    "id": "OC-2021-0156"
   },
@@ -2346,9 +2351,9 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    301,
-    302,
-    303
+    306,
+    307,
+    308
    ],
    "id": "OC-2021-0157"
   },
@@ -2362,8 +2367,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    304,
-    305
+    309,
+    310
    ],
    "id": "OC-2021-0158"
   },
@@ -2377,7 +2382,7 @@
    "km": "8",
    "municipio": "Manaus",
    "noticias": [
-    306
+    311
    ],
    "id": "OC-2021-0159"
   },
@@ -2391,7 +2396,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    307
+    312
    ],
    "id": "OC-2021-0160"
   },
@@ -2405,7 +2410,7 @@
    "km": "37",
    "municipio": "Manaus",
    "noticias": [
-    308
+    313
    ],
    "id": "OC-2021-0161"
   },
@@ -2419,7 +2424,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    309
+    314
    ],
    "id": "OC-2021-0162"
   },
@@ -2433,7 +2438,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    310
+    315
    ],
    "id": "OC-2021-0163"
   },
@@ -2447,7 +2452,7 @@
    "km": "83",
    "municipio": "Manaus",
    "noticias": [
-    311
+    316
    ],
    "id": "OC-2021-0164"
   },
@@ -2461,7 +2466,7 @@
    "km": "03",
    "municipio": "Manaus",
    "noticias": [
-    312
+    317
    ],
    "id": "OC-2021-0165"
   },
@@ -2475,8 +2480,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    313,
-    314
+    318,
+    319
    ],
    "id": "OC-2021-0166"
   },
@@ -2490,7 +2495,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    315
+    320
    ],
    "id": "OC-2021-0167"
   },
@@ -2504,7 +2509,7 @@
    "km": "19",
    "municipio": "Manaus",
    "noticias": [
-    316
+    321
    ],
    "id": "OC-2021-0168"
   },
@@ -2518,7 +2523,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    317
+    322
    ],
    "id": "OC-2021-0169"
   },
@@ -2532,7 +2537,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    318
+    323
    ],
    "id": "OC-2021-0170"
   },
@@ -2546,7 +2551,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    319
+    324
    ],
    "id": "OC-2020-0171"
   },
@@ -2560,7 +2565,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    320
+    325
    ],
    "id": "OC-2020-0172"
   },
@@ -2574,7 +2579,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    321
+    326
    ],
    "id": "OC-2020-0173"
   },
@@ -2588,8 +2593,8 @@
    "km": "49",
    "municipio": "Manaus",
    "noticias": [
-    323,
-    322
+    328,
+    327
    ],
    "id": "OC-2020-0174"
   },
@@ -2603,7 +2608,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    324
+    329
    ],
    "id": "OC-2020-0175"
   },
@@ -2617,8 +2622,8 @@
    "km": "8",
    "municipio": "Novo Airão",
    "noticias": [
-    325,
-    326
+    330,
+    331
    ],
    "id": "OC-2020-0176"
   },
@@ -2632,7 +2637,7 @@
    "km": "83",
    "municipio": "Manaus",
    "noticias": [
-    327
+    332
    ],
    "id": "OC-2020-0177"
   },
@@ -2646,7 +2651,7 @@
    "km": "19",
    "municipio": "Manaus",
    "noticias": [
-    328
+    333
    ],
    "id": "OC-2020-0178"
   },
@@ -2660,7 +2665,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    329
+    334
    ],
    "id": "OC-2020-0179"
   },
@@ -2674,7 +2679,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    330
+    335
    ],
    "id": "OC-2020-0180"
   },
@@ -2688,7 +2693,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    331
+    336
    ],
    "id": "OC-2020-0181"
   },
@@ -2702,7 +2707,7 @@
    "km": "76",
    "municipio": "Itapiranga",
    "noticias": [
-    332
+    337
    ],
    "id": "OC-2020-0182"
   },
@@ -2716,7 +2721,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    333
+    338
    ],
    "id": "OC-2020-0183"
   },
@@ -2730,7 +2735,7 @@
    "km": "60",
    "municipio": "Manaus",
    "noticias": [
-    334
+    339
    ],
    "id": "OC-2020-0184"
   },
@@ -2744,7 +2749,7 @@
    "km": "17",
    "municipio": "Manaus",
    "noticias": [
-    335
+    340
    ],
    "id": "OC-2020-0185"
   },
@@ -2758,7 +2763,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    336
+    341
    ],
    "id": "OC-2020-0186"
   },
@@ -2772,7 +2777,7 @@
    "km": "59",
    "municipio": "Manaus",
    "noticias": [
-    337
+    342
    ],
    "id": "OC-2020-0187"
   },
@@ -2786,7 +2791,7 @@
    "km": "4",
    "municipio": "Manaus",
    "noticias": [
-    338
+    343
    ],
    "id": "OC-2020-0188"
   },
@@ -2800,9 +2805,9 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    341,
-    339,
-    340
+    346,
+    344,
+    345
    ],
    "id": "OC-2020-0189"
   },
@@ -2816,7 +2821,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    342
+    347
    ],
    "id": "OC-2020-0190"
   },
@@ -2830,8 +2835,8 @@
    "km": "61",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    343,
-    344
+    348,
+    349
    ],
    "id": "OC-2020-0191"
   },
@@ -2845,8 +2850,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    346,
-    345
+    351,
+    350
    ],
    "id": "OC-2020-0192"
   },
@@ -2860,7 +2865,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    347
+    352
    ],
    "id": "OC-2020-0193"
   },
@@ -2874,8 +2879,8 @@
    "km": "41",
    "municipio": "Manaus",
    "noticias": [
-    348,
-    349
+    353,
+    354
    ],
    "id": "OC-2020-0194"
   },
@@ -2889,7 +2894,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    350
+    355
    ],
    "id": "OC-2020-0195"
   },
@@ -2903,7 +2908,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    351
+    356
    ],
    "id": "OC-2020-0196"
   },
@@ -2917,7 +2922,7 @@
    "km": "132",
    "municipio": "Manaus",
    "noticias": [
-    352
+    357
    ],
    "id": "OC-2020-0197"
   },
@@ -2931,7 +2936,7 @@
    "km": "68",
    "municipio": "Manacapuru",
    "noticias": [
-    353
+    358
    ],
    "id": "OC-2020-0198"
   },
@@ -2945,7 +2950,7 @@
    "km": "132",
    "municipio": "Manaus",
    "noticias": [
-    354
+    359
    ],
    "id": "OC-2020-0199"
   },
@@ -2959,7 +2964,7 @@
    "km": "35",
    "municipio": "Itacoatiara",
    "noticias": [
-    355
+    360
    ],
    "id": "OC-2019-0200"
   },
@@ -2973,7 +2978,7 @@
    "km": null,
    "municipio": "Manacapuru",
    "noticias": [
-    356
+    361
    ],
    "id": "OC-2019-0201"
   },
@@ -2987,7 +2992,7 @@
    "km": "44",
    "municipio": "Iranduba",
    "noticias": [
-    357
+    362
    ],
    "id": "OC-2019-0202"
   },
@@ -3001,7 +3006,7 @@
    "km": "52",
    "municipio": "Manaus",
    "noticias": [
-    358
+    363
    ],
    "id": "OC-2019-0203"
   },
@@ -3015,8 +3020,8 @@
    "km": "105",
    "municipio": "Manaus",
    "noticias": [
-    360,
-    359
+    365,
+    364
    ],
    "id": "OC-2019-0204"
   },
@@ -3030,7 +3035,7 @@
    "km": "135",
    "municipio": "Manaus",
    "noticias": [
-    362
+    367
    ],
    "id": "OC-2019-0205"
   },
@@ -3044,8 +3049,8 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    361,
-    363
+    366,
+    368
    ],
    "id": "OC-2019-0206"
   },
@@ -3059,7 +3064,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    364
+    369
    ],
    "id": "OC-2019-0207"
   },
@@ -3073,7 +3078,7 @@
    "km": null,
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    365
+    370
    ],
    "id": "OC-2019-0208"
   },
@@ -3087,7 +3092,7 @@
    "km": "72",
    "municipio": "Manaus",
    "noticias": [
-    366
+    371
    ],
    "id": "OC-2019-0209"
   },
@@ -3101,7 +3106,7 @@
    "km": "19",
    "municipio": "Manaus",
    "noticias": [
-    367
+    372
    ],
    "id": "OC-2019-0210"
   },
@@ -3115,7 +3120,7 @@
    "km": "72",
    "municipio": "Manacapuru",
    "noticias": [
-    368
+    373
    ],
    "id": "OC-2019-0211"
   },
@@ -3129,7 +3134,7 @@
    "km": "28",
    "municipio": "Manaus",
    "noticias": [
-    369
+    374
    ],
    "id": "OC-2019-0212"
   },
@@ -3143,7 +3148,7 @@
    "km": "102",
    "municipio": "Manaus",
    "noticias": [
-    370
+    375
    ],
    "id": "OC-2019-0213"
   },
@@ -3157,7 +3162,7 @@
    "km": null,
    "municipio": null,
    "noticias": [
-    371
+    376
    ],
    "id": "OC-2019-0214"
   },
@@ -3171,7 +3176,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    372
+    377
    ],
    "id": "OC-2019-0215"
   },
@@ -3185,7 +3190,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    373
+    378
    ],
    "id": "OC-2019-0216"
   },
@@ -3199,7 +3204,7 @@
    "km": "4",
    "municipio": "Manaus",
    "noticias": [
-    374
+    379
    ],
    "id": "OC-2019-0217"
   },
@@ -3213,7 +3218,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    375
+    380
    ],
    "id": "OC-2019-0218"
   },
@@ -3227,7 +3232,7 @@
    "km": "17",
    "municipio": "Autazes",
    "noticias": [
-    376
+    381
    ],
    "id": "OC-2019-0219"
   },
@@ -3241,7 +3246,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    377
+    382
    ],
    "id": "OC-2019-0220"
   },
@@ -3255,7 +3260,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    378
+    383
    ],
    "id": "OC-2019-0221"
   },
@@ -3269,7 +3274,7 @@
    "km": "104",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    379
+    384
    ],
    "id": "OC-2019-0222"
   },
@@ -3283,7 +3288,7 @@
    "km": "58",
    "municipio": "Manaus",
    "noticias": [
-    380
+    385
    ],
    "id": "OC-2019-0223"
   },
@@ -3297,7 +3302,7 @@
    "km": null,
    "municipio": "Autazes",
    "noticias": [
-    381
+    386
    ],
    "id": "OC-2019-0224"
   },
@@ -3311,7 +3316,7 @@
    "km": "5",
    "municipio": "Manaus",
    "noticias": [
-    382
+    387
    ],
    "id": "OC-2019-0225"
   },
@@ -3325,7 +3330,7 @@
    "km": null,
    "municipio": "Novo Airão",
    "noticias": [
-    385
+    390
    ],
    "id": "OC-2019-0226"
   },
@@ -3339,9 +3344,9 @@
    "km": "88",
    "municipio": "Itacoatiara",
    "noticias": [
-    388,
-    384,
-    387
+    393,
+    389,
+    392
    ],
    "id": "OC-2019-0227"
   },
@@ -3355,10 +3360,10 @@
    "km": "184",
    "municipio": "Manaus",
    "noticias": [
-    390,
-    389,
-    383,
-    386
+    395,
+    394,
+    388,
+    391
    ],
    "id": "OC-2019-0228"
   },
@@ -3372,7 +3377,7 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    391
+    396
    ],
    "id": "OC-2019-0229"
   },
@@ -3386,7 +3391,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    392
+    397
    ],
    "id": "OC-2019-0230"
   },
@@ -3400,7 +3405,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    393
+    398
    ],
    "id": "OC-2019-0231"
   },
@@ -3414,8 +3419,8 @@
    "km": "74",
    "municipio": "Manaus",
    "noticias": [
-    394,
-    395
+    399,
+    400
    ],
    "id": "OC-2019-0232"
   },
@@ -3429,8 +3434,8 @@
    "km": "108",
    "municipio": "Itacoatiara",
    "noticias": [
-    397,
-    398
+    402,
+    403
    ],
    "id": "OC-2019-0233"
   },
@@ -3444,7 +3449,7 @@
    "km": "18",
    "municipio": "Manaus",
    "noticias": [
-    396
+    401
    ],
    "id": "OC-2019-0234"
   },
@@ -3458,7 +3463,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    399
+    404
    ],
    "id": "OC-2019-0235"
   },
@@ -3472,7 +3477,7 @@
    "km": "22",
    "municipio": "Manaus",
    "noticias": [
-    400
+    405
    ],
    "id": "OC-2019-0236"
   },
@@ -3486,8 +3491,8 @@
    "km": "135",
    "municipio": "Manaus",
    "noticias": [
-    402,
-    401
+    407,
+    406
    ],
    "id": "OC-2019-0237"
   },
@@ -3501,7 +3506,7 @@
    "km": "7",
    "municipio": "Manaus",
    "noticias": [
-    403
+    408
    ],
    "id": "OC-2019-0238"
   },
@@ -3515,7 +3520,7 @@
    "km": "77",
    "municipio": "Manaus",
    "noticias": [
-    404
+    409
    ],
    "id": "OC-2019-0239"
   },
@@ -3529,7 +3534,7 @@
    "km": "47",
    "municipio": "Manaus",
    "noticias": [
-    405
+    410
    ],
    "id": "OC-2019-0240"
   },
@@ -3543,8 +3548,8 @@
    "km": "175",
    "municipio": "Manaus",
    "noticias": [
-    407,
-    406
+    412,
+    411
    ],
    "id": "OC-2019-0241"
   },
@@ -3558,7 +3563,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    408
+    413
    ],
    "id": "OC-2017-0242"
   },
@@ -3572,7 +3577,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    409
+    414
    ],
    "id": "OC-2017-0243"
   },
@@ -3586,7 +3591,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    410
+    415
    ],
    "id": "OC-2017-0244"
   },
@@ -3600,7 +3605,7 @@
    "km": "127",
    "municipio": "Manaus",
    "noticias": [
-    411
+    416
    ],
    "id": "OC-2016-0245"
   },
@@ -3614,7 +3619,7 @@
    "km": "3",
    "municipio": "Manaus",
    "noticias": [
-    412
+    417
    ],
    "id": "OC-2016-0246"
   },
@@ -3628,7 +3633,7 @@
    "km": "30",
    "municipio": "Itacoatiara",
    "noticias": [
-    413
+    418
    ],
    "id": "OC-2016-0247"
   },
@@ -3642,8 +3647,8 @@
    "km": null,
    "municipio": "Itacoatiara",
    "noticias": [
-    414,
-    415
+    419,
+    420
    ],
    "id": "OC-2016-0248"
   },
@@ -3657,7 +3662,7 @@
    "km": "2",
    "municipio": "Manacapuru",
    "noticias": [
-    416
+    421
    ],
    "id": "OC-2016-0249"
   },
@@ -3671,7 +3676,7 @@
    "km": "91",
    "municipio": "Rio Preto da Eva",
    "noticias": [
-    417
+    422
    ],
    "id": "OC-2015-0250"
   },
@@ -3685,7 +3690,7 @@
    "km": null,
    "municipio": "Iranduba",
    "noticias": [
-    418
+    423
    ],
    "id": "OC-2014-0251"
   },
@@ -3699,7 +3704,7 @@
    "km": null,
    "municipio": "Manaus",
    "noticias": [
-    419
+    424
    ],
    "id": "OC-2014-0252"
   }
@@ -3773,7 +3778,9 @@
    "km": null,
    "municipio": "Autazes",
    "id": 3,
-   "ocorrencia": "OC-2026-0001"
+   "ocorrencia": "OC-2026-0001",
+   "arquivo": "http://web.archive.org/web/20261228204704/https://ampost.com.br/amazonas/morte-na-am-254-mpf-apura-acidente-fatal-depredacao-de-viatura-e-ameacas-a-indigenas-em-autazes/",
+   "arquivado_em": "2026-12-29"
   },
   {
    "url": "https://segundoasegundo.com.br/2026/12/motociclista-morre-apos-colidir-3/",
@@ -3824,6 +3831,116 @@
    "arquivado_em": "2026-12-28"
   },
   {
+   "url": "https://prensamercosur.org/2026/12/28/mpf-investiga-acidente-fatal-na-am-254-e-ameacas-a-liderancas-indigenas-em-autazes/",
+   "titulo": "MPF investiga acidente fatal na AM-254 e ameaças a lideranças indígenas em Autazes",
+   "fonte": "Prensa Mercosur",
+   "fonte_url": "https://prensamercosur.org",
+   "data": "2026-12-28",
+   "verificacao": "texto da matéria",
+   "termo": "AM-254",
+   "trecho": "Órgão apura morte em acidente envolvendo veículo da saúde indígena, depredação de patrimônio público e ameaças contra 14 representantes do povo Mura O Ministério Público Federal (MPF) vai investigar o acidente fatal ocorrido na rodovia AM- 254, em Autazes , no interior do Amazonas , envolvendo um veículo oficial utilizado no atendimento à saúde indígena. A apuração também inclui a depredação do patrimônio público apó",
+   "rodovia": "AM-254",
+   "rodovias_citadas": [
+    "AM-254"
+   ],
+   "tipo": "Colisão",
+   "fatal": true,
+   "mortos": null,
+   "feridos": null,
+   "km": null,
+   "municipio": "Autazes",
+   "id": 6,
+   "ocorrencia": "OC-2026-0001"
+  },
+  {
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/28/acidente-com-carro-da-sesai-que-matou-homem-em-autazes-sera-investigado-pelo-mpf.ghtml",
+   "titulo": "Acidente com carro da Sesai que matou homem em Autazes será investigado pelo MPF",
+   "fonte": "G1",
+   "fonte_url": "https://g1.globo.com",
+   "data": "2026-12-28",
+   "verificacao": "texto da matéria",
+   "termo": "AM-254",
+   "trecho": "Adicionar aos Favoritos O MPF investiga um atropelamento fatal envolvendo veículo da Sesai na rodovia AM-254, em Autazes. O acidente gerou ameaças contra lideranças indígenas da etnia Mura. O acidente ocorreu em 19 de dezembro. A motorista, identificada como a líder indígena Rosiney Mota, foi afastada de suas funções no dia 23 de dezembro. Devido à tensão, 14 líderes indígenas estão em risco e veículos de saúde foram",
+   "rodovia": "AM-254",
+   "rodovias_citadas": [
+    "AM-254"
+   ],
+   "tipo": "Atropelamento",
+   "fatal": true,
+   "mortos": null,
+   "feridos": null,
+   "km": null,
+   "municipio": "Autazes",
+   "id": 7,
+   "ocorrencia": "OC-2026-0001"
+  },
+  {
+   "url": "https://www.riosdenoticias.com.br/mpf-investiga-acidente-com-morte-em-autazes-e-ameacas-contra-14-liderancas-indigenas-mura/",
+   "titulo": "MPF investiga acidente com morte em Autazes",
+   "fonte": "Portal - Rios de Notícias",
+   "fonte_url": "https://www.riosdenoticias.com.br",
+   "data": "2026-12-28",
+   "verificacao": "texto da matéria",
+   "termo": "geral",
+   "trecho": "Rodovia AM-254, em Autazes (Foto: Divulgação/Secom-AM) Twitter Whatsapp Redação Rios AMAZONAS – O Ministério Público Federal (MPF) vai investigar um acidente de trânsito com morte envolvendo um veículo oficial da saúde indígena , na rodovia AM-254, em Autazes , no interior do Amazonas. O caso também envolve a depredação da viatura e relatos de ameaças contra 14 lideranças indígenas da etnia Mura . O acidente ocorreu",
+   "rodovia": "AM-254",
+   "rodovias_citadas": [
+    "AM-254"
+   ],
+   "tipo": "Colisão",
+   "fatal": true,
+   "mortos": null,
+   "feridos": null,
+   "km": null,
+   "municipio": "Autazes",
+   "id": 8,
+   "ocorrencia": "OC-2026-0001"
+  },
+  {
+   "url": "https://www.portaldoholanda.com.br/amazonas/mpf-apura-acidente-fatal-com-carro-da-saude-indigena-e-ameacas-a-liderancas-mura-em-autazes",
+   "titulo": "MPF apura acidente fatal com carro da saúde indígena e ameaças a lideranças Mura em Autazes - Amazonas | H1 Portal do Holanda",
+   "fonte": "Portal do Holanda",
+   "fonte_url": "https://www.portaldoholanda.com.br",
+   "data": "2026-12-28",
+   "verificacao": "texto da matéria",
+   "termo": "geral",
+   "trecho": "Ouvir no Spotify Secom O Ministério Público Federal (MPF) abriu apuração, nas esferas cível e criminal, sobre um acidente que matou um morador na rodovia AM-254, em Autazes (AM), e envolveu um veículo oficial a serviço da saúde indígena. O órgão também vai acompanhar os desdobramentos do caso, que incluem a depredação da viatura e relatos de ameaças contra lideranças do povo Mura. O acidente ocorreu por volta das 23h",
+   "rodovia": "AM-254",
+   "rodovias_citadas": [
+    "AM-254"
+   ],
+   "tipo": "Colisão",
+   "fatal": false,
+   "mortos": null,
+   "feridos": null,
+   "km": null,
+   "municipio": "Autazes",
+   "id": 9,
+   "ocorrencia": "OC-2026-0001"
+  },
+  {
+   "url": "https://barcelosnanet.com.br/mpf-apura-morte-em-acidente-na-am-254-e-ameacas-a-liderancas-indigenas/",
+   "titulo": "MPF apura morte em acidente na AM-254 e ameaças a lideranças indígenas",
+   "fonte": "Portal Barcelos na NET",
+   "fonte_url": "https://barcelosnanet.com.br",
+   "data": "2026-12-28",
+   "verificacao": "texto da matéria",
+   "termo": "geral",
+   "trecho": "O Ministério Público Federal (MPF) vai apurar as circunstâncias de um acidente de trânsito com óbito ocorrido na rodovia AM-254, no município de Autazes, no Amazonas, envolvendo um veículo oficial a serviço da saúde indígena. As investigações, que ocorrem nas esferas cível e criminal, também abrangem os desdobramentos do episódio, que incluem a depredação de patrimônio público e relatos de ameaças contra lideranças i",
+   "rodovia": "AM-254",
+   "rodovias_citadas": [
+    "AM-254"
+   ],
+   "tipo": "Colisão",
+   "fatal": true,
+   "mortos": null,
+   "feridos": null,
+   "km": null,
+   "municipio": "Autazes",
+   "id": 10,
+   "ocorrencia": "OC-2026-0001"
+  },
+  {
    "url": "https://diaadianoticia.com.br/pm-morre-apos-bater-motocicleta-contra-barreira-em-manacapuru-am/",
    "titulo": "PM morre após bater motocicleta contra barreira em Manacapuru (AM)",
    "fonte": "Dia a Dia Notícia",
@@ -3842,7 +3959,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 6,
+   "id": 11,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261227165751/https://diaadianoticia.com.br/pm-morre-apos-bater-motocicleta-contra-barreira-em-manacapuru-am/",
    "arquivado_em": "2026-12-27"
@@ -3866,7 +3983,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 7,
+   "id": 12,
    "ocorrencia": "OC-2026-0002"
   },
   {
@@ -3888,7 +4005,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 8,
+   "id": 13,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228204924/https://portaldozacarias.com.br/site/noticia/policial-militar-morre-apos-acidente-de-moto-em-manacapuru--regiao-metropolitana-de-manaus/",
    "arquivado_em": "2026-12-28"
@@ -3912,7 +4029,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 9,
+   "id": 14,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228205003/https://imediato.ncnews.com.br/2026/12/27/pm-morre-aapos-bater-moto/",
    "arquivado_em": "2026-12-28"
@@ -3936,7 +4053,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 10,
+   "id": 15,
    "ocorrencia": "OC-2026-0003",
    "arquivo": "https://web.archive.org/web/20261226161032/https://fatosnorte.com.br/acidente/jovem-de-20-anos-morre-em-acidente-de-moto-na-rodovia-am-352-em-manacapuru",
    "arquivado_em": "2026-12-26"
@@ -3960,7 +4077,7 @@
    "feridos": null,
    "km": "17",
    "municipio": "Manaus",
-   "id": 11,
+   "id": 16,
    "ocorrencia": "OC-2026-0004",
    "arquivo": "https://web.archive.org/web/20261226161105/https://ochefaodanoticia.com.br/policia/acidente-na-am-352-termina-com-morte-de-motociclista-de-20-anos-no-amazonas/",
    "arquivado_em": "2026-12-26"
@@ -3984,7 +4101,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 12,
+   "id": 17,
    "ocorrencia": "OC-2026-0004",
    "arquivo": "https://web.archive.org/web/20261228205037/https://ncnews.com.br/2026/12/26/jovem-morre-acidente-moto-am-352/",
    "arquivado_em": "2026-12-28"
@@ -4008,7 +4125,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 13,
+   "id": 18,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228205112/https://g1.globo.com/am/amazonas/noticia/2026/12/26/policial-militar-fica-gravemente-ferido-apos-bater-moto-em-grade-de-reducao-de-velocidade-em-manacapuru.ghtml",
    "arquivado_em": "2026-12-28"
@@ -4032,7 +4149,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 14,
+   "id": 19,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228205305/https://novo2026.portaldoholanda.com.br/index.php/policial/pm-morre-apos-colidir-moto-contra-grade-na-rodovia-manoel-urbano",
    "arquivado_em": "2026-12-28"
@@ -4056,7 +4173,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Novo Airão",
-   "id": 15,
+   "id": 20,
    "ocorrencia": "OC-2026-0005",
    "arquivo": "https://web.archive.org/web/20261228205342/https://terramtdigital.com.br/acidente/imagens-fortes-jovem-de-20-anos-morre-apos-perder-controle-de-moto-e-bater-contra-muro/",
    "arquivado_em": "2026-12-28"
@@ -4080,7 +4197,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 16,
+   "id": 21,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228205428/https://msktv.com.br/video-mostra-policial-militar-sendo-lancado-da-moto-apos-bater-em-barreira-no-amazonas-ele-morreu/",
    "arquivado_em": "2026-12-28"
@@ -4104,7 +4221,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 17,
+   "id": 22,
    "ocorrencia": "OC-2026-0002",
    "arquivo": "https://web.archive.org/web/20261228205444/https://www.portaldoholanda.com.br/policial/pm-morre-apos-colidir-moto-contra-grade-na-rodovia-manoel-urbano",
    "arquivado_em": "2026-12-28"
@@ -4128,7 +4245,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Autazes",
-   "id": 18,
+   "id": 23,
    "ocorrencia": "OC-2026-0006",
    "arquivo": "https://web.archive.org/web/20261224171149/https://segundoasegundo.com.br/2026/12/homem-morre-apos-ser-atropelado-4/",
    "arquivado_em": "2026-12-24"
@@ -4152,7 +4269,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Autazes",
-   "id": 19,
+   "id": 24,
    "ocorrencia": "OC-2026-0006",
    "arquivo": "https://web.archive.org/web/20261224171242/https://g1.globo.com/am/amazonas/noticia/2026/12/23/homem-morre-apos-ser-atropelado-por-carro-da-sesai-no-interior-do-amazonas-motorista-e-afastada.ghtml",
    "arquivado_em": "2026-12-24"
@@ -4176,7 +4293,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 20,
+   "id": 25,
    "ocorrencia": "OC-2026-0007",
    "arquivo": "https://web.archive.org/web/20261222173314/https://www.portalmarcossantos.com.br/2026/12/22/motorista-joga-carro-ribanceira-discussao-am-010-itacoatiara/",
    "arquivado_em": "2026-12-22"
@@ -4200,7 +4317,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 21,
+   "id": 26,
    "ocorrencia": "OC-2026-0008",
    "arquivo": "https://web.archive.org/web/20261222173348/https://www.portaldoholanda.com.br/amazonas/motorista-joga-carro-em-ribanceira-durante-discussao-com-mulher-na-am-010",
    "arquivado_em": "2026-12-22"
@@ -4224,7 +4341,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 22,
+   "id": 27,
    "ocorrencia": "OC-2026-0008",
    "arquivo": "https://web.archive.org/web/20261222173429/https://remador.com.br/homem-e-investigado-por-jogar-carro-em-ribanceira-para-tentar-matar-companheira-na-am-010-em-itacoatiara/",
    "arquivado_em": "2026-12-22"
@@ -4248,7 +4365,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 23,
+   "id": 28,
    "ocorrencia": "OC-2026-0008",
    "arquivo": "http://web.archive.org/web/20261224171419/https://portaldozacarias.com.br/site/noticia/homem-e-acusado-de-jogar-carro-propositalmente-em-ribanceira-durante-discussao-com-a-esposa-na-rodovia-am-010--em-itacoatiara--regiao-metropolitana-de-manaus/",
    "arquivado_em": "2026-12-25"
@@ -4272,7 +4389,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 24,
+   "id": 29,
    "ocorrencia": "OC-2026-0008"
   },
   {
@@ -4294,7 +4411,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 25,
+   "id": 30,
    "ocorrencia": "OC-2026-0010",
    "arquivo": "https://web.archive.org/web/20261225195509/https://www.portaldoholanda.com.br/amazonas/motorista-de-amarelinho-atropela-e-mata-passageiro-de-moto-na-entrada-do-viver-melhor",
    "arquivado_em": "2026-12-25"
@@ -4318,7 +4435,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 26,
+   "id": 31,
    "ocorrencia": "OC-2026-0009",
    "arquivo": "https://web.archive.org/web/20261221194853/https://yaconews.com/destaque/acidente-mototaxista-manoel-urbano-dezembro-2026/",
    "arquivado_em": "2026-12-21"
@@ -4342,7 +4459,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 27,
+   "id": 32,
    "ocorrencia": "OC-2026-0010",
    "arquivo": "http://web.archive.org/web/20261223231004/https://www.portaldoholanda.com.br/amazonas/jovem-morre-apos-colidir-motocicleta-contra-traseira-de-micro-onibus-em-manaus",
    "arquivado_em": "2026-12-25"
@@ -4366,7 +4483,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 28,
+   "id": 33,
    "ocorrencia": "OC-2026-0010",
    "arquivo": "https://web.archive.org/web/20261225195546/https://www.portaldoholanda.com.br/amazonas/empresario-de-manaus-morre-apos-ser-atropelado-em-praia-de-boa-vista",
    "arquivado_em": "2026-12-25"
@@ -4390,7 +4507,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 29,
+   "id": 34,
    "ocorrencia": "OC-2026-0010",
    "arquivo": "https://web.archive.org/web/20261225195626/https://www.portaldoholanda.com.br/index.php/amazonas/jovem-morre-apos-colidir-motocicleta-contra-traseira-de-micro-onibus-em-manaus",
    "arquivado_em": "2026-12-25"
@@ -4414,7 +4531,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 30,
+   "id": 35,
    "ocorrencia": "OC-2026-0009",
    "arquivo": "http://web.archive.org/web/20261222193539/https://contilnetnoticias.com.br/policia/colisao-entre-motocicletas-deixa-mototaxista-ferido-no-interior-do-acre/",
    "arquivado_em": "2026-12-25"
@@ -4438,7 +4555,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 31,
+   "id": 36,
    "ocorrencia": "OC-2026-0010",
    "arquivo": "http://web.archive.org/web/20261222053903/https://novo2026.portaldoholanda.com.br/amazonas/segunda-vitima-de-acidente-de-moto-contra-poste-morre-em-manaus",
    "arquivado_em": "2026-12-25"
@@ -4462,7 +4579,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 32,
+   "id": 37,
    "ocorrencia": "OC-2026-0011",
    "arquivo": "https://web.archive.org/web/20261220154112/https://www.portaldoholanda.com.br/amazonas/homem-morre-apos-bater-moto-de-frente-com-carro-em-iranduba",
    "arquivado_em": "2026-12-20"
@@ -4486,7 +4603,7 @@
    "feridos": 6,
    "km": null,
    "municipio": null,
-   "id": 33,
+   "id": 38,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261218161243/https://amazoniapress.com.br/ambulancia-capota-na-am-010-e-deixa-seis-pessoas-feridas/",
    "arquivado_em": "2026-12-19"
@@ -4510,7 +4627,7 @@
    "feridos": null,
    "km": "25",
    "municipio": null,
-   "id": 34,
+   "id": 39,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261218161303/https://g1.globo.com/am/amazonas/videos-bom-dia-amazonia/video/acidente-com-ambulancia-na-am-010-veiculo-de-emergencia-capotou-com-seis-pessoas-no-km-25-15345198.ghtml",
    "arquivado_em": "2026-12-18"
@@ -4534,7 +4651,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 35,
+   "id": 40,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261219152947/https://g1.globo.com/am/amazonas/videos-jam-2-edicao/video/ambulancia-capota-com-seis-pessoas-na-am-010-15344299.ghtml",
    "arquivado_em": "2026-12-19"
@@ -4558,7 +4675,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 36,
+   "id": 41,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "https://web.archive.org/web/20261219153031/https://yaconews.com/destaque/jovem-morre-acidente-motor-popa-manoel-urbano/",
    "arquivado_em": "2026-12-19"
@@ -4582,7 +4699,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 37,
+   "id": 42,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "https://web.archive.org/web/20261219153103/https://oaltoacre.com/corpo-de-trabalhador-e-trazido-ao-porto-de-manoel-urbano-apos-possivel-acidente-com-motor-de-embarcacao-no-rio-purus/",
    "arquivado_em": "2026-12-19"
@@ -4606,7 +4723,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 38,
+   "id": 43,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "http://web.archive.org/web/20261219153202/https://contilnetnoticias.com.br/destaque-2/o-que-se-sabe-sobre-a-morte-de-jovem-que-teve-a-roupa-presa-ao-motor-de-barco/",
    "arquivado_em": "2026-12-20"
@@ -4630,7 +4747,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 39,
+   "id": 44,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261217162634/https://g1.globo.com/am/amazonas/noticia/2026/12/17/crianca-pais-e-profissionais-de-saude-ficam-feridos-apos-ambulancia-capotar-na-am-010.ghtml",
    "arquivado_em": "2026-12-17"
@@ -4654,7 +4771,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 40,
+   "id": 45,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261220154144/https://radaramazonico.com.br/ambulancia-capota-na-am-010-e-deixa-seis-pessoas-feridas-veiculo-levava-crianca-de-itacoatiara-a-manaus-para-tratamento-video/",
    "arquivado_em": "2026-12-21"
@@ -4678,7 +4795,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 41,
+   "id": 46,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261220154201/https://marioadolfo.com/capotamento-de-ambulancia-deixa-seis-feridos-na-am-010/",
    "arquivado_em": "2026-12-20"
@@ -4702,7 +4819,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 42,
+   "id": 47,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261220154324/https://www.portalmarcossantos.com.br/2026/12/17/capotamento-de-ambulancia-na-am-010-deixa-seis-feridos-durante-transporte-de-paciente/",
    "arquivado_em": "2026-12-20"
@@ -4726,7 +4843,7 @@
    "feridos": 6,
    "km": "25",
    "municipio": "Itacoatiara",
-   "id": 43,
+   "id": 48,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261219153429/https://www.acritica.com/geral/ambulancia-capota-na-rodovia-am-010-e-deixa-seis-pessoas-feridas/",
    "arquivado_em": "2026-12-19"
@@ -4750,7 +4867,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 44,
+   "id": 49,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261220154512/https://emtempo.com.br/615435/amazonas/ambulancia-capota-am010-seis-feridos-crianca/",
    "arquivado_em": "2026-12-20"
@@ -4774,7 +4891,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 45,
+   "id": 50,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261220154624/https://diaadianoticia.com.br/falha-mecanica-provoca-capotamento-de-ambulancia-na-rodovia-am-010-que-transportava-crianca/",
    "arquivado_em": "2026-12-21"
@@ -4798,7 +4915,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 46,
+   "id": 51,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261225195717/https://ampost.com.br/amazonas/video-ambulancia-com-crianca-e-equipe-medica-capota-na-am-010-durante-viagem-de-itacoatiara-a-manaus/",
    "arquivado_em": "2026-12-26"
@@ -4822,7 +4939,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 47,
+   "id": 52,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261219153646/https://imediato.ncnews.com.br/2026/12/17/grave-ambulancia-com-crianca-e-familia-capota-na-am-010-seis-pessoas-ficam-feridas/",
    "arquivado_em": "2026-12-19"
@@ -4846,7 +4963,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 48,
+   "id": 53,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261219153719/https://www.portaldoholanda.com.br/amazonas/ambulancia-capota-na-am-010-e-deixa-seis-pessoas-feridas-incluindo-crianca",
    "arquivado_em": "2026-12-21"
@@ -4870,7 +4987,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 49,
+   "id": 54,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221194945/https://msktv.com.br/am-010-roda-se-solta-e-ambulancia-com-crianca-a-bordo-capota-na-curva-da-morte/",
    "arquivado_em": "2026-12-21"
@@ -4894,7 +5011,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 50,
+   "id": 55,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261218073941/https://segundoasegundo.com.br/2026/12/ambulancia-com-crianca-e-equipe/",
    "arquivado_em": "2026-12-19"
@@ -4918,7 +5035,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 51,
+   "id": 56,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195000/https://portaltucuma.com.br/ambulancia-com-crianca-e-equipe-medica-capota-na-am-010-apos-falha-mecanica/",
    "arquivado_em": "2026-12-21"
@@ -4942,7 +5059,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 52,
+   "id": 57,
    "ocorrencia": "OC-2026-0013"
   },
   {
@@ -4964,7 +5081,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 53,
+   "id": 58,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "http://web.archive.org/web/20261219153948/https://yaconews.com/acre/trabalhador-encontrado-morto-manoel-urbano/",
    "arquivado_em": "2026-12-21"
@@ -4988,7 +5105,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 54,
+   "id": 59,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261219130217/https://www.portaldoholanda.com.br/amazonas/transito-trava-no-viaduto-da-mario-ypiranga-apos-acidente-com-mototaxista",
    "arquivado_em": "2026-12-21"
@@ -5012,7 +5129,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 55,
+   "id": 60,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195109/https://ochefaodanoticia.com.br/amazonas/ambulancia-crianca-pais-equipe-saude-capota-am-010/",
    "arquivado_em": "2026-12-21"
@@ -5036,7 +5153,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 56,
+   "id": 61,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261225195758/https://d24am.com/amazonas/ambulancia-com-crianca-pais-e-profissionais-de-saude-capota-na-am-010/",
    "arquivado_em": "2026-12-26"
@@ -5060,7 +5177,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 57,
+   "id": 62,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "http://web.archive.org/web/20261219154158/https://novo2026.portaldoholanda.com.br/index.php/amazonas/ambulancia-capota-na-am-010-e-deixa-seis-pessoas-feridas-incluindo-crianca",
    "arquivado_em": "2026-12-21"
@@ -5084,7 +5201,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 58,
+   "id": 63,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195202/https://barelandia.com.br/amazonas/acidente-com-ambulancia-na-rodovia-am-010-deixa-familia-e-profissionais-feridos/",
    "arquivado_em": "2026-12-21"
@@ -5108,7 +5225,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 59,
+   "id": 64,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195237/https://fatoamazonico.com.br/ambulancia-capota-na-am-010-e-deixa-seis-feridos-entre-eles-crianca-com-necessidades-especiais-e-os-pais/",
    "arquivado_em": "2026-12-21"
@@ -5132,7 +5249,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 60,
+   "id": 65,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195400/https://remador.com.br/ambulancia-capota-na-am-010-e-deixa-seis-pessoas-feridas-a-caminho-de-manaus/",
    "arquivado_em": "2026-12-21"
@@ -5156,7 +5273,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 61,
+   "id": 66,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195447/https://g1.globo.com/am/amazonas/videos-jam-1-edicao/video/ambulancia-capota-na-am-010-seis-pessoas-estavam-no-veiculo-e-foram-para-hospital-15343396.ghtml",
    "arquivado_em": "2026-12-21"
@@ -5180,7 +5297,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 62,
+   "id": 67,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "http://web.archive.org/web/20261219225700/https://contilnetnoticias.com.br/policia/identificado-jovem-morto-em-acidente-com-motor-de-embarcacao-no-acre/",
    "arquivado_em": "2026-12-21"
@@ -5204,7 +5321,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 63,
+   "id": 68,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195545/https://www.acritica.com/geral/ambulancia-capota-na-rodovia-am-010-e-deixa-seis-pessoas-feridas-2/",
    "arquivado_em": "2026-12-21"
@@ -5228,7 +5345,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 64,
+   "id": 69,
    "ocorrencia": "OC-2026-0012",
    "arquivo": "https://web.archive.org/web/20261221195615/https://contilnetnoticias.com.br/voce-viu/identificado-jovem-morto-em-acidente-com-motor-de-embarcacao-no-acre/",
    "arquivado_em": "2026-12-21"
@@ -5252,7 +5369,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 65,
+   "id": 70,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195652/https://portaldozacarias.com.br/site/noticia/ambulancia-capota-e-seis-pessoas-ficam-feridas-na-rodovia-am-010-durante-trajeto-de-itacoatiara-para-manaus/",
    "arquivado_em": "2026-12-21"
@@ -5276,7 +5393,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 66,
+   "id": 71,
    "ocorrencia": "OC-2026-0013",
    "arquivo": "https://web.archive.org/web/20261221195730/https://www.portaldoholanda.com.br/amazonas/trabalhador-e-resgatado-apos-sofrer-acidente-em-obra-habitacional-na-zona-centro-oeste-de-manaus",
    "arquivado_em": "2026-12-21"
@@ -5300,7 +5417,7 @@
    "feridos": 6,
    "km": null,
    "municipio": "Manaus",
-   "id": 67,
+   "id": 72,
    "ocorrencia": "OC-2026-0014",
    "arquivo": "http://web.archive.org/web/20261215030331/https://www.portaldoholanda.com.br/amazonas/picape-perde-o-controle-capota-e-cai-em-vala-na-av-cosme-ferreira",
    "arquivado_em": "2026-12-21"
@@ -5324,7 +5441,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 68,
+   "id": 73,
    "ocorrencia": "OC-2026-0017",
    "arquivo": "https://web.archive.org/web/20261206184913/https://nahoradanoticia.com.br/cidades/mp-fiscaliza-aerodromo-de-manoel-urbano-apos-acidente-que-matou-quatro-pessoas/",
    "arquivado_em": "2026-12-06"
@@ -5348,7 +5465,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 69,
+   "id": 74,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "http://web.archive.org/web/20261206184949/https://www.portaldoholanda.com.br/amazonas/motociclista-morre-apos-bater-na-traseira-de-carro-em-rodovia-no-amazonas",
    "arquivado_em": "2026-12-07"
@@ -5372,7 +5489,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 70,
+   "id": 75,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "https://web.archive.org/web/20261207234551/https://www.portalmarcossantos.com.br/2026/12/06/motociclista-de-46-anos-morre-apos-colisao-com-carro-em-rodovia-de-iranduba/",
    "arquivado_em": "2026-12-07"
@@ -5396,7 +5513,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 71,
+   "id": 76,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "https://web.archive.org/web/20261207234659/https://portaltucuma.com.br/motociclista-de-46-anos-morre-apos-colisao-em-rodovia-de-iranduba/",
    "arquivado_em": "2026-12-07"
@@ -5420,7 +5537,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 72,
+   "id": 77,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "http://web.archive.org/web/20261207234729/https://policia24h.com.br/morte-ocorre-apos-colisao-na-rodovia-carlos-braga-em-iranduba/",
    "arquivado_em": "2026-12-08"
@@ -5444,7 +5561,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 73,
+   "id": 78,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "http://web.archive.org/web/20261207021337/https://segundoasegundo.com.br/2026/12/motociclista-morre-apos-colisao-7/",
    "arquivado_em": "2026-12-08"
@@ -5468,7 +5585,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 74,
+   "id": 79,
    "ocorrencia": "OC-2026-0016",
    "arquivo": "http://web.archive.org/web/20261207234820/https://novo2026.portaldoholanda.com.br/amazonas/motociclista-morre-apos-bater-na-traseira-de-carro-em-rodovia-no-amazonas",
    "arquivado_em": "2026-12-08"
@@ -5492,7 +5609,7 @@
    "feridos": 13,
    "km": null,
    "municipio": "Manaus",
-   "id": 75,
+   "id": 80,
    "ocorrencia": "OC-2026-0015",
    "arquivo": "https://web.archive.org/web/20261208215515/https://www.portaldoholanda.com.br/policial/jovem-morre-apos-se-envolver-em-colisao-na-avenida-autaz-mirim-em-manaus",
    "arquivado_em": "2026-12-08"
@@ -5516,7 +5633,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 76,
+   "id": 81,
    "ocorrencia": "OC-2026-0017",
    "arquivo": "https://web.archive.org/web/20261205184637/https://ac24horas.com/2026/12/05/apos-acidente-aereo-que-matou-quatro-pessoas-mp-fiscaliza-aerodromo-de-manoel-urbano/",
    "arquivado_em": "2026-12-05"
@@ -5540,7 +5657,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 77,
+   "id": 82,
    "ocorrencia": "OC-2026-0017",
    "arquivo": "https://web.archive.org/web/20261207234937/https://ecosdanoticia.net/2026/12/apos-acidente-aereo-que-matou-quatro-pessoas-mp-fiscaliza-aerodromo-de-manoel-urbano/",
    "arquivado_em": "2026-12-07"
@@ -5564,7 +5681,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 78,
+   "id": 83,
    "ocorrencia": "OC-2026-0017",
    "arquivo": "https://web.archive.org/web/20261205184713/https://agazetadoacre.com/2026/12/noticias/geral/apos-acidente-que-matou-quatro-pessoas-mpac-fiscaliza-aerodromo-do-interior-do-acre/",
    "arquivado_em": "2026-12-05"
@@ -5588,7 +5705,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 79,
+   "id": 84,
    "ocorrencia": "OC-2026-0018",
    "arquivo": "https://web.archive.org/web/20261205184744/https://www.acreaovivo.com/noticia/219550/manoel-urbano-mpac-obtem-condenacao-de-mulher-por-atropelamento-que-causou-morte-de-crianca",
    "arquivado_em": "2026-12-05"
@@ -5612,7 +5729,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 80,
+   "id": 85,
    "ocorrencia": "OC-2026-0018",
    "arquivo": "http://web.archive.org/web/20261203071853/https://ac24horas.com/2026/12/02/motorista-que-atropelou-e-matou-crianca-de-2-anos-com-carro-da-saude-e-condenada-no-ac/",
    "arquivado_em": "2026-12-05"
@@ -5636,7 +5753,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 81,
+   "id": 86,
    "ocorrencia": "OC-2026-0018",
    "arquivo": "http://web.archive.org/web/20261202101048/https://agazetadoacre.com/2026/12/noticias/geral/prefeitura-no-acre-e-mantida-como-re-em-acao-por-morte-de-crianca-de-2-anos-atropelada-por-veiculo-oficial/",
    "arquivado_em": "2026-12-05"
@@ -5660,7 +5777,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 82,
+   "id": 87,
    "ocorrencia": "OC-2026-0019",
    "arquivo": "https://web.archive.org/web/20261130231743/https://portalacre.com.br/2026/11/jovem-morre-apos-sofrer-acidente-de-motocicleta-em-manoel-urbano/",
    "arquivado_em": "2026-11-30"
@@ -5684,7 +5801,7 @@
    "feridos": 2,
    "km": null,
    "municipio": null,
-   "id": 83,
+   "id": 88,
    "ocorrencia": "OC-2026-0020",
    "arquivo": "https://web.archive.org/web/20261130231904/https://agazeta.net/acidente-proximo-a-manoel-urbano-na-br-364-deixa-tecnica-de-enfermagem-morta-e-dois-feridos/",
    "arquivado_em": "2026-11-30"
@@ -5708,7 +5825,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Juruá",
-   "id": 84,
+   "id": 89,
    "ocorrencia": "OC-2026-0019",
    "arquivo": "https://web.archive.org/web/20261202074434/https://juruaonline.com.br/motociclista-morre-apos-grave-acidente-na-rotatoria-da-manga-em-manoel-urbano/",
    "arquivado_em": "2026-12-02"
@@ -5732,7 +5849,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 85,
+   "id": 90,
    "ocorrencia": "OC-2026-0019",
    "arquivo": "http://web.archive.org/web/20261207235003/https://yaconews.com/acre/motociclista-morre-acidente-rotatoria-da-manga/",
    "arquivado_em": "2026-12-08"
@@ -5756,7 +5873,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 86,
+   "id": 91,
    "ocorrencia": "OC-2026-0019",
    "arquivo": "https://web.archive.org/web/20261202074523/https://nahoradanoticia.com.br/cidades/jovem-morre-no-hospital-apos-sofrer-grave-acidente-de-motocicleta-em-manoel-urbano/",
    "arquivado_em": "2026-12-02"
@@ -5780,7 +5897,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Silves",
-   "id": 87,
+   "id": 92,
    "ocorrencia": "OC-2026-0021",
    "arquivo": "http://web.archive.org/web/20261202074556/https://www.portalmarcossantos.com.br/2026/11/30/colisao-de-carro-rompe-cabos-de-internet-e-afeta-conexao-em-municipio-do-amazonas/",
    "arquivado_em": "2026-12-03"
@@ -5804,7 +5921,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 88,
+   "id": 93,
    "ocorrencia": "OC-2026-0019",
    "arquivo": "http://web.archive.org/web/20261206185209/https://yaconews.com/acre/cortejo-homenagem-john-kennedy-salles-manoel-urbano/",
    "arquivado_em": "2026-12-07"
@@ -5828,7 +5945,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 89,
+   "id": 94,
    "ocorrencia": "OC-2026-0022",
    "arquivo": "https://web.archive.org/web/20261129184133/https://racismoambiental.net.br/2026/11/27/fumaca-de-queimadas-ultrapassa-limites-da-oms-em-todas-as-terras-indigenas-analisadas-pelo-ipam/",
    "arquivado_em": "2026-11-29"
@@ -5852,7 +5969,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Novo Airão",
-   "id": 90,
+   "id": 95,
    "ocorrencia": "OC-2026-0023",
    "arquivo": "https://web.archive.org/web/20261124203825/https://segundoasegundo.com.br/2026/11/motorista-fica-ferido-apos-kombi/",
    "arquivado_em": "2026-11-24"
@@ -5876,7 +5993,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Novo Airão",
-   "id": 91,
+   "id": 96,
    "ocorrencia": "OC-2026-0023",
    "arquivo": "https://web.archive.org/web/20261126193325/https://todahora.com/motorista-fica-ferido-apos-kombi-tombar-ao-atingir-cavalo-em-estrada-de-novo-airao/",
    "arquivado_em": "2026-11-26"
@@ -5900,7 +6017,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 92,
+   "id": 97,
    "ocorrencia": "OC-2026-0026",
    "arquivo": "https://web.archive.org/web/20261124203910/https://www.riosdenoticias.com.br/familia-pede-ajuda-para-consertar-carro-apos-acidente-com-morte-na-am-070/",
    "arquivado_em": "2026-11-24"
@@ -5924,7 +6041,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 93,
+   "id": 98,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "https://web.archive.org/web/20261124204047/https://novo2026.portaldoholanda.com.br/amazonas/motociclista-despedacado-em-acidente-na-am-070-voltava-de-torneio-de-futebol",
    "arquivado_em": "2026-11-24"
@@ -5948,7 +6065,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 94,
+   "id": 99,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "https://web.archive.org/web/20261125195515/https://www.portaldoholanda.com.br/amazonas/motociclista-despedacado-em-acidente-na-am-070-voltava-de-torneio-de-futebol",
    "arquivado_em": "2026-11-25"
@@ -5972,7 +6089,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 95,
+   "id": 100,
    "ocorrencia": "OC-2026-0024",
    "arquivo": "https://web.archive.org/web/20261126193449/https://ochefaodanoticia.com.br/policia/corpo-de-motociclista-fica-dilacerado-apos-batida-violenta-com-carro-no-am/",
    "arquivado_em": "2026-11-26"
@@ -5996,7 +6113,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 96,
+   "id": 101,
    "ocorrencia": "OC-2026-0026",
    "arquivo": "http://web.archive.org/web/20261123212317/https://www.acritica.com/geral/homem-morre-em-grave-acidente-na-am-070-2/",
    "arquivado_em": "2026-11-25"
@@ -6020,7 +6137,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 97,
+   "id": 102,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "http://web.archive.org/web/20261207235020/https://radaramazonico.com.br/motociclista-morre-em-colisao-violenta-na-am-070/",
    "arquivado_em": "2026-12-08"
@@ -6044,7 +6161,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 98,
+   "id": 103,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "https://web.archive.org/web/20261125195655/https://www.riosdenoticias.com.br/homem-morre-apos-ter-corpo-partido-ao-meio-em-grave-acidente-na-am-070-em-manacapuru/",
    "arquivado_em": "2026-11-25"
@@ -6068,7 +6185,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 99,
+   "id": 104,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "http://web.archive.org/web/20261123212531/https://marioadolfo.com/video-motociclista-tem-corpo-despedacado-em-grave-acidente-na-am-070/",
    "arquivado_em": "2026-11-25"
@@ -6092,7 +6209,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 100,
+   "id": 105,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "https://web.archive.org/web/20261125195841/https://todahora.com/motociclista-morre-apos-violenta-colisao-com-carro-na-rodovia-am-070/",
    "arquivado_em": "2026-11-25"
@@ -6116,7 +6233,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 101,
+   "id": 106,
    "ocorrencia": "OC-2026-0025",
    "arquivo": "https://web.archive.org/web/20261125195949/https://emtempo.com.br/613076/amazonas/motociclista-morre-acidente-am-070-amazonas/",
    "arquivado_em": "2026-11-25"
@@ -6140,7 +6257,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 102,
+   "id": 107,
    "ocorrencia": "OC-2026-0026",
    "arquivo": "http://web.archive.org/web/20261125200019/https://www.portaldoholanda.com.br/amazonas/motociclista-tem-o-corpo-despedacado-em-grave-acidente-na-am-070",
    "arquivado_em": "2026-11-26"
@@ -6166,7 +6283,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 103,
+   "id": 108,
    "ocorrencia": "OC-2026-0027"
   },
   {
@@ -6190,7 +6307,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 104,
+   "id": 109,
    "ocorrencia": "OC-2026-0028"
   },
   {
@@ -6214,7 +6331,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 105,
+   "id": 110,
    "ocorrencia": "OC-2026-0029"
   },
   {
@@ -6238,7 +6355,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 106,
+   "id": 111,
    "ocorrencia": "OC-2026-0030"
   },
   {
@@ -6262,7 +6379,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 107,
+   "id": 112,
    "ocorrencia": "OC-2026-0031"
   },
   {
@@ -6286,7 +6403,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 108,
+   "id": 113,
    "ocorrencia": "OC-2026-0032"
   },
   {
@@ -6310,7 +6427,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 109,
+   "id": 114,
    "ocorrencia": "OC-2026-0033"
   },
   {
@@ -6334,7 +6451,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 110,
+   "id": 115,
    "ocorrencia": "OC-2026-0034"
   },
   {
@@ -6358,7 +6475,7 @@
    "feridos": 2,
    "km": "4",
    "municipio": "Manacapuru",
-   "id": 111,
+   "id": 116,
    "ocorrencia": "OC-2026-0035"
   },
   {
@@ -6383,7 +6500,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Silves",
-   "id": 112,
+   "id": 117,
    "ocorrencia": "OC-2026-0036"
   },
   {
@@ -6407,7 +6524,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 113,
+   "id": 118,
    "ocorrencia": "OC-2026-0037"
   },
   {
@@ -6431,7 +6548,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 114,
+   "id": 119,
    "ocorrencia": "OC-2026-0038"
   },
   {
@@ -6455,7 +6572,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 115,
+   "id": 120,
    "ocorrencia": "OC-2026-0039"
   },
   {
@@ -6479,7 +6596,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Silves",
-   "id": 116,
+   "id": 121,
    "ocorrencia": "OC-2026-0040"
   },
   {
@@ -6503,7 +6620,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 117,
+   "id": 122,
    "ocorrencia": "OC-2026-0041"
   },
   {
@@ -6524,7 +6641,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 118,
+   "id": 123,
    "ocorrencia": "OC-2025-0042",
    "arquivo": "https://web.archive.org/web/20261127194607/https://www.riosdenoticias.com.br/curva-da-morte-acidente-com-carreta-na-am-010-deixa-carga-de-soja-espalhada/",
    "arquivado_em": "2026-11-27"
@@ -6547,7 +6664,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 119,
+   "id": 124,
    "ocorrencia": "OC-2025-0043",
    "arquivo": "http://web.archive.org/web/20261211031224/https://d24am.com/amazonas/video-carro-capota-em-curva-da-am-010-e-chama-atencao-de-motoristas/",
    "arquivado_em": "2026-12-12"
@@ -6573,7 +6690,7 @@
    "feridos": 5,
    "km": null,
    "municipio": null,
-   "id": 120,
+   "id": 125,
    "ocorrencia": "OC-2025-0044"
   },
   {
@@ -6594,7 +6711,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 121,
+   "id": 126,
    "ocorrencia": "OC-2025-0045",
    "arquivo": "http://web.archive.org/web/20260711204925/https://www.riosdenoticias.com.br/motorista-fica-ferido-apos-caminhao-pipa-tombar-na-am-010/",
    "arquivado_em": "2026-11-25"
@@ -6617,7 +6734,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 122,
+   "id": 127,
    "ocorrencia": "OC-2025-0045",
    "arquivo": "https://web.archive.org/web/20261127194828/https://todahora.com/motorista-e-resgatado-ferragens-apos-caminhao-tombar-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -6640,7 +6757,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 123,
+   "id": 128,
    "ocorrencia": "OC-2025-0045",
    "arquivo": "http://web.archive.org/web/20251212011632/https://www.portaldoholanda.com.br/amazonas/video-mostra-resgate-e-perigo-em-acidente-com-caminhao-pipa-na-am-010",
    "arquivado_em": "2026-11-25"
@@ -6663,7 +6780,7 @@
    "feridos": null,
    "km": "6",
    "municipio": "Itacoatiara",
-   "id": 124,
+   "id": 129,
    "ocorrencia": "OC-2025-0046",
    "arquivo": "http://web.archive.org/web/20251219053633/https://g1.globo.com/am/amazonas/noticia/2025/11/17/jovem-morre-apos-colisao-entre-moto-e-carro-na-am-010-em-itacoatiara.ghtml",
    "arquivado_em": "2026-11-25"
@@ -6686,7 +6803,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 125,
+   "id": 130,
    "ocorrencia": "OC-2025-0046",
    "arquivo": "http://web.archive.org/web/20261208215613/https://d24am.com/amazonas/jovem-de-19-anos-morre-apos-grave-acidente-na-am-010/",
    "arquivado_em": "2026-12-10"
@@ -6709,7 +6826,7 @@
    "feridos": null,
    "km": "6",
    "municipio": "Manaus",
-   "id": 126,
+   "id": 131,
    "ocorrencia": "OC-2025-0046",
    "arquivo": "https://web.archive.org/web/20261125200255/https://www.riosdenoticias.com.br/jovem-de-18-anos-morre-apos-colisao-entre-moto-e-carro-na-am-010/",
    "arquivado_em": "2026-11-25"
@@ -6735,7 +6852,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 127,
+   "id": 132,
    "ocorrencia": "OC-2025-0047"
   },
   {
@@ -6759,7 +6876,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 128,
+   "id": 133,
    "ocorrencia": "OC-2025-0048"
   },
   {
@@ -6780,7 +6897,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 129,
+   "id": 134,
    "ocorrencia": "OC-2025-0049",
    "arquivo": "http://web.archive.org/web/20251114153534/https://www.riosdenoticias.com.br/carreta-tomba-na-am-010-e-destroi-carga-de-mercadorias-compradas-pela-internet/",
    "arquivado_em": "2026-11-25"
@@ -6806,7 +6923,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 130,
+   "id": 135,
    "ocorrencia": "OC-2025-0050"
   },
   {
@@ -6827,7 +6944,7 @@
    "feridos": null,
    "km": "86",
    "municipio": "Rio Preto da Eva",
-   "id": 131,
+   "id": 136,
    "ocorrencia": "OC-2025-0051",
    "arquivo": "http://web.archive.org/web/20261210004656/https://d24am.com/amazonas/video-motorista-passa-mal-e-sofre-acidente-com-feridos-na-am-010/",
    "arquivado_em": "2026-12-11"
@@ -6853,7 +6970,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 132,
+   "id": 137,
    "ocorrencia": "OC-2025-0052"
   },
   {
@@ -6877,7 +6994,7 @@
    "feridos": 3,
    "km": "8",
    "municipio": "Manaus",
-   "id": 133,
+   "id": 138,
    "ocorrencia": "OC-2025-0053"
   },
   {
@@ -6901,7 +7018,7 @@
    "feridos": 3,
    "km": "9",
    "municipio": "Presidente Figueiredo",
-   "id": 134,
+   "id": 139,
    "ocorrencia": "OC-2025-0054"
   },
   {
@@ -6925,7 +7042,7 @@
    "feridos": null,
    "km": "9",
    "municipio": "Presidente Figueiredo",
-   "id": 135,
+   "id": 140,
    "ocorrencia": "OC-2025-0055"
   },
   {
@@ -6946,7 +7063,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 136,
+   "id": 141,
    "ocorrencia": "OC-2025-0056",
    "arquivo": "http://web.archive.org/web/20250913015648/https://www.riosdenoticias.com.br/homem-e-atropelado-por-caminhao-e-escapa-de-ser-atingido-por-onibus-em-manaus/",
    "arquivado_em": "2026-11-25"
@@ -6972,7 +7089,7 @@
    "feridos": 5,
    "km": null,
    "municipio": null,
-   "id": 137,
+   "id": 142,
    "ocorrencia": "OC-2025-0057"
   },
   {
@@ -6993,7 +7110,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 138,
+   "id": 143,
    "ocorrencia": "OC-2025-0058",
    "arquivo": "http://web.archive.org/web/20250719151654/https://g1.globo.com/am/amazonas/noticia/2025/07/07/carro-invade-a-contramao-e-atropela-homem-e-crianca-na-zona-oeste-de-manaus-video.ghtml",
    "arquivado_em": "2026-11-25"
@@ -7019,7 +7136,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 139,
+   "id": 144,
    "ocorrencia": "OC-2025-0059"
   },
   {
@@ -7043,7 +7160,7 @@
    "feridos": null,
    "km": "33",
    "municipio": "Manacapuru",
-   "id": 140,
+   "id": 145,
    "ocorrencia": "OC-2025-0059"
   },
   {
@@ -7064,7 +7181,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 141,
+   "id": 146,
    "ocorrencia": "OC-2025-0060",
    "arquivo": "http://web.archive.org/web/20250715171848/https://www.portaldoholanda.com.br/amazonas/homem-morre-atropelado-na-am-010-e-corpo-fica-mais-de-10-horas-na-pista",
    "arquivado_em": "2026-11-25"
@@ -7087,7 +7204,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 142,
+   "id": 147,
    "ocorrencia": "OC-2025-0061",
    "arquivo": "http://web.archive.org/web/20251026103233/https://g1.globo.com/am/amazonas/noticia/2025/06/11/motociclista-morre-apos-colidir-em-alta-velocidade-contra-mureta-na-zona-leste-de-manaus.ghtml",
    "arquivado_em": "2026-11-25"
@@ -7110,7 +7227,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 143,
+   "id": 148,
    "ocorrencia": "OC-2025-0061",
    "arquivo": "https://web.archive.org/web/20261127195205/https://portaldozacarias.com.br/site/noticia/idoso-de-68-anos-morre-com-choque-eletrico-ao-tentar-consertar-fiacao-em-comunidade-na-rodovia-am-010--regiao-metropolitana-de-manaus--veja-videos/",
    "arquivado_em": "2026-11-27"
@@ -7136,7 +7253,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 144,
+   "id": 149,
    "ocorrencia": "OC-2025-0062"
   },
   {
@@ -7157,7 +7274,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 145,
+   "id": 150,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "http://web.archive.org/web/20260410230937/https://www.riosdenoticias.com.br/motoristas-morrem-e-tres-ficam-feridos-em-acidente-na-am-010/",
    "arquivado_em": "2026-11-25"
@@ -7180,7 +7297,7 @@
    "feridos": 3,
    "km": null,
    "municipio": null,
-   "id": 146,
+   "id": 151,
    "ocorrencia": "OC-2025-0063",
    "arquivo": "https://web.archive.org/web/20261127195329/https://portaldozacarias.com.br/site/noticia/veja-no-programa--rota-policial-do-portal-do-zacarias--os-destaques-desta-segunda-feira--corpo-e-encontrado-boiando-em-igarape-no-educandos--acidente-entre-onibus-e-caminhao-deixa-dois-mortos-e-tres-feridos-na-am-010--participe/",
    "arquivado_em": "2026-11-27"
@@ -7206,7 +7323,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 147,
+   "id": 152,
    "ocorrencia": "OC-2025-0063"
   },
   {
@@ -7227,7 +7344,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 148,
+   "id": 153,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "http://web.archive.org/web/20251027024530/https://g1.globo.com/am/amazonas/noticia/2025/06/01/acidente-entre-cacamba-e-onibus-na-am-010-deixa-um-morto-e-tres-feridos.ghtml",
    "arquivado_em": "2026-11-25"
@@ -7250,7 +7367,7 @@
    "feridos": null,
    "km": "30",
    "municipio": "Manaus",
-   "id": 149,
+   "id": 154,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "https://web.archive.org/web/20261127195450/https://revistacenarium.com.br/veja-imagens-da-colisao-entre-onibus-e-caminhao-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7273,7 +7390,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 150,
+   "id": 155,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "http://web.archive.org/web/20261211031242/https://d24am.com/amazonas/am-010-dois-motoristas-morrem-apos-colisao-identidades-sao-reveladas/",
    "arquivado_em": "2026-12-12"
@@ -7296,7 +7413,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 151,
+   "id": 156,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "http://web.archive.org/web/20250712230440/https://amazonasatual.com.br/acidente-entre-cacamba-e-onibus-mata-2-pessoas-na-am-010-neste-domingo/",
    "arquivado_em": "2026-11-27"
@@ -7319,7 +7436,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 152,
+   "id": 157,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "https://web.archive.org/web/20261127195717/https://www.riosdenoticias.com.br/colisao-frontal-entre-onibus-e-caminhao-deixa-motoristas-presos-as-ferragens-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7342,7 +7459,7 @@
    "feridos": 3,
    "km": "30",
    "municipio": "Manaus",
-   "id": 153,
+   "id": 158,
    "ocorrencia": "OC-2025-0064",
    "arquivo": "https://web.archive.org/web/20261127195832/https://portaldozacarias.com.br/site/noticia/imagens-fortes--grave-acidente-entre-onibus-e-cacamba-deixa-um-morto-e-tres-feridos-na-am-010--veja-video/",
    "arquivado_em": "2026-11-27"
@@ -7365,7 +7482,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 154,
+   "id": 159,
    "ocorrencia": "OC-2025-0065",
    "arquivo": "http://web.archive.org/web/20251026093358/https://g1.globo.com/am/amazonas/noticia/2025/05/13/motociclista-morre-apos-avancar-o-sinal-vermelho-e-colidir-com-carro-no-interior-do-am-video.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7391,7 +7508,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 155,
+   "id": 160,
    "ocorrencia": "OC-2025-0066"
   },
   {
@@ -7412,7 +7529,7 @@
    "feridos": 5,
    "km": "5",
    "municipio": "Itacoatiara",
-   "id": 156,
+   "id": 161,
    "ocorrencia": "OC-2025-0067",
    "arquivo": "https://web.archive.org/web/20261127195951/https://www.acritica.com/policia/colisao-violenta-entre-hilux-e-corsa-deixa-cinco-feridos-na-am-010-em-itacoatiara/",
    "arquivado_em": "2026-11-27"
@@ -7438,7 +7555,7 @@
    "feridos": 2,
    "km": null,
    "municipio": null,
-   "id": 157,
+   "id": 162,
    "ocorrencia": "OC-2025-0068"
   },
   {
@@ -7462,7 +7579,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 158,
+   "id": 163,
    "ocorrencia": "OC-2025-0069"
   },
   {
@@ -7483,7 +7600,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 159,
+   "id": 164,
    "ocorrencia": "OC-2025-0070",
    "arquivo": "http://web.archive.org/web/20250726013450/https://g1.globo.com/am/amazonas/noticia/2025/04/11/acidente-entre-carro-e-onibus-deixa-dois-feridos-na-zona-norte-de-manaus.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7506,7 +7623,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 160,
+   "id": 165,
    "ocorrencia": "OC-2025-0071",
    "arquivo": "http://web.archive.org/web/20250727110352/https://g1.globo.com/am/amazonas/noticia/2025/03/29/taxi-bate-na-traseira-de-caminhao-e-deixa-quatro-feridos-na-am-010.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7529,7 +7646,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 161,
+   "id": 166,
    "ocorrencia": "OC-2025-0071",
    "arquivo": "http://web.archive.org/web/20261207235220/https://d24am.com/amazonas/tres-adultos-e-uma-crianca-ficam-feridos-em-acidente-na-rodovia-am-010/",
    "arquivado_em": "2026-12-08"
@@ -7552,7 +7669,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Manaus",
-   "id": 162,
+   "id": 167,
    "ocorrencia": "OC-2025-0071",
    "arquivo": "https://web.archive.org/web/20261127200211/https://portaldozacarias.com.br/site/noticia/grave-acidente-deixa-quatro-pessoas-feridas-na-rodovia-am-010--que-liga-manaus-ao-municipio-de-itacoatiara--veja-video/",
    "arquivado_em": "2026-11-27"
@@ -7575,7 +7692,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 163,
+   "id": 168,
    "ocorrencia": "OC-2025-0071",
    "arquivo": "https://web.archive.org/web/20261127200258/https://portaldozacarias.com.br/site/noticia/imagens-fortes--dois-homens-morrem-em-grave-acidente-de-motocicleta-em-itacoatiara--veja-videos/",
    "arquivado_em": "2026-11-27"
@@ -7601,7 +7718,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 164,
+   "id": 169,
    "ocorrencia": "OC-2025-0072"
   },
   {
@@ -7622,7 +7739,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 165,
+   "id": 170,
    "ocorrencia": "OC-2025-0073",
    "arquivo": "http://web.archive.org/web/20250429045151/https://d24am.com/amazonas/video-caminhao-colide-com-onibus-e-cai-em-ribanceira-na-rodovia-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7645,7 +7762,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 166,
+   "id": 171,
    "ocorrencia": "OC-2025-0074",
    "arquivo": "http://web.archive.org/web/20250328155740/https://www.riosdenoticias.com.br/video-duas-criancas-ficam-feridas-apos-atropelamento-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7668,7 +7785,7 @@
    "feridos": null,
    "km": "93",
    "municipio": "Rio Preto da Eva",
-   "id": 167,
+   "id": 172,
    "ocorrencia": "OC-2025-0075",
    "arquivo": "https://web.archive.org/web/20261127200416/https://www.acritica.com/geral/acidente-fatal-homem-morre-em-colisao-de-motocicletas-em-rio-preto-da-eva/",
    "arquivado_em": "2026-11-27"
@@ -7692,7 +7809,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 168,
+   "id": 173,
    "ocorrencia": "OC-2025-0076",
    "arquivo": "http://web.archive.org/web/20250316151044/https://amazonasatual.com.br/acidente-envolvendo-moto-deixa-duas-pessoas-morta-em-rodovia-no-am/",
    "arquivado_em": "2026-11-27"
@@ -7715,7 +7832,7 @@
    "feridos": 16,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 169,
+   "id": 174,
    "ocorrencia": "OC-2025-0077",
    "arquivo": "https://web.archive.org/web/20261127200536/https://www.acritica.com/geral/familiares-das-vitimas-do-acidente-entre-onibus-e-carreta-na-am-010-protestam-em-rio-preto-da-eva/",
    "arquivado_em": "2026-11-27"
@@ -7738,7 +7855,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 170,
+   "id": 175,
    "ocorrencia": "OC-2025-0078",
    "arquivo": "http://web.archive.org/web/20250224112209/https://www.portaldozacarias.com.br/site/noticia/motociclista-fica-gravemente-ferido-apos-ser-atropelado-por-caminhao-em-alta-velocidade-na-rodovia-am-010--veja-video/",
    "arquivado_em": "2026-11-27"
@@ -7764,7 +7881,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 171,
+   "id": 176,
    "ocorrencia": "OC-2024-0079"
   },
   {
@@ -7785,7 +7902,7 @@
    "feridos": 18,
    "km": "138",
    "municipio": "Itacoatiara",
-   "id": 172,
+   "id": 177,
    "ocorrencia": "OC-2024-0080",
    "arquivo": "http://web.archive.org/web/20250125215845/https://estradas.com.br/caminhoneiro-tem-prisao-decretada-apos-acidente-com-onibus-irregular-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7811,7 +7928,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 173,
+   "id": 178,
    "ocorrencia": "OC-2024-0081"
   },
   {
@@ -7832,7 +7949,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 174,
+   "id": 179,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20251123133814/https://g1.globo.com/am/amazonas/noticia/2024/12/22/motorista-de-carreta-tem-prisao-mantida-apos-acidente-com-onibus-que-matou-4-pessoas-no-am.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7855,7 +7972,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Manaus",
-   "id": 175,
+   "id": 180,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20241221171817/https://g1.globo.com/am/amazonas/noticia/2024/12/21/acidente-na-am-010-o-que-se-sabe-e-o-que-falta-esclarecer-sobre-a-colisao-entre-um-onibus-e-uma-carreta-no-interior-do-amazonas.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7878,7 +7995,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Manaus",
-   "id": 176,
+   "id": 181,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "https://web.archive.org/web/20261127200651/https://www.riosdenoticias.com.br/am-010-e-liberada-apos-sete-horas-de-bloqueio-em-decorrencia-de-grave-acidente-entre-onibus-e-carreta/",
    "arquivado_em": "2026-11-27"
@@ -7901,7 +8018,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Itapiranga",
-   "id": 177,
+   "id": 182,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "https://web.archive.org/web/20261127200810/https://g1.globo.com/am/amazonas/noticia/2024/12/21/motorista-de-onibus-morto-apos-acidente-com-carreta-em-rodovia-do-am-estava-ha-pouco-tempo-na-empresa-diz-familia.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7924,7 +8041,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Itapiranga",
-   "id": 178,
+   "id": 183,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20260826113338/https://g1.globo.com/am/amazonas/noticia/2024/12/21/motorista-de-carreta-que-colidiu-com-onibus-e-matou-quatro-pessoas-no-am-vai-responder-por-homicidio-culposo.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7947,7 +8064,7 @@
    "feridos": 16,
    "km": null,
    "municipio": "Manaus",
-   "id": 179,
+   "id": 184,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "http://web.archive.org/web/20241220181917/https://g1.globo.com/am/amazonas/noticia/2024/12/20/grave-acidente-de-transito-e-registrado-na-am-010.ghtml",
    "arquivado_em": "2026-11-27"
@@ -7970,7 +8087,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 180,
+   "id": 185,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "http://web.archive.org/web/20241223063821/https://amazonas1.com.br/video-acidente-grave-onibus-carreta-feridos-am-010/",
    "arquivado_em": "2026-11-27"
@@ -7993,7 +8110,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 181,
+   "id": 186,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "http://web.archive.org/web/20250516210651/https://radioriomarfm.com.br/acidente-entre-carreta-e-onibus-deixa-mortos-e-feridos-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -8016,7 +8133,7 @@
    "feridos": 16,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 182,
+   "id": 187,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "https://web.archive.org/web/20261127200943/https://bncamazonas.com.br/municipios/colisao-entre-onibus-e-carreta-deixa-mortos-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -8039,7 +8156,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 183,
+   "id": 188,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "https://web.archive.org/web/20261127201108/https://www.riosdenoticias.com.br/governo-confirma-quatro-mortos-e-18-feridos-no-acidente-entre-onibus-e-carreta-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -8062,7 +8179,7 @@
    "feridos": null,
    "km": "135",
    "municipio": "Manaus",
-   "id": 184,
+   "id": 189,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20241220180257/https://revistacenarium.com.br/acidente-entre-onibus-e-carreta-na-am-010-deixa-mortos-e-feridos/",
    "arquivado_em": "2026-11-27"
@@ -8085,7 +8202,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 185,
+   "id": 190,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "https://web.archive.org/web/20261127201215/https://www.estadopolitico.com.br/estado-confirma-quatro-mortes-e-resgate-de-18-sobreviventes-em-acidente-na-am-010/",
    "arquivado_em": "2026-11-27"
@@ -8108,7 +8225,7 @@
    "feridos": 16,
    "km": null,
    "municipio": "Manaus",
-   "id": 186,
+   "id": 191,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20251009212214/https://portalmazemourao.com.br/amazonas/acidente-entre-onibus-e-carreta-na-am-010-deixa-ao-menos-quatro-mortos/",
    "arquivado_em": "2026-11-27"
@@ -8131,7 +8248,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itapiranga",
-   "id": 187,
+   "id": 192,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "https://web.archive.org/web/20261128181011/https://www.acritica.com/geral/grave-acidente-deixa-mortos-e-feridos-na-am-010/",
    "arquivado_em": "2026-11-28"
@@ -8154,7 +8271,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Manaus",
-   "id": 188,
+   "id": 193,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20261128181058/https://agenciacenarium.com.br/governo-do-am-confirma-quatro-mortos-e-18-feridos-em-acidente-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -8177,7 +8294,7 @@
    "feridos": 16,
    "km": null,
    "municipio": null,
-   "id": 189,
+   "id": 194,
    "ocorrencia": "OC-2024-0083",
    "arquivo": "http://web.archive.org/web/20250519044952/https://diariodacapital.com/materias/grave-acidente-deixa-quatro-mortos-e-pelo-menos-16-feridos-na-am-010/",
    "arquivado_em": "2026-11-28"
@@ -8200,7 +8317,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 190,
+   "id": 195,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "https://web.archive.org/web/20261203123048/https://portalunico.com/grave-acidente-entre-onibus-e-caminhao-deixa-mortos-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -8223,7 +8340,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 191,
+   "id": 196,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20261207235235/https://d24am.com/amazonas/video-testemunha-descreve-acidente-na-am-010-a-carreta-rodou-na-curva/",
    "arquivado_em": "2026-12-08"
@@ -8246,7 +8363,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Itapiranga",
-   "id": 192,
+   "id": 197,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20260826113356/https://g1.globo.com/am/amazonas/noticia/2024/12/20/am-010-e-liberada-sete-horas-apos-ser-interditada-por-conta-de-acidente-entre-onibus-e-carreta.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8269,7 +8386,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 193,
+   "id": 198,
    "ocorrencia": "OC-2024-0084",
    "arquivo": "http://web.archive.org/web/20241221220752/https://www.riosdenoticias.com.br/grave-acidente-entre-onibus-e-carreta-deixa-mortos-na-am-010/",
    "arquivado_em": "2026-11-28"
@@ -8292,7 +8409,7 @@
    "feridos": 16,
    "km": "138",
    "municipio": "Rio Preto da Eva",
-   "id": 194,
+   "id": 199,
    "ocorrencia": "OC-2024-0084",
    "arquivo": "http://web.archive.org/web/20261128181306/https://www.acritica.com/manaus/sobe-para-quatro-o-numero-de-mortes-confirmadas-em-acidente-na-am-010/",
    "arquivado_em": "2026-12-02"
@@ -8315,7 +8432,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 195,
+   "id": 200,
    "ocorrencia": "OC-2024-0082",
    "arquivo": "http://web.archive.org/web/20261211031257/https://d24am.com/amazonas/video-vitimas-sao-resgatadas-apos-acidente-na-am-010-4-morreram/",
    "arquivado_em": "2026-12-12"
@@ -8338,7 +8455,7 @@
    "feridos": 18,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 196,
+   "id": 201,
    "ocorrencia": "OC-2024-0084",
    "arquivo": "http://web.archive.org/web/20251203023632/https://g1.globo.com/am/amazonas/noticia/2024/12/20/carreta-estava-a-mais-de-100-kmh-quando-colidiu-contra-onibus-em-rodovia-no-am-aponta-pericia.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8361,7 +8478,7 @@
    "feridos": null,
    "km": "127",
    "municipio": "Manaus",
-   "id": 197,
+   "id": 202,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20241222010603/https://diariodotransporte.com.br/2024/12/20/video-colisao-entre-onibus-da-transamazonica-e-caminhao-deixa-mortos-na-rodovia-am-010-nesta-sexta-feira-20/",
    "arquivado_em": "2026-11-28"
@@ -8384,7 +8501,7 @@
    "feridos": null,
    "km": "135",
    "municipio": "Itacoatiara",
-   "id": 198,
+   "id": 203,
    "ocorrencia": "OC-2024-0083",
    "arquivo": "http://web.archive.org/web/20250126055238/https://estradas.com.br/grave-acidente-na-am-010-entre-onibus-irregular-e-carreta-deixa-ao-menos-7-mortos/",
    "arquivado_em": "2026-11-28"
@@ -8407,7 +8524,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 199,
+   "id": 204,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20261128181514/https://emtempo.com.br/357981/amazonas/video-mostra-resgate-de-vitimas-de-acidente-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -8430,7 +8547,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 200,
+   "id": 205,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "https://web.archive.org/web/20261208215804/https://www.portaldoholanda.com.br/amazonas/transamazonica-divulga-nota-de-pesar-apos-acidente-de-onibus-com-mortes-na-am-010",
    "arquivado_em": "2026-12-08"
@@ -8453,7 +8570,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 201,
+   "id": 206,
    "ocorrencia": "OC-2024-0085",
    "arquivo": "http://web.archive.org/web/20261128181657/https://ochefaodanoticia.com.br/policia/am-010-tres-m0rtes-confirmadas-e-varios-feridos-em-colisao-entre-carreta-e-onibus/",
    "arquivado_em": "2026-12-02"
@@ -8476,7 +8593,7 @@
    "feridos": 18,
    "km": "62",
    "municipio": "Manaus",
-   "id": 202,
+   "id": 207,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "https://web.archive.org/web/20261203123239/https://www.riosdenoticias.com.br/acidente-entre-carreta-e-onibus-na-rodovia-am-010-escancara-a-realidade-da-pior-estrada-do-pais/",
    "arquivado_em": "2026-12-03"
@@ -8502,7 +8619,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 203,
+   "id": 208,
    "ocorrencia": "OC-2024-0085"
   },
   {
@@ -8523,7 +8640,7 @@
    "feridos": null,
    "km": "62",
    "municipio": "Manaus",
-   "id": 204,
+   "id": 209,
    "ocorrencia": "OC-2024-0086",
    "arquivo": "http://web.archive.org/web/20250713212138/https://www.riosdenoticias.com.br/motorista-de-caminhao-fica-preso-nas-ferragens-do-veiculo-apos-colisao-com-onibus-na-am-010/",
    "arquivado_em": "2026-11-28"
@@ -8549,7 +8666,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 205,
+   "id": 210,
    "ocorrencia": "OC-2024-0087"
   },
   {
@@ -8570,7 +8687,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 206,
+   "id": 211,
    "ocorrencia": "OC-2024-0088",
    "arquivo": "http://web.archive.org/web/20251203023710/https://g1.globo.com/am/amazonas/noticia/2024/11/28/motorista-de-picape-morre-apos-colisao-frontal-com-caminhao-na-am-010.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8593,7 +8710,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 207,
+   "id": 212,
    "ocorrencia": "OC-2024-0088",
    "arquivo": "http://web.archive.org/web/20250412075329/https://www.riosdenoticias.com.br/video-motorista-morre-na-am-010-apos-colisao-contra-caminhao-de-gelo/",
    "arquivado_em": "2026-11-28"
@@ -8616,7 +8733,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 208,
+   "id": 213,
    "ocorrencia": "OC-2024-0089",
    "arquivo": "http://web.archive.org/web/20250408205445/https://www.portaldoholanda.com.br/amazonas/motorista-morre-em-acidente-entre-hilux-e-caminhao-de-gelo-na-am-010",
    "arquivado_em": "2026-11-28"
@@ -8639,7 +8756,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 209,
+   "id": 214,
    "ocorrencia": "OC-2024-0090",
    "arquivo": "http://web.archive.org/web/20250331011048/https://g1.globo.com/am/amazonas/noticia/2024/10/31/acidente-envolvendo-caminhao-caminhonete-e-moto-deixa-ao-menos-3-feridos-na-am-010.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8662,7 +8779,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 210,
+   "id": 215,
    "ocorrencia": "OC-2024-0091",
    "arquivo": "http://web.archive.org/web/20251203024037/https://g1.globo.com/am/amazonas/noticia/2024/10/10/caminhao-tomba-em-barranco-e-motorista-morre-na-rodovia-am-010.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8688,7 +8805,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 211,
+   "id": 216,
    "ocorrencia": "OC-2024-0092"
   },
   {
@@ -8712,7 +8829,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 212,
+   "id": 217,
    "ocorrencia": "OC-2024-0093"
   },
   {
@@ -8736,7 +8853,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 213,
+   "id": 218,
    "ocorrencia": "OC-2024-0094"
   },
   {
@@ -8760,7 +8877,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 214,
+   "id": 219,
    "ocorrencia": "OC-2024-0095"
   },
   {
@@ -8784,7 +8901,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 215,
+   "id": 220,
    "ocorrencia": "OC-2024-0096"
   },
   {
@@ -8808,7 +8925,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 216,
+   "id": 221,
    "ocorrencia": "OC-2024-0097"
   },
   {
@@ -8832,7 +8949,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 217,
+   "id": 222,
    "ocorrencia": "OC-2024-0097"
   },
   {
@@ -8853,7 +8970,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 218,
+   "id": 223,
    "ocorrencia": "OC-2024-0098",
    "arquivo": "http://web.archive.org/web/20250412170604/https://g1.globo.com/am/amazonas/noticia/2024/04/16/caminhao-bau-e-carreta-batem-na-am-010-video.ghtml",
    "arquivado_em": "2026-11-28"
@@ -8876,7 +8993,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 219,
+   "id": 224,
    "ocorrencia": "OC-2024-0098",
    "arquivo": "http://web.archive.org/web/20261211031411/https://amazonasatual.com.br/acidente-entre-caminhoes-causa-vazamento-de-gas-na-am-010/",
    "arquivado_em": "2026-12-12"
@@ -8902,7 +9019,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 220,
+   "id": 225,
    "ocorrencia": "OC-2024-0098"
   },
   {
@@ -8926,7 +9043,7 @@
    "feridos": null,
    "km": "12",
    "municipio": "Manaus",
-   "id": 221,
+   "id": 226,
    "ocorrencia": "OC-2024-0099"
   },
   {
@@ -8950,7 +9067,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 222,
+   "id": 227,
    "ocorrencia": "OC-2024-0100"
   },
   {
@@ -8972,7 +9089,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 223,
+   "id": 228,
    "ocorrencia": "OC-2024-0102",
    "arquivo": "https://web.archive.org/web/20261128181931/https://portaldozacarias.com.br/site/noticia/2024/imagem-forte--borracheiro-morre-apos-violento-acidente-com-motocicleta-na-rodovia-am-070-em-manacapuru--regiao-metropolitana-de-manaus/",
    "arquivado_em": "2026-11-28"
@@ -8998,7 +9115,7 @@
    "feridos": null,
    "km": "37",
    "municipio": "Itacoatiara",
-   "id": 224,
+   "id": 229,
    "ocorrencia": "OC-2024-0101"
   },
   {
@@ -9019,7 +9136,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 225,
+   "id": 230,
    "ocorrencia": "OC-2024-0103",
    "arquivo": "http://web.archive.org/web/20261128182038/https://www.acritica.com/geral/acidente-entre-motos-na-am-010-deixa-um-homem-morto-e-outro-ferido/",
    "arquivado_em": "2026-12-02"
@@ -9045,7 +9162,7 @@
    "feridos": 3,
    "km": "21",
    "municipio": "Manacapuru",
-   "id": 226,
+   "id": 231,
    "ocorrencia": "OC-2024-0105"
   },
   {
@@ -9069,7 +9186,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 227,
+   "id": 232,
    "ocorrencia": "OC-2024-0104"
   },
   {
@@ -9093,7 +9210,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 228,
+   "id": 233,
    "ocorrencia": "OC-2024-0105"
   },
   {
@@ -9114,7 +9231,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 229,
+   "id": 234,
    "ocorrencia": "OC-2023-0106",
    "arquivo": "https://web.archive.org/web/20261202075153/https://www.acritica.com/policia/motociclista-envolvido-em-acidente-na-am-010-morre-no-hospital-joao-lucio/",
    "arquivado_em": "2026-12-02"
@@ -9140,7 +9257,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 230,
+   "id": 235,
    "ocorrencia": "OC-2023-0107"
   },
   {
@@ -9161,7 +9278,7 @@
    "feridos": null,
    "km": "37",
    "municipio": "Manaus",
-   "id": 231,
+   "id": 236,
    "ocorrencia": "OC-2023-0108",
    "arquivo": "https://web.archive.org/web/20261207235408/https://www.riosdenoticias.com.br/motociclista-morre-em-colisao-com-ambulancia-a-caminho-de-manaus/",
    "arquivado_em": "2026-12-07"
@@ -9187,7 +9304,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 232,
+   "id": 237,
    "ocorrencia": "OC-2023-0109"
   },
   {
@@ -9208,7 +9325,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 233,
+   "id": 238,
    "ocorrencia": "OC-2023-0110",
    "arquivo": "https://web.archive.org/web/20261203123420/https://portaldozacarias.com.br/site/noticia/2024/video-mostra-crianca-caindo-em-bueiro-apos-motocicleta-em-que-estava-com-os-pais-ser-atropelada-por-picape-hilux-no-bairro-da-alvorada--zona-oeste-de-manaus--veja-as-imagens/",
    "arquivado_em": "2026-12-03"
@@ -9231,7 +9348,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 234,
+   "id": 239,
    "ocorrencia": "OC-2023-0110",
    "arquivo": "http://web.archive.org/web/20261207235559/https://portaldozacarias.com.br/site/noticia/2023/imagens-fortes--carro-em-alta-velocidade-capota-e-casal-fica-gravemente-ferido-no-quilometro-22-da-rodovia-am-010/",
    "arquivado_em": "2026-12-08"
@@ -9254,7 +9371,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 235,
+   "id": 240,
    "ocorrencia": "OC-2023-0111",
    "arquivo": "http://web.archive.org/web/20261210004950/https://www.manaus.am.gov.br/noticia/sensibilizacao/prefeitura-de-manaus-realizou-blitz-manaus-sem-fumaca-2023-para-combater-queimadas-urbanas/",
    "arquivado_em": "2026-12-11"
@@ -9277,7 +9394,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 236,
+   "id": 241,
    "ocorrencia": "OC-2023-0111",
    "arquivo": "http://web.archive.org/web/20261203123556/https://www.portaldoholanda.com.br/manaus/acao-manaus-sem-fumaca-incentiva-o-combate-a-queimadas-em-areas-urbanas",
    "arquivado_em": "2026-12-07"
@@ -9303,7 +9420,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 237,
+   "id": 242,
    "ocorrencia": "OC-2023-0112"
   },
   {
@@ -9328,7 +9445,7 @@
    "feridos": 1,
    "km": "34",
    "municipio": "Itacoatiara",
-   "id": 238,
+   "id": 243,
    "ocorrencia": "OC-2023-0113"
   },
   {
@@ -9350,7 +9467,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 239,
+   "id": 244,
    "ocorrencia": "OC-2023-0114",
    "arquivo": "http://web.archive.org/web/20241012062516/https://amazonasatual.com.br/carreta-tomba-gas-vaza-e-rodovia-e-interditada-no-amazonas/",
    "arquivado_em": "2026-12-03"
@@ -9376,7 +9493,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 240,
+   "id": 245,
    "ocorrencia": "OC-2023-0116"
   },
   {
@@ -9400,7 +9517,7 @@
    "feridos": null,
    "km": "9",
    "municipio": "Manaus",
-   "id": 241,
+   "id": 246,
    "ocorrencia": "OC-2023-0116"
   },
   {
@@ -9424,7 +9541,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 242,
+   "id": 247,
    "ocorrencia": "OC-2023-0115"
   },
   {
@@ -9445,7 +9562,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 243,
+   "id": 248,
    "ocorrencia": "OC-2023-0117",
    "arquivo": "http://web.archive.org/web/20241220102525/https://quatrorodas.abril.com.br/especial/regiao-nordeste-tem-as-piores-estradas-e-concentra-acidentes-de-transito/",
    "arquivado_em": "2026-12-03"
@@ -9471,7 +9588,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 244,
+   "id": 249,
    "ocorrencia": "OC-2023-0118"
   },
   {
@@ -9495,7 +9612,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 245,
+   "id": 250,
    "ocorrencia": "OC-2023-0119"
   },
   {
@@ -9516,7 +9633,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 246,
+   "id": 251,
    "ocorrencia": "OC-2023-0120",
    "arquivo": "https://web.archive.org/web/20261203123648/https://portaldozacarias.com.br/site/noticia/2023/imagens-fortes--duas-motocicletas-sao-atropeladas-por-caminhonete-s10-e-quatro-pessoas-ficam-gravemente-feridas-na-rodovia-am-010--veja-video/",
    "arquivado_em": "2026-12-03"
@@ -9539,7 +9656,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 247,
+   "id": 252,
    "ocorrencia": "OC-2023-0120",
    "arquivo": "http://web.archive.org/web/20261208215935/https://portaldozacarias.com.br/site/noticia/2024/imagens-fortes--duas-motocicletas-sao-atropeladas-por-caminhonete-s10-e-quatro-pessoas-ficam-gravemente-feridas-na-rodovia-am-010--veja-video/",
    "arquivado_em": "2026-12-11"
@@ -9566,7 +9683,7 @@
    "feridos": 3,
    "km": null,
    "municipio": null,
-   "id": 248,
+   "id": 253,
    "ocorrencia": "OC-2022-0121"
   },
   {
@@ -9590,7 +9707,7 @@
    "feridos": 7,
    "km": "05",
    "municipio": "Manaus",
-   "id": 249,
+   "id": 254,
    "ocorrencia": "OC-2022-0122"
   },
   {
@@ -9614,7 +9731,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 250,
+   "id": 255,
    "ocorrencia": "OC-2022-0123"
   },
   {
@@ -9638,7 +9755,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 251,
+   "id": 256,
    "ocorrencia": "OC-2022-0123"
   },
   {
@@ -9662,7 +9779,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 252,
+   "id": 257,
    "ocorrencia": "OC-2022-0123"
   },
   {
@@ -9683,7 +9800,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 253,
+   "id": 258,
    "ocorrencia": "OC-2022-0123",
    "arquivo": "http://web.archive.org/web/20250911053123/https://emtempo.com.br/117138/sem-categoria/jovem-de-17-anos-morre-em-grave-colisao-de-veiculos-no-am/",
    "arquivado_em": "2026-12-03"
@@ -9709,7 +9826,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 254,
+   "id": 259,
    "ocorrencia": "OC-2022-0124"
   },
   {
@@ -9733,7 +9850,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 255,
+   "id": 260,
    "ocorrencia": "OC-2022-0124"
   },
   {
@@ -9757,7 +9874,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 256,
+   "id": 261,
    "ocorrencia": "OC-2022-0125"
   },
   {
@@ -9781,7 +9898,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 257,
+   "id": 262,
    "ocorrencia": "OC-2022-0125"
   },
   {
@@ -9805,7 +9922,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 258,
+   "id": 263,
    "ocorrencia": "OC-2022-0126"
   },
   {
@@ -9829,7 +9946,7 @@
    "feridos": null,
    "km": "53",
    "municipio": "Manaus",
-   "id": 259,
+   "id": 264,
    "ocorrencia": "OC-2022-0127"
   },
   {
@@ -9850,7 +9967,7 @@
    "feridos": 1,
    "km": null,
    "municipio": "Manaus",
-   "id": 260,
+   "id": 265,
    "ocorrencia": "OC-2022-0128",
    "arquivo": "https://web.archive.org/web/20261207235753/https://www.manaus.am.gov.br/noticia/saude/prefeitura-reforca-acoes-de-educacao-em-saude-e-testagem-rapida-para-o-combate-a-sifilis-em-manaus/",
    "arquivado_em": "2026-12-07"
@@ -9874,7 +9991,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 261,
+   "id": 266,
    "ocorrencia": "OC-2022-0129",
    "arquivo": "https://web.archive.org/web/20261203123837/https://agenciacenarium.com.br/eleicoes-2022-veja-os-principais-pontos-abordados-pelos-candidatos-ao-governo-do-am-no-debate-da-rede-amazonica/",
    "arquivado_em": "2026-12-03"
@@ -9900,7 +10017,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 262,
+   "id": 267,
    "ocorrencia": "OC-2022-0130"
   },
   {
@@ -9924,7 +10041,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 263,
+   "id": 268,
    "ocorrencia": "OC-2022-0131"
   },
   {
@@ -9948,7 +10065,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 264,
+   "id": 269,
    "ocorrencia": "OC-2022-0132"
   },
   {
@@ -9972,7 +10089,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 265,
+   "id": 270,
    "ocorrencia": "OC-2022-0133"
   },
   {
@@ -9993,7 +10110,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 266,
+   "id": 271,
    "ocorrencia": "OC-2022-0134",
    "arquivo": "http://web.archive.org/web/20261207235845/https://amazonas1.com.br/acidente-na-estrada-am-010-deixa-tres-pessoas-feridas/",
    "arquivado_em": "2026-12-08"
@@ -10016,7 +10133,7 @@
    "feridos": 2,
    "km": "28",
    "municipio": "Manaus",
-   "id": 267,
+   "id": 272,
    "ocorrencia": "OC-2022-0135",
    "arquivo": "https://web.archive.org/web/20261203123946/https://www.acritica.com/manaus/grave-acidente-na-rodovia-am-010-deixa-duas-pessoas-feridas/",
    "arquivado_em": "2026-12-03"
@@ -10042,7 +10159,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 268,
+   "id": 273,
    "ocorrencia": "OC-2022-0135"
   },
   {
@@ -10066,7 +10183,7 @@
    "feridos": 2,
    "km": "28",
    "municipio": "Manaus",
-   "id": 269,
+   "id": 274,
    "ocorrencia": "OC-2022-0135"
   },
   {
@@ -10091,7 +10208,7 @@
    "feridos": 3,
    "km": "28",
    "municipio": "Manaus",
-   "id": 270,
+   "id": 275,
    "ocorrencia": "OC-2022-0135"
   },
   {
@@ -10115,7 +10232,7 @@
    "feridos": null,
    "km": "22",
    "municipio": "Manaus",
-   "id": 271,
+   "id": 276,
    "ocorrencia": "OC-2022-0136"
   },
   {
@@ -10139,7 +10256,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 272,
+   "id": 277,
    "ocorrencia": "OC-2022-0137"
   },
   {
@@ -10163,7 +10280,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 273,
+   "id": 278,
    "ocorrencia": "OC-2022-0138"
   },
   {
@@ -10187,7 +10304,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 274,
+   "id": 279,
    "ocorrencia": "OC-2022-0139"
   },
   {
@@ -10211,7 +10328,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 275,
+   "id": 280,
    "ocorrencia": "OC-2022-0140"
   },
   {
@@ -10232,7 +10349,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 276,
+   "id": 281,
    "ocorrencia": "OC-2022-0141",
    "arquivo": "http://web.archive.org/web/20220303144231/https://g1.globo.com/am/amazonas/noticia/2022/02/07/jovem-morre-carbonizada-em-acidente-de-carro-na-am-010.ghtml",
    "arquivado_em": "2026-12-03"
@@ -10255,7 +10372,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 277,
+   "id": 282,
    "ocorrencia": "OC-2022-0141",
    "arquivo": "http://web.archive.org/web/20220208050656/https://amazonas1.com.br/video-jovem-morre-carbonizada-apos-carro-capotar-e-pegar-fogo-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -10281,7 +10398,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 278,
+   "id": 283,
    "ocorrencia": "OC-2022-0141"
   },
   {
@@ -10305,7 +10422,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 279,
+   "id": 284,
    "ocorrencia": "OC-2022-0141"
   },
   {
@@ -10330,7 +10447,7 @@
    "feridos": 36,
    "km": null,
    "municipio": "Novo Airão",
-   "id": 280,
+   "id": 285,
    "ocorrencia": "OC-2021-0143"
   },
   {
@@ -10354,7 +10471,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 281,
+   "id": 286,
    "ocorrencia": "OC-2021-0142"
   },
   {
@@ -10378,7 +10495,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 282,
+   "id": 287,
    "ocorrencia": "OC-2021-0142"
   },
   {
@@ -10402,7 +10519,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 283,
+   "id": 288,
    "ocorrencia": "OC-2021-0144"
   },
   {
@@ -10426,7 +10543,7 @@
    "feridos": 11,
    "km": "26",
    "municipio": "Manaus",
-   "id": 284,
+   "id": 289,
    "ocorrencia": "OC-2021-0145"
   },
   {
@@ -10450,7 +10567,7 @@
    "feridos": 9,
    "km": "35",
    "municipio": "Manaus",
-   "id": 285,
+   "id": 290,
    "ocorrencia": "OC-2021-0146"
   },
   {
@@ -10472,7 +10589,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 286,
+   "id": 291,
    "ocorrencia": "OC-2021-0147",
    "arquivo": "http://web.archive.org/web/20250409033911/https://amazonasatual.com.br/onibus-capota-na-am-010-durante-forte-chuva-em-manaus/",
    "arquivado_em": "2026-12-03"
@@ -10498,7 +10615,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 287,
+   "id": 292,
    "ocorrencia": "OC-2021-0148"
   },
   {
@@ -10522,7 +10639,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 288,
+   "id": 293,
    "ocorrencia": "OC-2021-0147"
   },
   {
@@ -10543,7 +10660,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 289,
+   "id": 294,
    "ocorrencia": "OC-2021-0149",
    "arquivo": "https://web.archive.org/web/20261211031528/https://www.manaus.am.gov.br/noticia/saude/prefeitura-promove-acao-educativa-de-combate-a-malaria-do-porto-de-manaus/",
    "arquivado_em": "2026-12-11"
@@ -10569,7 +10686,7 @@
    "feridos": null,
    "km": "84",
    "municipio": "Rio Preto da Eva",
-   "id": 290,
+   "id": 295,
    "ocorrencia": "OC-2021-0150"
   },
   {
@@ -10590,7 +10707,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 291,
+   "id": 296,
    "ocorrencia": "OC-2021-0150",
    "arquivo": "http://web.archive.org/web/20211208031706/https://amazonas1.com.br/carreta-de-combustivel-tomba-na-am-010-e-motorista-morre/",
    "arquivado_em": "2026-12-03"
@@ -10616,7 +10733,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 292,
+   "id": 297,
    "ocorrencia": "OC-2021-0150"
   },
   {
@@ -10640,7 +10757,7 @@
    "feridos": null,
    "km": "84",
    "municipio": "Manaus",
-   "id": 293,
+   "id": 298,
    "ocorrencia": "OC-2021-0150"
   },
   {
@@ -10665,7 +10782,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 294,
+   "id": 299,
    "ocorrencia": "OC-2021-0151"
   },
   {
@@ -10689,7 +10806,7 @@
    "feridos": 1,
    "km": null,
    "municipio": "Manaus",
-   "id": 295,
+   "id": 300,
    "ocorrencia": "OC-2021-0152"
   },
   {
@@ -10713,7 +10830,7 @@
    "feridos": null,
    "km": "3",
    "municipio": "Manaus",
-   "id": 296,
+   "id": 301,
    "ocorrencia": "OC-2021-0152"
   },
   {
@@ -10734,7 +10851,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 297,
+   "id": 302,
    "ocorrencia": "OC-2021-0153",
    "arquivo": "http://web.archive.org/web/20230907132828/https://revistacenarium.com.br/crescente-numero-de-acidentes-de-transito-com-vitimas-fatais-preocupa-motoristas-em-manaus/",
    "arquivado_em": "2026-12-03"
@@ -10760,7 +10877,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 298,
+   "id": 303,
    "ocorrencia": "OC-2021-0154"
   },
   {
@@ -10784,7 +10901,7 @@
    "feridos": null,
    "km": "102",
    "municipio": "Manaus",
-   "id": 299,
+   "id": 304,
    "ocorrencia": "OC-2021-0155"
   },
   {
@@ -10808,7 +10925,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Manaus",
-   "id": 300,
+   "id": 305,
    "ocorrencia": "OC-2021-0156"
   },
   {
@@ -10829,7 +10946,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 301,
+   "id": 306,
    "ocorrencia": "OC-2021-0157",
    "arquivo": "http://web.archive.org/web/20261203124102/https://www.acritica.com/manaus/capitao-e-cabo-da-pm-morrem-durante-colisao-entre-carro-e-carreta/",
    "arquivado_em": "2026-12-07"
@@ -10855,7 +10972,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 302,
+   "id": 307,
    "ocorrencia": "OC-2021-0157"
   },
   {
@@ -10879,7 +10996,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 303,
+   "id": 308,
    "ocorrencia": "OC-2021-0157"
   },
   {
@@ -10903,7 +11020,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 304,
+   "id": 309,
    "ocorrencia": "OC-2021-0158"
   },
   {
@@ -10927,7 +11044,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 305,
+   "id": 310,
    "ocorrencia": "OC-2021-0158"
   },
   {
@@ -10951,7 +11068,7 @@
    "feridos": null,
    "km": "8",
    "municipio": "Manaus",
-   "id": 306,
+   "id": 311,
    "ocorrencia": "OC-2021-0159"
   },
   {
@@ -10975,7 +11092,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 307,
+   "id": 312,
    "ocorrencia": "OC-2021-0160"
   },
   {
@@ -10999,7 +11116,7 @@
    "feridos": null,
    "km": "37",
    "municipio": "Manaus",
-   "id": 308,
+   "id": 313,
    "ocorrencia": "OC-2021-0161"
   },
   {
@@ -11023,7 +11140,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 309,
+   "id": 314,
    "ocorrencia": "OC-2021-0162"
   },
   {
@@ -11047,7 +11164,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 310,
+   "id": 315,
    "ocorrencia": "OC-2021-0163"
   },
   {
@@ -11071,7 +11188,7 @@
    "feridos": null,
    "km": "83",
    "municipio": "Manaus",
-   "id": 311,
+   "id": 316,
    "ocorrencia": "OC-2021-0164"
   },
   {
@@ -11095,7 +11212,7 @@
    "feridos": null,
    "km": "03",
    "municipio": "Manaus",
-   "id": 312,
+   "id": 317,
    "ocorrencia": "OC-2021-0165"
   },
   {
@@ -11119,7 +11236,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 313,
+   "id": 318,
    "ocorrencia": "OC-2021-0166"
   },
   {
@@ -11143,7 +11260,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 314,
+   "id": 319,
    "ocorrencia": "OC-2021-0166"
   },
   {
@@ -11167,7 +11284,7 @@
    "feridos": 5,
    "km": null,
    "municipio": "Manaus",
-   "id": 315,
+   "id": 320,
    "ocorrencia": "OC-2021-0167"
   },
   {
@@ -11191,7 +11308,7 @@
    "feridos": null,
    "km": "19",
    "municipio": "Manaus",
-   "id": 316,
+   "id": 321,
    "ocorrencia": "OC-2021-0168"
   },
   {
@@ -11215,7 +11332,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 317,
+   "id": 322,
    "ocorrencia": "OC-2021-0169"
   },
   {
@@ -11239,7 +11356,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 318,
+   "id": 323,
    "ocorrencia": "OC-2021-0170"
   },
   {
@@ -11263,7 +11380,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 319,
+   "id": 324,
    "ocorrencia": "OC-2020-0171"
   },
   {
@@ -11287,7 +11404,7 @@
    "feridos": 5,
    "km": null,
    "municipio": "Manaus",
-   "id": 320,
+   "id": 325,
    "ocorrencia": "OC-2020-0172"
   },
   {
@@ -11311,7 +11428,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 321,
+   "id": 326,
    "ocorrencia": "OC-2020-0173"
   },
   {
@@ -11335,7 +11452,7 @@
    "feridos": null,
    "km": "49",
    "municipio": "Manaus",
-   "id": 322,
+   "id": 327,
    "ocorrencia": "OC-2020-0174"
   },
   {
@@ -11359,7 +11476,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 323,
+   "id": 328,
    "ocorrencia": "OC-2020-0174"
   },
   {
@@ -11383,7 +11500,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 324,
+   "id": 329,
    "ocorrencia": "OC-2020-0175"
   },
   {
@@ -11407,7 +11524,7 @@
    "feridos": 3,
    "km": "8",
    "municipio": "Novo Airão",
-   "id": 325,
+   "id": 330,
    "ocorrencia": "OC-2020-0176"
   },
   {
@@ -11431,7 +11548,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 326,
+   "id": 331,
    "ocorrencia": "OC-2020-0176"
   },
   {
@@ -11455,7 +11572,7 @@
    "feridos": null,
    "km": "83",
    "municipio": "Manaus",
-   "id": 327,
+   "id": 332,
    "ocorrencia": "OC-2020-0177"
   },
   {
@@ -11479,7 +11596,7 @@
    "feridos": 2,
    "km": "19",
    "municipio": "Manaus",
-   "id": 328,
+   "id": 333,
    "ocorrencia": "OC-2020-0178"
   },
   {
@@ -11503,7 +11620,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Manaus",
-   "id": 329,
+   "id": 334,
    "ocorrencia": "OC-2020-0179"
   },
   {
@@ -11527,7 +11644,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 330,
+   "id": 335,
    "ocorrencia": "OC-2020-0180"
   },
   {
@@ -11551,7 +11668,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 331,
+   "id": 336,
    "ocorrencia": "OC-2020-0181"
   },
   {
@@ -11575,7 +11692,7 @@
    "feridos": 20,
    "km": "76",
    "municipio": "Itapiranga",
-   "id": 332,
+   "id": 337,
    "ocorrencia": "OC-2020-0182"
   },
   {
@@ -11599,7 +11716,7 @@
    "feridos": 10,
    "km": null,
    "municipio": "Manaus",
-   "id": 333,
+   "id": 338,
    "ocorrencia": "OC-2020-0183"
   },
   {
@@ -11623,7 +11740,7 @@
    "feridos": 2,
    "km": "60",
    "municipio": "Manaus",
-   "id": 334,
+   "id": 339,
    "ocorrencia": "OC-2020-0184"
   },
   {
@@ -11647,7 +11764,7 @@
    "feridos": 3,
    "km": "17",
    "municipio": "Manaus",
-   "id": 335,
+   "id": 340,
    "ocorrencia": "OC-2020-0185"
   },
   {
@@ -11671,7 +11788,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 336,
+   "id": 341,
    "ocorrencia": "OC-2020-0186"
   },
   {
@@ -11695,7 +11812,7 @@
    "feridos": null,
    "km": "59",
    "municipio": "Manaus",
-   "id": 337,
+   "id": 342,
    "ocorrencia": "OC-2020-0187"
   },
   {
@@ -11719,7 +11836,7 @@
    "feridos": null,
    "km": "4",
    "municipio": "Manaus",
-   "id": 338,
+   "id": 343,
    "ocorrencia": "OC-2020-0188"
   },
   {
@@ -11743,7 +11860,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 339,
+   "id": 344,
    "ocorrencia": "OC-2020-0189"
   },
   {
@@ -11767,7 +11884,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 340,
+   "id": 345,
    "ocorrencia": "OC-2020-0189"
   },
   {
@@ -11791,7 +11908,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 341,
+   "id": 346,
    "ocorrencia": "OC-2020-0189"
   },
   {
@@ -11815,7 +11932,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 342,
+   "id": 347,
    "ocorrencia": "OC-2020-0190"
   },
   {
@@ -11839,7 +11956,7 @@
    "feridos": 3,
    "km": "61",
    "municipio": "Rio Preto da Eva",
-   "id": 343,
+   "id": 348,
    "ocorrencia": "OC-2020-0191"
   },
   {
@@ -11863,7 +11980,7 @@
    "feridos": 3,
    "km": "61",
    "municipio": "Manaus",
-   "id": 344,
+   "id": 349,
    "ocorrencia": "OC-2020-0191"
   },
   {
@@ -11887,7 +12004,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 345,
+   "id": 350,
    "ocorrencia": "OC-2020-0192"
   },
   {
@@ -11911,7 +12028,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 346,
+   "id": 351,
    "ocorrencia": "OC-2020-0192"
   },
   {
@@ -11935,7 +12052,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 347,
+   "id": 352,
    "ocorrencia": "OC-2020-0193"
   },
   {
@@ -11956,7 +12073,7 @@
    "feridos": null,
    "km": "41",
    "municipio": "Manaus",
-   "id": 348,
+   "id": 353,
    "ocorrencia": "OC-2020-0194",
    "arquivo": "https://web.archive.org/web/20261203124146/https://www.portalmarcossantos.com.br/2020/05/31/empresario-fabio-mania-morre-em-acidente-com-moto-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -11979,7 +12096,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 349,
+   "id": 354,
    "ocorrencia": "OC-2020-0194",
    "arquivo": "https://web.archive.org/web/20261203124224/https://diariomanauara.com.br/cidades/dono-da-moto-mania-morre-apos-grave-acidente-na-am-010/",
    "arquivado_em": "2026-12-03"
@@ -12005,7 +12122,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 350,
+   "id": 355,
    "ocorrencia": "OC-2020-0195"
   },
   {
@@ -12029,7 +12146,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 351,
+   "id": 356,
    "ocorrencia": "OC-2020-0196"
   },
   {
@@ -12053,7 +12170,7 @@
    "feridos": 3,
    "km": "132",
    "municipio": "Manaus",
-   "id": 352,
+   "id": 357,
    "ocorrencia": "OC-2020-0197"
   },
   {
@@ -12077,7 +12194,7 @@
    "feridos": 5,
    "km": "68",
    "municipio": "Manacapuru",
-   "id": 353,
+   "id": 358,
    "ocorrencia": "OC-2020-0198"
   },
   {
@@ -12101,7 +12218,7 @@
    "feridos": null,
    "km": "132",
    "municipio": "Manaus",
-   "id": 354,
+   "id": 359,
    "ocorrencia": "OC-2020-0199"
   },
   {
@@ -12125,7 +12242,7 @@
    "feridos": null,
    "km": "35",
    "municipio": "Itacoatiara",
-   "id": 355,
+   "id": 360,
    "ocorrencia": "OC-2019-0200"
   },
   {
@@ -12149,7 +12266,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manacapuru",
-   "id": 356,
+   "id": 361,
    "ocorrencia": "OC-2019-0201"
   },
   {
@@ -12174,7 +12291,7 @@
    "feridos": 2,
    "km": "44",
    "municipio": "Iranduba",
-   "id": 357,
+   "id": 362,
    "ocorrencia": "OC-2019-0202"
   },
   {
@@ -12198,7 +12315,7 @@
    "feridos": null,
    "km": "52",
    "municipio": "Manaus",
-   "id": 358,
+   "id": 363,
    "ocorrencia": "OC-2019-0203"
   },
   {
@@ -12222,7 +12339,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 359,
+   "id": 364,
    "ocorrencia": "OC-2019-0204"
   },
   {
@@ -12246,7 +12363,7 @@
    "feridos": 3,
    "km": "105",
    "municipio": "Manaus",
-   "id": 360,
+   "id": 365,
    "ocorrencia": "OC-2019-0204"
   },
   {
@@ -12270,7 +12387,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 361,
+   "id": 366,
    "ocorrencia": "OC-2019-0206"
   },
   {
@@ -12294,7 +12411,7 @@
    "feridos": 3,
    "km": "135",
    "municipio": "Manaus",
-   "id": 362,
+   "id": 367,
    "ocorrencia": "OC-2019-0205"
   },
   {
@@ -12318,7 +12435,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 363,
+   "id": 368,
    "ocorrencia": "OC-2019-0206"
   },
   {
@@ -12342,7 +12459,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 364,
+   "id": 369,
    "ocorrencia": "OC-2019-0207"
   },
   {
@@ -12366,7 +12483,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Rio Preto da Eva",
-   "id": 365,
+   "id": 370,
    "ocorrencia": "OC-2019-0208"
   },
   {
@@ -12390,7 +12507,7 @@
    "feridos": null,
    "km": "72",
    "municipio": "Manaus",
-   "id": 366,
+   "id": 371,
    "ocorrencia": "OC-2019-0209"
   },
   {
@@ -12414,7 +12531,7 @@
    "feridos": null,
    "km": "19",
    "municipio": "Manaus",
-   "id": 367,
+   "id": 372,
    "ocorrencia": "OC-2019-0210"
   },
   {
@@ -12438,7 +12555,7 @@
    "feridos": null,
    "km": "72",
    "municipio": "Manacapuru",
-   "id": 368,
+   "id": 373,
    "ocorrencia": "OC-2019-0211"
   },
   {
@@ -12462,7 +12579,7 @@
    "feridos": 6,
    "km": "28",
    "municipio": "Manaus",
-   "id": 369,
+   "id": 374,
    "ocorrencia": "OC-2019-0212"
   },
   {
@@ -12486,7 +12603,7 @@
    "feridos": null,
    "km": "102",
    "municipio": "Manaus",
-   "id": 370,
+   "id": 375,
    "ocorrencia": "OC-2019-0213"
   },
   {
@@ -12510,7 +12627,7 @@
    "feridos": null,
    "km": null,
    "municipio": null,
-   "id": 371,
+   "id": 376,
    "ocorrencia": "OC-2019-0214"
   },
   {
@@ -12534,7 +12651,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 372,
+   "id": 377,
    "ocorrencia": "OC-2019-0215"
   },
   {
@@ -12558,7 +12675,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 373,
+   "id": 378,
    "ocorrencia": "OC-2019-0216"
   },
   {
@@ -12582,7 +12699,7 @@
    "feridos": null,
    "km": "4",
    "municipio": "Manaus",
-   "id": 374,
+   "id": 379,
    "ocorrencia": "OC-2019-0217"
   },
   {
@@ -12606,7 +12723,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 375,
+   "id": 380,
    "ocorrencia": "OC-2019-0218"
   },
   {
@@ -12630,7 +12747,7 @@
    "feridos": 10,
    "km": "17",
    "municipio": "Autazes",
-   "id": 376,
+   "id": 381,
    "ocorrencia": "OC-2019-0219"
   },
   {
@@ -12654,7 +12771,7 @@
    "feridos": 1,
    "km": null,
    "municipio": "Manaus",
-   "id": 377,
+   "id": 382,
    "ocorrencia": "OC-2019-0220"
   },
   {
@@ -12678,7 +12795,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 378,
+   "id": 383,
    "ocorrencia": "OC-2019-0221"
   },
   {
@@ -12702,7 +12819,7 @@
    "feridos": null,
    "km": "104",
    "municipio": "Rio Preto da Eva",
-   "id": 379,
+   "id": 384,
    "ocorrencia": "OC-2019-0222"
   },
   {
@@ -12726,7 +12843,7 @@
    "feridos": null,
    "km": "58",
    "municipio": "Manaus",
-   "id": 380,
+   "id": 385,
    "ocorrencia": "OC-2019-0223"
   },
   {
@@ -12750,7 +12867,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Autazes",
-   "id": 381,
+   "id": 386,
    "ocorrencia": "OC-2019-0224"
   },
   {
@@ -12774,7 +12891,7 @@
    "feridos": null,
    "km": "5",
    "municipio": "Manaus",
-   "id": 382,
+   "id": 387,
    "ocorrencia": "OC-2019-0225"
   },
   {
@@ -12798,7 +12915,7 @@
    "feridos": 12,
    "km": "184",
    "municipio": "Manaus",
-   "id": 383,
+   "id": 388,
    "ocorrencia": "OC-2019-0228"
   },
   {
@@ -12822,7 +12939,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 384,
+   "id": 389,
    "ocorrencia": "OC-2019-0227"
   },
   {
@@ -12846,7 +12963,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Novo Airão",
-   "id": 385,
+   "id": 390,
    "ocorrencia": "OC-2019-0226"
   },
   {
@@ -12870,7 +12987,7 @@
    "feridos": 10,
    "km": "184",
    "municipio": "Itacoatiara",
-   "id": 386,
+   "id": 391,
    "ocorrencia": "OC-2019-0228"
   },
   {
@@ -12894,7 +13011,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 387,
+   "id": 392,
    "ocorrencia": "OC-2019-0227"
   },
   {
@@ -12918,7 +13035,7 @@
    "feridos": 12,
    "km": "88",
    "municipio": "Itacoatiara",
-   "id": 388,
+   "id": 393,
    "ocorrencia": "OC-2019-0227"
   },
   {
@@ -12942,7 +13059,7 @@
    "feridos": 11,
    "km": "184",
    "municipio": "Manaus",
-   "id": 389,
+   "id": 394,
    "ocorrencia": "OC-2019-0228"
   },
   {
@@ -12966,7 +13083,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 390,
+   "id": 395,
    "ocorrencia": "OC-2019-0228"
   },
   {
@@ -12990,7 +13107,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 391,
+   "id": 396,
    "ocorrencia": "OC-2019-0229"
   },
   {
@@ -13014,7 +13131,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 392,
+   "id": 397,
    "ocorrencia": "OC-2019-0230"
   },
   {
@@ -13038,7 +13155,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 393,
+   "id": 398,
    "ocorrencia": "OC-2019-0231"
   },
   {
@@ -13062,7 +13179,7 @@
    "feridos": 3,
    "km": "74",
    "municipio": "Manaus",
-   "id": 394,
+   "id": 399,
    "ocorrencia": "OC-2019-0232"
   },
   {
@@ -13086,7 +13203,7 @@
    "feridos": 3,
    "km": null,
    "municipio": "Manaus",
-   "id": 395,
+   "id": 400,
    "ocorrencia": "OC-2019-0232"
   },
   {
@@ -13110,7 +13227,7 @@
    "feridos": 2,
    "km": "18",
    "municipio": "Manaus",
-   "id": 396,
+   "id": 401,
    "ocorrencia": "OC-2019-0234"
   },
   {
@@ -13134,7 +13251,7 @@
    "feridos": null,
    "km": "108",
    "municipio": "Itacoatiara",
-   "id": 397,
+   "id": 402,
    "ocorrencia": "OC-2019-0233"
   },
   {
@@ -13158,7 +13275,7 @@
    "feridos": null,
    "km": "105",
    "municipio": "Manaus",
-   "id": 398,
+   "id": 403,
    "ocorrencia": "OC-2019-0233"
   },
   {
@@ -13182,7 +13299,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 399,
+   "id": 404,
    "ocorrencia": "OC-2019-0235"
   },
   {
@@ -13206,7 +13323,7 @@
    "feridos": null,
    "km": "22",
    "municipio": "Manaus",
-   "id": 400,
+   "id": 405,
    "ocorrencia": "OC-2019-0236"
   },
   {
@@ -13230,7 +13347,7 @@
    "feridos": null,
    "km": "135",
    "municipio": "Rio Preto da Eva",
-   "id": 401,
+   "id": 406,
    "ocorrencia": "OC-2019-0237"
   },
   {
@@ -13254,7 +13371,7 @@
    "feridos": 1,
    "km": null,
    "municipio": "Manaus",
-   "id": 402,
+   "id": 407,
    "ocorrencia": "OC-2019-0237"
   },
   {
@@ -13278,7 +13395,7 @@
    "feridos": null,
    "km": "7",
    "municipio": "Manaus",
-   "id": 403,
+   "id": 408,
    "ocorrencia": "OC-2019-0238"
   },
   {
@@ -13302,7 +13419,7 @@
    "feridos": 2,
    "km": "77",
    "municipio": "Manaus",
-   "id": 404,
+   "id": 409,
    "ocorrencia": "OC-2019-0239"
   },
   {
@@ -13326,7 +13443,7 @@
    "feridos": 2,
    "km": "47",
    "municipio": "Manaus",
-   "id": 405,
+   "id": 410,
    "ocorrencia": "OC-2019-0240"
   },
   {
@@ -13350,7 +13467,7 @@
    "feridos": 1,
    "km": "175",
    "municipio": "Manaus",
-   "id": 406,
+   "id": 411,
    "ocorrencia": "OC-2019-0241"
   },
   {
@@ -13374,7 +13491,7 @@
    "feridos": null,
    "km": "175",
    "municipio": "Manaus",
-   "id": 407,
+   "id": 412,
    "ocorrencia": "OC-2019-0241"
   },
   {
@@ -13398,7 +13515,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 408,
+   "id": 413,
    "ocorrencia": "OC-2017-0242"
   },
   {
@@ -13422,7 +13539,7 @@
    "feridos": 2,
    "km": null,
    "municipio": "Manaus",
-   "id": 409,
+   "id": 414,
    "ocorrencia": "OC-2017-0243"
   },
   {
@@ -13446,7 +13563,7 @@
    "feridos": 4,
    "km": null,
    "municipio": "Manaus",
-   "id": 410,
+   "id": 415,
    "ocorrencia": "OC-2017-0244"
   },
   {
@@ -13470,7 +13587,7 @@
    "feridos": null,
    "km": "127",
    "municipio": "Manaus",
-   "id": 411,
+   "id": 416,
    "ocorrencia": "OC-2016-0245"
   },
   {
@@ -13494,7 +13611,7 @@
    "feridos": 4,
    "km": "3",
    "municipio": "Manaus",
-   "id": 412,
+   "id": 417,
    "ocorrencia": "OC-2016-0246"
   },
   {
@@ -13518,7 +13635,7 @@
    "feridos": 3,
    "km": "30",
    "municipio": "Itacoatiara",
-   "id": 413,
+   "id": 418,
    "ocorrencia": "OC-2016-0247"
   },
   {
@@ -13542,7 +13659,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 414,
+   "id": 419,
    "ocorrencia": "OC-2016-0248"
   },
   {
@@ -13566,7 +13683,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Itacoatiara",
-   "id": 415,
+   "id": 420,
    "ocorrencia": "OC-2016-0248"
   },
   {
@@ -13590,7 +13707,7 @@
    "feridos": null,
    "km": "2",
    "municipio": "Manacapuru",
-   "id": 416,
+   "id": 421,
    "ocorrencia": "OC-2016-0249"
   },
   {
@@ -13614,7 +13731,7 @@
    "feridos": null,
    "km": "91",
    "municipio": "Rio Preto da Eva",
-   "id": 417,
+   "id": 422,
    "ocorrencia": "OC-2015-0250"
   },
   {
@@ -13638,7 +13755,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Iranduba",
-   "id": 418,
+   "id": 423,
    "ocorrencia": "OC-2014-0251"
   },
   {
@@ -13662,7 +13779,7 @@
    "feridos": null,
    "km": null,
    "municipio": "Manaus",
-   "id": 419,
+   "id": 424,
    "ocorrencia": "OC-2014-0252"
   }
  ]
