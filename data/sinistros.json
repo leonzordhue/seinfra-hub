@@ -2,10 +2,10 @@
  "_meta": {
   "fonte": "Google News (busca pt-BR) -> link real da matéria; texto da matéria conferido pelas regras de coletor/coletar.py",
   "escopo": "somente rodovias estaduais do Amazonas (AM-xxx); BR fica de fora",
-  "atualizado": "2026-12-29 17:52",
+  "atualizado": "2026-12-30 17:36",
   "noticias": 424,
   "ocorrencias": 252,
-  "arquivadas_wayback": 416
+  "arquivadas_wayback": 418
  },
  "ocorrencias": [
   {
@@ -3850,7 +3850,9 @@
    "km": null,
    "municipio": "Autazes",
    "id": 6,
-   "ocorrencia": "OC-2026-0001"
+   "ocorrencia": "OC-2026-0001",
+   "arquivo": "http://web.archive.org/web/20261229175324/https://prensamercosur.org/2026/12/28/mpf-investiga-acidente-fatal-na-am-254-e-ameacas-a-liderancas-indigenas-em-autazes/",
+   "arquivado_em": "2026-12-30"
   },
   {
    "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/28/acidente-com-carro-da-sesai-que-matou-homem-em-autazes-sera-investigado-pelo-mpf.ghtml",
@@ -3894,7 +3896,9 @@
    "km": null,
    "municipio": "Autazes",
    "id": 8,
-   "ocorrencia": "OC-2026-0001"
+   "ocorrencia": "OC-2026-0001",
+   "arquivo": "https://web.archive.org/web/20261230173746/https://www.riosdenoticias.com.br/mpf-investiga-acidente-com-morte-em-autazes-e-ameacas-contra-14-liderancas-indigenas-mura/",
+   "arquivado_em": "2026-12-30"
   },
   {
    "url": "https://www.portaldoholanda.com.br/amazonas/mpf-apura-acidente-fatal-com-carro-da-saude-indigena-e-ameacas-a-liderancas-mura-em-autazes",
